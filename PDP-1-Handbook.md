@@ -7,7 +7,8 @@ Copyright 1960, 1961, 1962, 1963 by Digital Equipment Corporation
 
      DIGITAL EQUIPMENT CORPORATION o MAYNARD, MASSACHUSETTS
 </pre>
-  <h3>Figures</h3>
+
+### Figures
   <ul>
     <li>
       <a href="/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/PDP1.02.jpg">Programmed Data Processor 1</a>
@@ -80,7 +81,7 @@ Copyright 1960, 1961, 1962, 1963 by Digital Equipment Corporation
       <a href="/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/pdp1.html#APPENDIX">APPENDIX</a>
     </li>
   </ul>
-  ##<a name="INTRODUCTION">INTRODUCTION</a>
+  ## <a name="INTRODUCTION">INTRODUCTION</a>
 The Programmed Data Processor (PDP-1) is a high speed, solid state digital computer designed to operate with many types of
   input-output devices with no internal machine changes. It is a single address, single instruction, stored program computer with
   powerful program features. Five-megacycle circuits, a magnetic core memory and fully parallel processing make possible a
