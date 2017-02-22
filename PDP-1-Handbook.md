@@ -1926,20 +1926,16 @@ STOP FORMS signal is issued to the printer, and the PAS Flag flip-flop is set to
     </li>
     <li>
     <tt>Octal Typeout, a short routine for octal output to typewriter</tt>
-    <h3>
-      MAINTENANCE
-    </h3>
+    <h3>MAINTENANCE</h3>
     <tt>A complete set of standard test tapes and their description and use is delivered with each PDP-1.</tt>
-    <h2>
-        <a name="APPENDIX">APPENDIX</a>
-    </h2>
-    <h3>
-      Abbreviated Instruction List
-    </h3>
-    <h4>
-      BASIC INSTRUCTIONS
-    </h4>
-    INSTRUCTION | CODE # | EXPLANATION                                     | (<i>u</i>sec)
+    <h2><a name="APPENDIX">APPENDIX</a></h2>
+  </ul>
+
+### Abbreviated Instruction List
+
+#### BASIC INSTRUCTIONS
+
+INSTRUCTION | CODE # | EXPLANATION                                     | (<i>u</i>sec)
 ----------- | ------ | ----------------------------------------------- | ---------
 add Y       | 40     | Add C(Y) to C(AC)                               |   10
 and Y       | 02     | Logical AND C(Y) with C(AC)                     |   10
@@ -1970,9 +1966,9 @@ skp         | 64     | Skip, see below                                 |   5
 sub Y       | 42     | Subtract C(Y) from C(AC)                        |   10
 xct Y       | 10     | Execute instruction in Y                        |   5+
 xor Y       | 06     | Exclusive OR C(Y) with C(AC)                    |   10
-    <h4>
-      OPERATE GROUP
-    </h4>
+
+#### OPERATE GROUP
+
     INSTRUCTION | CODE # | EXPLANATION                              | (<i>u</i>sec)
 ----------- | ------ | ---------------------------------------- | ---------
 cla         | 760200 | Clear AC                                 |   5
@@ -1984,45 +1980,41 @@ lap         | 760100 | Load AC with Program Counter             |   5
 lat         | 762200 | Load AC from Test Word switches          |   5
 nop         | 760000 | No operation                             |   5
 stf         | 76001f | Set selected Program Flag                |   5
-    <h4>
-      IN-OUT TRANSFER GROUP
-    </h4>
-    <h5>
-      PERFORATED TAPE READER
-    </h5>
-    <pre>
-<tt>INSTRUCTION  CODE #   EXPLANATION 
+
+#### IN-OUT TRANSFER GROUP
+
+<h5>PERFORATED TAPE READER</h5>
+
+```
+INSTRUCTION  CODE #   EXPLANATION 
 ------------------------------------------------------------------------------
 rpa        720001     Read Perforated Tape Alphanumeric
 rpb        720002     Read Perforated Tape Binary
 rrb        720030     Read Reader Buffer
-</tt>
-</pre>
-    <h5>
-      PERFORATED TAPE PUNCH
-    </h5>
-    <pre>
-<tt>INSTRUCTION  CODE #   EXPLANATION 
+```
+
+<h5>PERFORATED TAPE PUNCH</h5>
+
+```
+INSTRUCTION  CODE #   EXPLANATION 
 ------------------------------------------------------------------------------
 ppa        720005     Punch Perforated Tape Alphanumeric
 ppb        720006     Punch Perforated Tape Binary
-</tt>
-</pre>
-    <h5>
-      ALPHANUMERIC ON-LINE TYPEWRITER
-    </h5>
-    <pre>
-<tt>INSTRUCTION  CODE #   EXPLANATION 
+```
+
+<h5>ALPHANUMERIC ON-LINE TYPEWRITER</h5>
+
+```
+INSTRUCTION  CODE #   EXPLANATION 
 ------------------------------------------------------------------------------
 tyo        720003     Type Out
 tyi        720004     Type In
-</tt>
-</pre>
-    <h5>
-      SEQUENCE BREAK SYSTEM TYPE 120
-    </h5>
-    <pre>
-<tt>INSTRUCTION  CODE #   EXPLANATION 
+```
+
+<h5>SEQUENCE BREAK SYSTEM TYPE 120</h5>
+
+```
+INSTRUCTION  CODE #   EXPLANATION 
 ------------------------------------------------------------------------------
 esm        720055     Enter Sequence Break Mode
 lsm        720054     Leave Sequence Break Mode
@@ -2031,91 +2023,82 @@ dsc        72kn50     Deactivate Sequence Break Channel
 asc        72kn51     Activate Sequence Break Channel
 isb        72kn52     Initiate Sequence Break
 cac        720053     Clear All Channels
-</tt>
-</pre>
-    <h5>
-      HIGH SPEED DATA CONTROL TYPE 131
-    </h5>
-    <pre>
-<tt>INSTRUCTION  CODE #   EXPLANATION 
+```
+
+<h5>HIGH SPEED DATA CONTROL TYPE 131</h5>
+
+```
+INSTRUCTION  CODE #   EXPLANATION 
 ------------------------------------------------------------------------------
 swc        72x046     Set Word Counter
 sia        720346     Set Location Counter
 sdf        720146     Stop Data Flow
 rlc        720366     Read Location Counter
 shr        720446     Set High Speed Channel Request
-</tt>
-</pre>
-    <h5>
-      PRECISION CRT DISPLAY TYPE 30
-    </h5>
-    <pre>
-<tt>INSTRUCTION  CODE #   EXPLANATION 
+```
+
+<h5>PRECISION CRT DISPLAY TYPE 30</h5>
+
+```
+INSTRUCTION  CODE #   EXPLANATION 
 ------------------------------------------------------------------------------
 dpy        720007     Display One Point
-</tt>
-</pre>
-    <h5>
-      SYMBOL GENERATOR TYPE 33
-    </h5>
-    <pre>
-<tt>INSTRUCTION  CODE #   EXPLANATION 
+```
+
+<h5>SYMBOL GENERATOR TYPE 33</h5>
+
+```
+INSTRUCTION  CODE #   EXPLANATION 
 ------------------------------------------------------------------------------
 gpl        722027     Generator Plot Left
 gpr        720027     Generator Plot Right
 glf        722026     Load Format
 gsp        720026     Space
 sdb        722007     Load Buffer, No Intensity
-</tt>
-</pre>
-    <h5>
-      ULTRA-PRECISION CRT DISPLAY TYPE 31
-    </h5>
-    <pre>
-<tt>INSTRUCTION  CODE #   EXPLANATION 
+```
+
+<h5>ULTRA-PRECISION CRT DISPLAY TYPE 31</h5>
+
+```
+INSTRUCTION  CODE #   EXPLANATION 
 ------------------------------------------------------------------------------
 dpp        720407     Display One Point on Ultra Precision CRT
-</tt>
-</pre>
-    <h5>
-      CARD PUNCH CONTROL TYPE 40-1
-    </h5>
-    <pre>
-<tt>INSTRUCTION  CODE #   EXPLANATION 
+```
+
+<h5>CARD PUNCH CONTROL TYPE 40-1</h5>
+
+```
+INSTRUCTION  CODE #   EXPLANATION 
 ------------------------------------------------------------------------------
 lag        720044     Load a Group
 pac        720043     Punch a Card
-</tt>
-</pre>
-    <h5>
-      CARD READER TYPE 421
-    </h5>
-    <pre>
-<tt>INSTRUCTION  CODE #   EXPLANATION 
+```
+
+<h5>CARD READER TYPE 421</h5>
+
+```
+INSTRUCTION  CODE #   EXPLANATION 
 ------------------------------------------------------------------------------
 rac        720041     Read Card Alpha
 rbc        720042     Read Card Binary
 rcc        720032     Read Card Column
-</tt>
-</pre>
-    <h5>
-      PROGRAMMED MAGNETIC TAPE CONTROL TYPE 51
-    </h5>
-    <pre>
-<tt>INSTRUCTION  CODE #   EXPLANATION 
+```
+
+<h5>PROGRAMMED MAGNETIC TAPE CONTROL TYPE 51</h5>
+
+```INSTRUCTION  CODE #   EXPLANATION 
 ------------------------------------------------------------------------------
 msm        720073     Select Mode
 mcs        720034     Check Status
 mcb        720070     Clear Buffer
 mwc        720071     Write a Character
 mrc        720072     Read Character
-</tt>
-</pre>
-    <h5>
-      AUTOMATIC MAGNETIC TAPE CONTROL TYPE 52
-    </h5>
-    <pre>
-<tt>INSTRUCTION  CODE #   EXPLANATION 
+```
+
+<h5>AUTOMATIC MAGNETIC TAPE CONTROL TYPE 52</h5>
+
+```
+INSTRUCTION  CODE #   EXPLANATION 
 ------------------------------------------------------------------------------
 muf        72ue76     Tape Unit and FinalT
 mic        72ue75     Initial and Command
@@ -2125,13 +2108,12 @@ mes        72u035     Examine States
 mel        72u036     Examine Location
 inr        72ur67     Initiate a High Speed Channel Request
 ccr        72s067     Clear Command Register
-</tt>
-</pre>
-    <h5>
-      AUTOMATIC MAGNETIC TAPE CONTROL TYPE 510
-    </h5>
-    <pre>
-<tt>INSTRUCTION  CODE #   EXPLANATION 
+```
+
+<h5>AUTOMATIC MAGNETIC TAPE CONTROL TYPE 510</h5>
+
+```
+INSTRUCTION  CODE #   EXPLANATION 
 ------------------------------------------------------------------------------
 sfc        720072     Skip if Tape Control Free
 rsr        720172     Read State Register
@@ -2140,34 +2122,30 @@ cpm        720472     Clear Proceed Mode
 dur        72xx70     Load Density, Unit, Rewind
 mtf        73xx71     Load Tape Function Register
 cgo        720073     Clear Go
-</tt>
-</pre>
-    <h5>
-      MULTIPLEXED A-D CONVERTER TYPE 138/139
-    </h5>
-    <pre>
-<tt>INSTRUCTION  CODE #   EXPLANATION 
+```
+
+<h5>MULTIPLEXED A-D CONVERTER TYPE 138/139</h5>
+
+```
+INSTRUCTION  CODE #   EXPLANATION 
 ------------------------------------------------------------------------------
 rcb        720031     Read Converter Buffer
 cad        720040     Convert a Voltage
 scv        72mm47     Select Multiplexer (1 of 64 Channels)
 icv        720060     Index Multiplexer
-</tt>
-</pre>
-    <h5>
-      AUTOMATIC LINE PRINTER TYPE 64
-    </h5>
-    <pre>
-<tt>INSTRUCTION  CODE #   EXPLANATION 
+```
+
+<h5>AUTOMATIC LINE PRINTER TYPE 64</h5>
+
+```
+INSTRUCTION  CODE #   EXPLANATION 
 ------------------------------------------------------------------------------
 clrbuf     722045     Clear Buffer
 lpb        720045     Load Printer Buffer
 pas        721x45     Print and Space
-</tt>
-</pre>
-    <h4>
-      SKIP GROUP
-    </h4>
+```
+    
+#### SKIP GROUP
 
 INSTRUCTION | CODE # | EXPLANATION                                | (<i>u</i>sec)
 ----------- | ------ | ------------------------------------------ | -------
@@ -2432,12 +2410,12 @@ CHARACTER SEQUENCE            CHARACTER SEQUENCE
       7                7            47                P
      10                8            50                Q
      11                9            51                R
-     12                &#39;            52              space
+     12                '            52              space
      13                ~            53                =
      14            (implies)        54                -
      15              (or)           55                )
      16              (and)          56          (non-spacing overstrike)
-     17                &lt;            57                (
+     17                <            57                (
      20                0            60                _
      21                /            61                A
      22                S            62                B
@@ -2448,15 +2426,15 @@ CHARACTER SEQUENCE            CHARACTER SEQUENCE
      27                X            67                G
      30                Y            70                H
      31                Z            71                I
-     32                &quot;            72             (times)
+     32                "            72             (times)
      33                ,            73                .
-     34                &gt;            74                +
+     34                >            74                +
      35           (up arrow)        75                ]
      36          (right arrow)      76                |
      37                ?            77                [
 ```
 
-###Octal To Decimal Integer Conversion Table
+### Octal To Decimal Integer Conversion Table
 
 ```
 OCTAL    DECIMAL    OCTAL    DECIMAL
