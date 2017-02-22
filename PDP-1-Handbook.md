@@ -241,31 +241,26 @@ The Programmed Data Processor (PDP-1) is a high speed, solid state digital compu
   <h4>MEMORY REFERENCE INSTRUCTIONS</h4>
   <h5>ARITHMETIC INSTRUCTIONS</h5>
   <pre>
-Add (10 
-<i>u</i>sec)
+Add (10 <i>u</i>sec)
 add Y Operation Code 40
 </pre>The new C(AC) are the sum of C(Y) and the original C(AC). The C(Y) are unchanged. The addition is performed with 1&#39;s
 complement arithmetic. If the sum of two like-signed numbers yields a result of the opposite sign, the overflow flip-flop will be
 set (see Skip Group instructions). A result of minus zero is changed to plus zero.
   <pre>
-Subtract (10 
-<i>u</i>sec)
+Subtract (10 <i>u</i>sec)
 sub Y Operation Code 42
 </pre>The new C(AC) are the original C(AC) minus the C(Y). The C(Y) are unchanged. The subtraction is performed using 1&#39;s
 complement arithmetic. When two unlike-signed numbers are subtracted, the sign of the result must agree with the sign of the
 original Accumulator, or overflow flip-flop will be set (see Skip Group instructions). A result of minus zero can exist in one
 instance only: (-0) - (+0) = (-0)
   <pre>
-Multiply (14 to 25 
-<i>u</i>sec)
+Multiply (14 to 25 <i>u</i>sec)
 mul Y Operation Code 54
 </pre>The product of C(AC) and C(Y) is formed in the AC and IO registers. The sign of the product is in the AC sign bit. IO Bit 17
 also contains the sign of the product. The magnitude of the product is the 34-bit string from AC Bit 1 throuh IO Bit 16. The C(Y)
 are not affected by this instruction. If the entire product results in a minus zero it is changed to a plus zero.
   <pre>
-Divide (30 to 40 
-<i>u</i>sec, except on overflow, 12 
-<i>u</i>sec)
+Divide (30 to 40 <i>u</i>sec, except on overflow, 12 <i>u</i>sec)
 div Y Operation Code 56
 </pre>The dividend must be in the AC and IO registers in the form indicated in the instruction, Multiply. IO bit 17 is ignored. The
 divisor is the C(Y). At the completion of the instruction, the C(AC) are the quotient and the C(IO) are the remainder. The sign of
@@ -276,14 +271,12 @@ plus zero.
   is indicated. In this case, the following instruction is not skipped. The original C(AC) and C(IO) are restored. The overflow
   flip-flop is not affected.</p>
   <pre>
-Index (10 
-<i>u</i>sec)
+Index (10 <i>u</i>sec)
 idx Y Operation Code 44
 </pre>The C(Y) are replaced by C(Y) + 1 which are left in the Accumulator. The previous C(AC) are lost. Overflow is not indicated.
 If the original C(Y) equals the integer, -1, the result after indexing is plus zero.
   <pre>
-Index and Skip if Positive (10 
-<i>u</i>sec)
+Index and Skip if Positive (10 <i>u</i>sec)
 isp Y Operation Code 46
 </pre>The C(Y) are replaced by C(Y) + 1 which are left in the Accumulator. The previous C(AC) are lost. If, after the addition, the
 Accumulator is positive, the Program Counter is advanced one extra position and the next instruction in the sequence is skipped.
@@ -291,8 +284,7 @@ Overflow is not indicated. If the original C(Y) equals the integer, -1, the resu
 place.
   <h5>LOGICAL INSTRUCTIONS</h5>
   <pre>
-Logical AND (10 
-<i>u</i>sec)
+Logical AND (10 <i>u</i>sec)
 and Y Operation Code 02
 </pre>The bits of C(Y) operate on the corresponding bits of the Accumulator to form the logical AND. The result is left in the
 Accumulator. The C(Y) are unaffected by this instruction.
@@ -306,8 +298,7 @@ AC Bit |  Y Bit |  Result
   1    |    0   |    0
   1    |    1   |    1
   <pre>
-Exclusive OR (10 
-<i>u</i>sec)
+Exclusive OR (10 <i>u</i>sec)
 xor Y Operation Code 06
 </pre>The bits of C(Y) operate on the corresponding bits of the Accumulator to form the exclusive OR. The result is left in the
 Accumulator. The C(Y) are unaffected by this order.
@@ -322,8 +313,7 @@ AC Bit |  Y Bit |  Result
   1    |    1   |    0
 
   <pre>
-Inclusive OR (10 
-<i>u</i>sec)
+Inclusive OR (10 <i>u</i>sec)
 ior Y Operation Code 04
 </pre>The bits of C(Y) operate on the corresponding bits of the Accumulator to form the inclusive OR. The result is left in the
 Accumulator. The C(Y) are unaffected by this order.
@@ -339,59 +329,49 @@ AC Bit |  Y Bit |  Result
 
   <h4>GENERAL INSTRUCTIONS</h4>
   <pre>
-Load Accumulator (10 
-<i>u</i>sec)
+Load Accumulator (10 <i>u</i>sec)
 lac Y Operation Code 20
 </pre>The C(Y) are placed in the Accumulator. The C(Y) are unchanged. The original C(AC) are lost
   <pre>
-Deposit Accumulator (10 
-<i>u</i>sec)
+Deposit Accumulator (10 <i>u</i>sec)
 dac Y Operation Code 24
 </pre>The C(AC) replace the C(Y) in the memory. The C(AC) are left unchanged by this instruction. The C(Y) are lost.
   <pre>
-Deposit Address Part (10 
-<i>u</i>sec)
+Deposit Address Part (10 <i>u</i>sec)
 dap Y Operation Code 26
 </pre>Bits 6 through 17 of the Accumulator replace the corresponding digits of memory register Y. C(AC) are unchanged as are the
 contents of Bits 0 through 5 of Y. The original contents of Bits 6 through 17 of Y are lost.
   <pre>
-Deposit Instruction Part (10 
-<i>u</i>sec)
+Deposit Instruction Part (10 <i>u</i>sec)
 dip Y Operation Code 30
 </pre>Bits 0 through 5 of the Accumulator replace the corresponding digits of memory register Y. The Accumulator is unchanged as
 are bits 6 through 17 of Y. The original contents of Bits 0 through 5 of Y are lost.
   <pre>
-Load In-Out Register (10 
-<i>u</i>sec)
+Load In-Out Register (10 <i>u</i>sec)
 lio Y Operation Code 22
 </pre>The C(Y) are placed in the In-Out register. C(Y) are unchanged. The original C(IO) are lost.
   <pre>
-Deposit In-Out Register (10 
-<i>u</i>sec)
+Deposit In-Out Register (10 <i>u</i>sec)
 dio Y Operation Code 32
 </pre>The C(IO) replace the C(Y) in memory. The C(IO) are unaffected by this instruction. The original C(Y) are lost.
   <pre>
-Deposit Zero in Memory (10 
-<i>u</i>sec)
+Deposit Zero in Memory (10 <i>u</i>sec)
 dzm Y Operation Code 34
 </pre>Clears (sets equal to plus zero) the contents of register Y.
   <pre>
-Execute (5 
-<i>u</i>sec plus time of instruction executed)
+Execute (5 <i>u</i>sec plus time of instruction executed)
 xct Y Operation Code 10
 </pre>The instruction located in register Y is executed. The Program Counter remains unchanged (unless a jump or skip were
 executed). If a skip instruction is executed (by xct y), the next instructions to be executed will be taken from the address of the
 xct y plus one or the the address of the xct y plus two depending on the skip condition. Execute may be indirectly addressed, and
 the instruction being executed may use indirect addressing. An xct instruction may execute other xct commands.
   <pre>
-Jump (5 
-<i>u</i>sec)
+Jump (5 <i>u</i>sec)
 jmp Y Operation Code 60
 </pre>The next instruction executed will be taken from Memory Register Y. The Progra Counter is reset to Memory Address Y. The
 original contents of the Program Counter are lost.
   <pre>
-Jump and Save Program Counter (5 
-<i>u</i>sec)
+Jump and Save Program Counter (5 <i>u</i>sec)
 jsp Y Operation Code 62
 </pre>The contents of the Program Counter are transferred to bits 6 through 17 of the AC. The state of the overflow flip-flop is
 transferred to bit zero, the condition of the Extend flip-flop to bit 1, and the contents of the Extended Program Counter to bits
@@ -399,8 +379,7 @@ transferred to bit zero, the condition of the Extend flip-flop to bit 1, and the
 jsp. The Program Counter is then reset to Address Y. The next instruction executed will be taken from Memory Register Y. The
 original C(AC) are lost.
   <pre>
-Call Subroutine (10 
-<i>u</i>sec)
+Call Subroutine (10 <i>u</i>sec)
 cal Y Operation Code 16
 </pre>The address part of the instruction, Y, is ignored. The contents of the AC are deposited in Memory Register 100. The contents
 of the Program Counter (holding the address of the instruction following the cal) are transferred to bits 6 through 17 of the AC.
@@ -408,8 +387,7 @@ The state of the overflow flip-flop, the Extend flip-flop, and Extended Program 
 instruction executed is taken from Memory Register 101. The cal instruction requires that the indirect bit be zero. The instruction
 may be used as part of a master routine to call subroutines.
   <pre>
-Jump and Deposit Accumulator (10 
-<i>u</i>sec)
+Jump and Deposit Accumulator (10 <i>u</i>sec)
 jda Y Operation Code 17
 </pre>The contents of the AC are deposited in Memory Register Y. The contents of the Program Counter (holding the address of the
 instruction following the jda) are transferred to bits 6 through 17 of the AC. The state of the overflow flip-flop, the Extend
@@ -419,21 +397,18 @@ instruction is equivalent to the instruction dac Y followed by jsp Y + 1. Skip i
 Operation Code 50 The C(Y) are compared with the C(AC). If the two numbers are different, the Program Counter is indexed one extra
 position and the next instruction in the sequence is skipped. The C(AC) and the C(Y) are unaffected by this operation.
   <pre>
-Skip if Accumulator and Y are the same (10 
-<i>u</i>sec)
+Skip if Accumulator and Y are the same (10 <i>u</i>sec)
 sas Y Operation Code 52
 </pre>The C(Y) are compared with the C(AC). If the two numbers are identical, the Program Counter is indexed one extra position and
 the next instruction in the sequence is skipped. The C(AC) and the C(Y) are unaffected by this operation.
   <h4>AUGMENTED INSTRUCTIONS</h4>
   <pre>
-Load Accumulator with N (5 
-<i>u</i>sec)
+Load Accumulator with N (5 <i>u</i>sec)
 law N Operation Code 70
 </pre>The number in the memory address bits of the instruction word is placed in the Accumulator. If the indirect address bit is
 ONE, (-N) is put in the Accumulator.
   <pre>
-Shift Group (5 
-<i>u</i>sec)
+Shift Group (5 <i>u</i>sec)
 sft Operation Code 66
 </pre>This group of instructions will rotate of shift the Accumulator and/or the In-Out Register. When the two registers operate
 combined, the In-Out Register is considered to be and 18-bit magnitude extension of the right end of the Accumulator.
@@ -449,80 +424,67 @@ combined, the In-Out Register is considered to be and 18-bit magnitude extension
   incorrectly (i.e., judging from the indicator lights of the control console). This occurs because some shift group instructions
   overlap into the beginning of the next instruction.</p>
   <pre>
-Rotate Acumulator Right (5 
-<i>u</i>sec)
+Rotate Acumulator Right (5 <i>u</i>sec)
 rar N Operation Code 671
 </pre>Rotates the bits of the Accumulator right N positions, where N is the number of ONE&#39;s in Bits 9-17 of the instruction
 word.
   <pre>
-Rotate Acumulator Left (5 
-<i>u</i>sec)
+Rotate Acumulator Left (5 <i>u</i>sec)
 ral N Operation Code 661
 </pre>Rotates the bits of the Accumulator left N positions, where N is the number of ONE&#39;s in Bits 9-17 of the instruction
 word.
   <pre>
-Shift Acumulator Right (5 
-<i>u</i>sec)
+Shift Acumulator Right (5 <i>u</i>sec)
 sar N Operation Code 675
 </pre>Shifts the contents of the Accumulator Right N positions, where N is the number of ONE&#39;s in Bits 9-17 of the instruction
 word.
   <pre>
-Shift Acumulator Left (5 
-<i>u</i>sec)
+Shift Acumulator Left (5 <i>u</i>sec)
 sal N Operation Code 665
 </pre>Shifts the contents of the Accumulator left N positions, where N is the number of ONE&#39;s in Bits 9-17 of the instruction
 word.
   <pre>
-Rotate In-Out Register Right (5 
-<i>u</i>sec)
+Rotate In-Out Register Right (5 <i>u</i>sec)
 rir N Operation Code 672
 </pre>Rotates the bits of the In-Out Register right N positions, where N is the number of ONE&#39;s in Bits 9-17 of the instruction
 word.
   <pre>
-Rotate In-Out Register Left (5 
-<i>u</i>sec)
+Rotate In-Out Register Left (5 <i>u</i>sec)
 ril N Operation Code 662
 </pre>Rotates the bits of the In-Out Register left N positions, where N is the number of ONE&#39;s in Bits 9-17 of the instruction
 word.
   <pre>
-Shift In-Out Register Right (5 
-<i>u</i>sec)
+Shift In-Out Register Right (5 <i>u</i>sec)
 sir N Operation Code 676
 </pre>Shifts the contents of the In-Out Register right N positions, where N is the number of ONE&#39;s in Bits 9-17 of the
 instruction word.
   <pre>
-Shift In-Out Register Left (5 
-<i>u</i>sec)
+Shift In-Out Register Left (5 <i>u</i>sec)
 sil N Operation Code 666
 </pre>Shifts the contents of the In-Out Register left N positions, where N is the number of ONE&#39;s in Bits 9-17 of the
 instruction word.
   <pre>
-Rotate AC and IO Right (5 
-<i>u</i>sec)
+Rotate AC and IO Right (5 <i>u</i>sec)
 rcr N Operation Code 673
 </pre>Rotates the bits of the combined registers right in a single ring N positions, where N is the number of ONE&#39;s in Bits
 9-17 of the instruction word.
   <pre>
-Rotate AC and IO Left (5 
-<i>u</i>sec)
+Rotate AC and IO Left (5 <i>u</i>sec)
 rcl N Operation Code 663
 </pre>Rotates the bits of the combined registers left in a single ring N positions, where N is the number of ONE&#39;s in Bits 9-17
 of the instruction word.
   <pre>
-Shift AC and IO Right (5 
-<i>u</i>sec)
+Shift AC and IO Right (5 <i>u</i>sec)
 scr N Operation Code 677
 </pre>Shifts the contents of the combined registers right N positions, where N is the number of ONE&#39;s in Bits 9-17 of the
 instruction word.
   <pre>
-Shift AC and IO Left (5 
-<i>u</i>sec)
+Shift AC and IO Left (5 <i>u</i>sec)
 scl N Operation Code 667
 </pre>Shifts the contents of the combined registers left N positions, where N is the number of ONE&#39;s in Bits 9-17 of the
 instruction word.
   <pre>
-Skip Group (5 
-<i>u</i>sec)
+Skip Group (5 <i>u</i>sec)
 skp Operation Code 64
 </pre>This group of instructions senses the state of various flip-flops and switches in the machine. The address portion of the
 instruction selects the particular function to be sensed. All members of this group have the same operation code. The instructions
@@ -532,26 +494,22 @@ occur if the overflow flip-flop equals ZERO or if the In-Out Register is positiv
   <p>The intent of any skip instruction can be reversed by making Bit 5 (normally the Indirect Address Bit) equal to One. For
   example, the Skip on Zero Accumulator instruction, with Bit euqal to one, becomes Do Not Skip on Zero Accumulator.</p>
   <pre>
-Skip on ZERO Accumulator (5 
-<i>u</i>sec)
+Skip on ZERO Accumulator (5 <i>u</i>sec)
 sza Address 0100
 </pre>If the Accumulator is equal to plus ZERO (all bits are ZERO), the Program Counter is advanced one extra position and the next
 instruction in the sequence is skipped.
   <pre>
-Skip on Plus Accumulator (5 
-<i>u</i>sec)
+Skip on Plus Accumulator (5 <i>u</i>sec)
 spa Address 0200
 </pre>If the sign bit of the Accumulator is ZERO, the Program Counter is advanced one extra position and the next instruction in
 the sequence is skipped.
   <pre>
-Skip on Minus Accumulator (5 
-<i>u</i>sec)
+Skip on Minus Accumulator (5 <i>u</i>sec)
 sma Address 0400
 </pre>If the sign bit of the Accumulator is ONE, the Program Counter is advanced one extra position and the next instruction in the
 sequence is skipped.
   <pre>
-Skip on ZERO Overflow (5 
-<i>u</i>sec)
+Skip on ZERO Overflow (5 <i>u</i>sec)
 szo Address 1000
 </pre>If the overflow flip-flop is a ZERO, the Program Counter is advanced one extra position and the next instruction in the
 sequence is skipped. The overflow flip-flop is cleared by the instruction. This flip-flop is set only by an addition or subtraction
@@ -559,40 +517,34 @@ that exceeds the capacity of the Accumulator. (See definition of add and subtrac
 cleared by arithmetic operations which do not cause an overflow. Thus, a whole series of arithmetic operations can be checked for
 correctness by a single szo. The overflow flip-flop is cleared by the &quot;Start&quot; Switch.
   <pre>
-Skip on Plus In-Out Register (5 
-<i>u</i>sec)
+Skip on Plus In-Out Register (5 <i>u</i>sec)
 spi Address 2000
 </pre>If the sign digit of the In-Out Register is ZERO, the Program Counter is indexed one extra position and the next instruction
 in the sequence is skipped.
   <pre>
-Skip on Plus ZERO Switch (5 
-<i>u</i>sec)
+Skip on Plus ZERO Switch (5 <i>u</i>sec)
 szs Addresses 0010, 0020, ... 0070
 </pre>If the selected Sense Switch is ZERO, the Program Counter is advanced one extra position and the next instruction in the
 sequence is skipped. Address 10 senses the position of Sense Switch 1, Address 20 Switch 2, etc. Address 70 senses all the switches
 If 70 is selected all 6 switches must be ZERO to cause the skip.
   <pre>
-Operate Group (5 
-<i>u</i>sec)
+Operate Group (5 <i>u</i>sec)
 opr Operation Code 76
 </pre>This instruction group performs miscellaneous operations on various Central Processor Registers. The address portion of the
 instruction specifies the action to be performed.
   <p>The instructions in the Operate Group can be combined to give the union of the functions. The instruction opr 3200 will clear
   the AC, put TW to AC, and complement AC.</p>
   <pre>
-Clear In-Out Register (5 
-<i>u</i>sec)
+Clear In-Out Register (5 <i>u</i>sec)
 cli Addres 4000
 </pre>Clears (sets equal to plus zero) the In-Out Register.
   <pre>
-Load Accumulator from Test Word (5 
-<i>u</i>sec)
+Load Accumulator from Test Word (5 <i>u</i>sec)
 lat Address 2000
 </pre>Forms the inclusive OR of the C(AC) and the contents of the Test Word. This instruction is usually combined with Address 0200
 (Clear Accumulator), so that C(AC) wil equal the contents of the Test Word Switches.
   <pre>
-Load Accumulator with Program Counter (5 
-<i>u</i>sec)
+Load Accumulator with Program Counter (5 <i>u</i>sec)
 lap Address 0100
 </pre>Forms the inclusive OR of the C(AC) and the contents of the Program Counter (which contains the address of the instruction
 following the lap) in AC bits 6 through 17. Also, the inclusive OR of AC bit zero and the state of the overflow flip-flop is formed
@@ -600,8 +552,7 @@ in AC bit zero. This instruction is usually combined with address 0200 (clear ac
 contents of the overflow flip-flop (in AC bit zero) and the contents of the Program Counter (in AC bits 6 through 17). The contents
 of the Extend flip-flop are transferred to AC bit 1, the contents of the Extended Program Counter to bits 2, 3, 4, and 5.
   <pre>
-Complement Accumulator (5 
-<i>u</i>sec)
+Complement Accumulator (5 <i>u</i>sec)
 cma Address 1000
 </pre>Complements (changes all ones to zeroes and all zeroes to ones) the contents of the Accumulator.
   <pre>
@@ -610,25 +561,21 @@ hlt Address 0400
 </pre>Stops the computer. Clear Accumulator (5 usec) cla Address 0200 Clears (sets equal to plus zero) the contents of the
 Accumulator.
   <pre>
-Clear Selected Program Flag (5 
-<i>u</i>sec)
+Clear Selected Program Flag (5 <i>u</i>sec)
 clf Address 0001 to 0007
 </pre>Clears the selected program flag. Address 01 clears Program Flag 1, 02 clears Program Flag 2, etc. Address 07 clears all
 program flags.
   <pre>
-Set Selected Program Flag (5 
-<i>u</i>sec)
+Set Selected Program Flag (5 <i>u</i>sec)
 stf Address 0011 to 0017
 </pre>Sets the selected program flag. Address 11 sets Program Flag 1; 12 sets Program Flag 2, etc. Address 17 sets all program
 flags.
   <pre>
-No Operation (5 
-<i>u</i>sec)
+No Operation (5 <i>u</i>sec)
 nop Address 0000
 </pre>The state of the computer is unaffected by this operation, and the Program Counter continues in sequence.
   <pre>
-In-Out Transfer Group (5 
-<i>u</i>sec without in-out wait
+In-Out Transfer Group (5 <i>u</i>sec without in-out wait
 iot Operation Code 72
 </pre>The variations within this group of instructions perform all the in-out control and information transfer functions. If Bit 5
 (normally the Indirect Address bit) is a ONE, the computer will enter a special waiting state until the completion pulse from the
@@ -801,15 +748,13 @@ Positions  Status Register Defintions
   automatic multiply and divide times are not allowable, switches are provided to select programmed multiply and divide, using the
   following instructions:
   <pre>
-Multiply Step (10 
-<i>u</i>sec)
+Multiply Step (10 <i>u</i>sec)
 mus Y Operation Code 54
 </pre>Bit 17 of the In-Out Register is a ONE, the C(Y) are added to C(AC). If IO Bit 17 is a ZERO, the addition does not take
 place. In either case, the C(AC) and C(IO) are rotated right one place. AC Bit 0 is made ZERO by this rotate. This instruction is
 used in the multiply subroutine.
   <pre>
-Divide Step (10 
-<i>u</i>sec)
+Divide Step (10 <i>u</i>sec)
 dis Y Operation Code 56
 </pre>The Accumulator and the In-Out Register are rotated left one place. IO Bit 17 receives the complement of AC Bit 0. If IO Bit
 17 is ONE, the C(Y) are subtraced from C(AC).
@@ -824,8 +769,7 @@ dis Y Operation Code 56
   Start of Read-In Push-Buttons. During the operation of the program, the extend or normal mode can be selected as required through
   the use of two instructions provided with this options:
   <pre>
-Enter Extend Mode (5 
-<i>u</i>sec)
+Enter Extend Mode (5 <i>u</i>sec)
 eem 724074
 </pre>This instruction places the computer in the single-level, indirect address mode called &quot;extend&quot;. In this mode, all
 memory reference instructions that are indirectly addressed refer to the location of a word which is taken as a 16-bit effective
@@ -839,8 +783,7 @@ instruction in location 7777 is followed by the instruction in location 0000 of 
 through 5. In the extend mode, the cal instruction used memory locations 0100 and 0101 in memory module designated by the extended
 Program Counter, PC bits 2 through 5.
   <pre>
-Leave Extend Mode (5 
-<i>u</i>sec)
+Leave Extend Mode (5 <i>u</i>sec)
 lem 720074
 </pre>This instruction places the computer in the multiple-level, indirect address mode called &quot;normal&quot;. In this mode,
 the PDP-1 operates as usual and all addresing refers to the 4096 words in the memory module designated by the program counter
@@ -1126,8 +1069,7 @@ information Two rcc instructions read the upper and lower column binary informat
   51 Control.
   <p>Five instructions are added to the PDP-1 with the installation of this option.</p>
   <pre>
-Magnetic Tape Select Mode (5 
-<i>u</i>sec)
+Magnetic Tape Select Mode (5 <i>u</i>sec)
 msm 720073
 </pre>Clears the Control Unit Command Buffer, depostis the 8 least significant bits of the Input-Output register in the Command
 Buffer, and selects a mode of operation based on the definition of each of the 8 bits as follows:
@@ -1171,8 +1113,7 @@ x6 (transport) = 0 No Transport
                = 7 Not Used
 </pre>Rewind constitutes a special case wherein x5 must be 4, 5, 6, or 7 because reverse motion must be indicated.
   <pre>
-Magnetic Tape Check Status (5 
-<i>u</i>sec)
+Magnetic Tape Check Status (5 <i>u</i>sec)
 msc 720034
 </pre>Set IO bits 0 through 5 for subsequent program interrogation as follows:
   <pre>
@@ -1201,8 +1142,7 @@ IO Bit Positions   If One                If Zero
   which selects the transport to be checked, but does not operate that transport, then the mcs instruction. Never, however, issue a
   msm instruction to the Control Unit if any transport is reading or writing.
   <pre>
-Magnetic Tape Clear Buffer (5 
-<i>u</i>sec)
+Magnetic Tape Clear Buffer (5 <i>u</i>sec)
 mcb 720070
 </pre>Clears the Character Buffer and the Write Buffer. When writing IBM format, the end-of-record mark is written onto tape by
 executing a mcb instruction. Each of the 7 bits of the end-of-record mark represents the longitudinal parity of all all the bits of
@@ -1211,8 +1151,7 @@ which calls for tape read or tape write.
   <p>If this is not done, the Character Buffer may never detect a character read from tape or an incorrect end-of-record mark may
   be written because the original state of the Write Buffer was unknown.</p>
   <pre>
-Magnetic Tape Write a Character (5 
-<i>u</i>sec)
+Magnetic Tape Write a Character (5 <i>u</i>sec)
 mwc 720071
 </pre>Each mwc instruction clears the Character Buffer, transfers the 6 most significant bits of the Input- Output Register to the
 Character Buffer (where the correct lateral parity bit is added) and writes the final, 7-bit character onto tape.
@@ -1223,8 +1162,7 @@ Character Buffer (where the correct lateral parity bit is added) and writes the 
   260 microseconds spaces tape such that 3 missing characters will be interpreted at this point when reading and hence, the read
   operation will recognize an end-of-record.</p>
   <pre>
-Magnetic Tape Read Character (5 
-<i>u</i>sec)
+Magnetic Tape Read Character (5 <i>u</i>sec)
 mrc 720072
 </pre>Each mrc instruction transfers the contents of the Character Buffer (six data bits ... the parity bit having been checked and
 dropped-out) to the 6 least significant bit positions of the Input-Output Register, clears the Character Buffer, and clears Program
@@ -1319,8 +1257,7 @@ STOP-CONTINUE REGISTER (SC)
 actions to be taken immediately after the tape operation has been completed.
   <p>Eight basic instructions are added to the PDP-1 with the installation of this operation:</p>
   <pre>
-Magnetic Tape Unit and Final (5 
-<i>u</i>sec)
+Magnetic Tape Unit and Final (5 <i>u</i>sec)
 muf 72ue76
 </pre>This instruction performs the following functions: Bits 6 and 7 of the instruction are used to select on of three (0-2)
 Magnetic Tape Control Units (MTCU) attached to the PDP-1. Bits 15, 16, and 17 of the Accumulator replace the C(TU). These bits are
@@ -1372,8 +1309,7 @@ Early Completion and Stop      mep       01      21      41
 Early Completion and Continue  mec       03      23      43
 </pre>
   <pre>
-Magnetic Tape Initial and Command (5 
-<i>u</i>sec)
+Magnetic Tape Initial and Command (5 <i>u</i>sec)
 mic 72uc75
 </pre>This instruction performs the following functions:
   <ul>
@@ -1515,8 +1451,7 @@ until the C(CA) = C(FA), the end of record is found, or a read-compare error occ
     <li>the address of the last word taken from memory and successfully compared is equal to the C(CA) - 1.</li>
   </ul>The memory contents of the PDP-1 are unchaged by magnetic tape read-compare operations.
   <pre>
-Magnetic Tape Reset Final (5 
-<i>u</i>sec)
+Magnetic Tape Reset Final (5 <i>u</i>sec)
 mrf 72u067
 </pre>This instruction performs the following functions:
   <ul>
@@ -1532,8 +1467,7 @@ mrf 72u067
   usual case, both the mrf and mri must be given within the 100 microsecond period.</p>
   <p>The octal digit, u, within the mrf instruction can be 0, 2, or 4 to select MTCU 0, 1, or 2, respectively.</p>
   <pre>
-Magnetic Tape Reset Initial (5 
-<i>u</i>sec)
+Magnetic Tape Reset Initial (5 <i>u</i>sec)
 mri 72Ug66
 </pre>This instruction performs the following functions:
   <ul>
@@ -1566,8 +1500,7 @@ Read to Read-Compare, Odd                         mrc      00     20     40
 Continue to Read-Compare                          mcc      00     20     40
 </pre>
   <pre>
-Magnetic Tape Examine States (5 
-<i>u</i>sec)
+Magnetic Tape Examine States (5 <i>u</i>sec)
 mes 72u035
 </pre>This instruction performs the following functions:
   <ul>
@@ -1610,8 +1543,7 @@ IO Register   State of MTCU and Transport
   equal. This avoids making an erroneous transfer of the C(SR) should it be in a dynamic state.
   <p>The octal digit, u, within the mes instruction can be 0, 2, or 4 to select MTCU 0, 1, or 2, respectively.</p>
   <pre>
-Magnetic Tape Examine Location (5 
-<i>u</i>sec)
+Magnetic Tape Examine Location (5 <i>u</i>sec)
 mel 72u036
 </pre>This instruction performs the following functions:
   <ul>
@@ -1627,16 +1559,14 @@ mel 72u036
 MAINTENANCE INSTRUCTIONS
 </pre>Two special instructions are available for maintenance and diagnostic operations. They by-pass all interlocks of the MTCU.
   <pre>
-Initiate a High Speed Channel Request (5 
-<i>u</i>sec)
+Initiate a High Speed Channel Request (5 <i>u</i>sec)
 inr 72ur67
 </pre>This instruction forces the selected MTCU to initiate a High Speed Channel request. The contents of the memory location
 specified by the Current Address Register are transferred to the Data Word Buffer.
   <p>The octal digits, ur, within the inr instruction can be 02, 22, or 42 to select MTCU 0, 1, or 2, respectively and to initiate
   the request.</p>
   <pre>
-Clear Command Register (5 
-<i>u</i>sec)
+Clear Command Register (5 <i>u</i>sec)
 ccr 772s067
 </pre>This instruction forces the C(CR) and the C(TU) of the selected MTCU to be set to zero and places the selected MTCU in a
 non-busy state. This, in turn, causes the selected Tape Transport to stop. It is the only way, under program control, to bring the
@@ -1815,8 +1745,7 @@ MB Bit  State  Description
 Max. Switching          Number of Bits
 Point Error       6     7    8    9   10  11
 ---------------------------------------------
- +/-0.05%      48 
-<i>u</i>sec  56   64   72  80  88
+ +/-0.05%      48 <i>u</i>sec  56   64   72  80  88
  +/-0.1%         30     35   40   45  50  -
  +/-0.2%         18     21   24   27  -   -
  +/-0.4%         15    17.5  20   -   -   -
@@ -1965,8 +1894,7 @@ STOP FORMS signal is issued to the printer, and the PAS Flag flip-flop is set to
     </h4>
     <pre>
 <tt>                                                                   OPER. TIME
-INSTRUCTION  CODE #  EXPLANATION                                     (
-<i>u</i>sec)
+INSTRUCTION  CODE #  EXPLANATION                                     (<i>u</i>sec)
 ------------------------------------------------------------------------------
 add Y        40      Add C(Y) to C(AC)                                 10
 and Y        02      Logical AND C(Y) with C(AC)                       10
@@ -2004,8 +1932,7 @@ xor Y        06      Exclusive OR C(Y) with C(AC)                      10
     </h4>
     <pre>
 <tt>                                                                   OPER. TIME
-INSTRUCTION  CODE #   EXPLANATION                                    (
-<i>u</i>sec)
+INSTRUCTION  CODE #   EXPLANATION                                    (<i>u</i>sec)
 ------------------------------------------------------------------------------
 cla        760200     Clear AC                                         5
 clf        76000f     Clear selected Program Flag (f = flag #)         5
@@ -2204,8 +2131,7 @@ pas        721x45     Print and Space
     </h4>
     <pre>
 <tt>                                                                   OPER. TIME
-INSTRUCTION  CODE #   EXPLANATION                                    (
-<i>u</i>sec)
+INSTRUCTION  CODE #   EXPLANATION                                    (<i>u</i>sec)
 ------------------------------------------------------------------------------
 sma        640400     Dkip on minus AC                                 5
 spa        640200     Skip on plus AC                                  5
@@ -2221,8 +2147,7 @@ szs        6400s0     Skip on ZERO sense switch                        5
     </h4>
     <pre>
 <tt>                                                                     OPER. TIME
-INSTRUCTION  CODE #   EXPLANATION                                      (
-<i>u</i>sec)
+INSTRUCTION  CODE #   EXPLANATION                                      (<i>u</i>sec)
 ------------------------------------------------------------------------------
   ral        661      Rotate AC left                                     5
   rar        671      Rotate AC right                                    5
