@@ -2351,7 +2351,8 @@ Delete           100      -
                 * Used on Type-Out only, not on keyboard
 </tt>
 </pre>
-    <h3>Alphanumeric Codes By Concise Codes</h3>
+
+### Alphanumeric Codes By Concise Codes
     <pre>
 <tt>FIO-DEC  CONCISE  CHARACTER
  CODE     CODE   LOWER UPPER
@@ -2415,8 +2416,10 @@ Delete           100      -
          * Used on Type-Out only, not on keyboard
 </tt>
 </pre>
-    <h3>Character Set for DEC Type 64 Line Printer</h3>
-    <pre>
+
+### Character Set for DEC Type 64 Line Printer
+
+<pre>
 <tt>CHARACTER SEQUENCE            CHARACTER SEQUENCE
  AND CODE (OCTAL)  CHARACTER   AND CODE (OCTAL)   CHARACTER
 ------------------------------------------------------------------------
