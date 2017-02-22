@@ -1,6 +1,6 @@
 ## Sources for Help
 
-* SimH [Frequently Asked Questions](http://simh.trailing-edge.com/simh_faq.txt) (FAQ).
+* SimH [[Frequently Asked Questions|simh_faq.txt]] (FAQ).
 * Mirian Crzig Lennox, ["Building an ITS from scratch on the Supnik PDP-10 simulator"](http://www.cosmic.com/u/mirian/its/itsbuild.html) - a step-by-step guide for bringing PDP-10 ITS up under SimH.
 * Phil Wherry, ["Running VAX/VMS Under Linux Using SimH"](http://www.wherry.com/gadgets/retrocomputing/vax-simh.html) - a step-by-step guide for bringing VAX/VMS up under SimH on a Linux host.
 * Lars Brinkhoff, ["NetBSD SimH How-To"](http://www.netbsd.org/Ports/vax/emulator-howto.html) - a step-by-step guide for bringing NetBSD for the VAX up under SimH.
