@@ -1,6 +1,6 @@
 For details on the simulated implementation of each system, please click on the appropriate link.  Except where noted, all simulators have been developed by Bob Supnik.
 
-* Data General [[Nova|nova.html]] (substantially revised by Bruce Ray)
+* Data General [[Nova|Nova Simulator Configuration]] (substantially revised by Bruce Ray)
 * Data General Eclipse (developed by Charles Owen)
 * Digital Equipment Corporation [[PDP-1|PDP 1 Simulator Configuration]]
 * Digital Equipment Corporation [[PDP-4|PDP 4 Simulator Configuration]]
