@@ -35,7 +35,7 @@ Selected microcode listings, specifications, and memoranda from the heyday of Di
 *   MicroVAX:
     *   [Design specification](semi/docs/microdes.txt)
     *   [Microcode documentation](semi/docs/microudoc.txt)
-    *   [Microcode sources](semi/uvax_ucode)
+    *   [Microcode sources](MicroVAX Microcode Sources)
 *   CVAX:
     *   [Chip specification](semi/docs/cvaxspec.txt)
     *   [Design specification](semi/docs/cvaxdesign.txt)
