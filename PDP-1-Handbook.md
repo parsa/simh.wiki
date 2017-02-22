@@ -1,4 +1,3 @@
-  <body>
   <pre>
                            PROGRAMMED DATA
                              PROCESSOR-1
@@ -81,9 +80,8 @@ Copyright 1960, 1961, 1962, 1963 by Digital Equipment Corporation
       <a href="/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/pdp1.html#APPENDIX">APPENDIX</a>
     </li>
   </ul>
-  <h2>
-    <a name="INTRODUCTION">INTRODUCTION</a>
-  </h2>The Programmed Data Processor (PDP-1) is a high speed, solid state digital computer designed to operate with many types of
+  ##<a name="INTRODUCTION">INTRODUCTION</a>
+The Programmed Data Processor (PDP-1) is a high speed, solid state digital computer designed to operate with many types of
   input-output devices with no internal machine changes. It is a single address, single instruction, stored program computer with
   powerful program features. Five-megacycle circuits, a magnetic core memory and fully parallel processing make possible a
   computation rate of 100,000 additions per second. The PDP-1 is unusually versatile. It is easy to install, operate and maintain.
@@ -129,9 +127,8 @@ Copyright 1960, 1961, 1962, 1963 by Digital Equipment Corporation
   <p>The PDP-1 is also available with the optional Sequence Break System. This is a multi-channel priority interrupt feature which
   permits concurrent operation of several in-out devices. A one-channel Sequence Break System is included in the standard PDP-1.
   Optional Sequence Break Systems consist of 16, 32, 64, 128, and 256 channels.</p>
-  <h2>
-    <a name="PROGRAMMING_PDP-1">PROGRAMMING PDP-1</a>
-  </h2>The Central Processor of PDP-1 contains the Control Element, the Memory Buffer Register, the Arithmetic Element, and the
+  <h2><a name="PROGRAMMING_PDP-1">PROGRAMMING PDP-1</a></h2>
+  The Central Processor of PDP-1 contains the Control Element, the Memory Buffer Register, the Arithmetic Element, and the
   Memory Addressing Element. The Control Element governs the complete operation of the computer including memory timing,
   instruction performance and the initiation of input-output commands. The Arithmetic Element, which includes the Accumulator and
   the In-Out Register, performs the arithmetic operations. The Memory Addressing Element, which includes the Program Counter and
@@ -299,48 +296,47 @@ Logical AND (10
 and Y Operation Code 02
 </pre>The bits of C(Y) operate on the corresponding bits of the Accumulator to form the logical AND. The result is left in the
 Accumulator. The C(Y) are unaffected by this instruction.
-  <pre>
-LOGICAL AND TABLE
 
-AC Bit    Y Bit    Result
--------------------------
-  0         0        0
-  0         1        0
-  1         0        0
-  1         1        1
-</pre>
+#### LOGICAL AND TABLE
+
+AC Bit |  Y Bit |  Result
+-------|--------|--------
+  0    |    0   |    0
+  0    |    1   |    0
+  1    |    0   |    0
+  1    |    1   |    1
   <pre>
 Exclusive OR (10 
 <i>u</i>sec)
 xor Y Operation Code 06
 </pre>The bits of C(Y) operate on the corresponding bits of the Accumulator to form the exclusive OR. The result is left in the
 Accumulator. The C(Y) are unaffected by this order.
-  <pre>
-EXCLUSIVE OR TABLE
 
-AC Bit    Y Bit    Result
--------------------------
-  0         0        0
-  0         1        1
-  1         0        1
-  1         1        0
-</pre>
+#### EXCLUSIVE OR TABLE
+
+AC Bit |  Y Bit |  Result
+-------|--------|--------
+  0    |    0   |    0
+  0    |    1   |    1
+  1    |    0   |    1
+  1    |    1   |    0
+
   <pre>
 Inclusive OR (10 
 <i>u</i>sec)
 ior Y Operation Code 04
 </pre>The bits of C(Y) operate on the corresponding bits of the Accumulator to form the inclusive OR. The result is left in the
 Accumulator. The C(Y) are unaffected by this order.
-  <pre>
-INCLUSIVE OR TABLE
 
-AC Bit    Y Bit    Result
--------------------------
-  0         0        0
-  0         1        1
-  1         0        1
-  1         1        1
-</pre>
+#### INCLUSIVE OR TABLE
+
+AC Bit |  Y Bit |  Result
+-------|--------|--------
+  0    |    0   |    0
+  0    |    1   |    1
+  1    |    0   |    1
+  1    |    1   |    1
+
   <h4>GENERAL INSTRUCTIONS</h4>
   <pre>
 Load Accumulator (10 
@@ -653,12 +649,8 @@ sequence.
   the optional in-out devices, in particular the magnetic tape, Bits 7 through 11 specify particular functions such as forward,
   backward etc. If a large number of specialized devices are to be attached, these bits may be used to further the in-out transfer
   instruction to perform totally distinct functions.</p>
-  <h2>
-    <a name="STANDARD_AND_OPTIONAL_EQUIPMENT">STANDARD AND OPTIONAL EQUIPMENT</a>
-  </h2>
-  <h3>
-    <a name="Standard_Equipment">Standard Equipment</a>
-  </h3>
+  <h2><a name="STANDARD_AND_OPTIONAL_EQUIPMENT">STANDARD AND OPTIONAL EQUIPMENT</a></h2>
+  <h3><a name="Standard_Equipment">Standard Equipment</a></h3>
   <h4>PERFORATED TAPE READER</h4>The Perforated Tape Reader of the PDP-1 is a photoelectric device capable of reading 400 lines per
   second. Three lines form the standard 18-bit word when reading binary punched 8-hole tape. Five, six and seven hole tape may also
   be read.
@@ -1907,9 +1899,7 @@ pas Address 1x45
 on of 8 format channels). It sets the End-of-Line flip-flop to the ONE state, and strobes spacing control bits MB9, MB10, and MB11
 into the control unit, where they are compared with information sent back by the printer during spacing. When comparison is made, a
 STOP FORMS signal is issued to the printer, and the PAS Flag flip-flop is set to the ONE state.
-  <h2>
-    <a name="PROGRAM_LIBRARY">STANDARD DEC PROGRAM LIBRARY FOR PDP-1</a>
-  </h2>The standard library is designed to provide the nucleus of a growing system of programs and subroutines for the PDP-1. It
+  <h2><a name="PROGRAM_LIBRARY">STANDARD DEC PROGRAM LIBRARY FOR PDP-1</a></h2>The standard library is designed to provide the nucleus of a growing system of programs and subroutines for the PDP-1. It
   consists of two broad categories of programs: (1) General and (2) Maintenance, all of which operate with the Standard PDP-1.
   <h3>GENERAL</h3>
   <h2>MACRO ASSEMBLY PROGRAM</h2>MACRO is a two-pass assembly program which produces a self-loading, machine language version of a
@@ -1961,19 +1951,17 @@ STOP FORMS signal is issued to the printer, and the PAS Flag flip-flop is set to
     <li>
     <tt>Octal Typeout, a short routine for octal output to typewriter</tt>
     <h3>
-      <tt>MAINTENANCE</tt>
+      MAINTENANCE
     </h3>
     <tt>A complete set of standard test tapes and their description and use is delivered with each PDP-1.</tt>
     <h2>
-      <tt>
         <a name="APPENDIX">APPENDIX</a>
-      </tt>
     </h2>
     <h3>
-      <tt>Abbreviated Instruction List</tt>
+      Abbreviated Instruction List
     </h3>
     <h4>
-      <tt>BASIC INSTRUCTIONS</tt>
+      BASIC INSTRUCTIONS
     </h4>
     <pre>
 <tt>                                                                   OPER. TIME
@@ -2012,7 +2000,7 @@ xor Y        06      Exclusive OR C(Y) with C(AC)                      10
 </tt>
 </pre>
     <h4>
-      <tt>OPERATE GROUP</tt>
+      OPERATE GROUP
     </h4>
     <pre>
 <tt>                                                                   OPER. TIME
@@ -2031,10 +2019,10 @@ stf        76001f     Set selected Program Flag                        5
 </tt>
 </pre>
     <h4>
-      <tt>IN-OUT TRANSFER GROUP</tt>
+      IN-OUT TRANSFER GROUP
     </h4>
     <h5>
-      <tt>PERFORATED TAPE READER</tt>
+      PERFORATED TAPE READER
     </h5>
     <pre>
 <tt>INSTRUCTION  CODE #   EXPLANATION 
@@ -2045,7 +2033,7 @@ rrb        720030     Read Reader Buffer
 </tt>
 </pre>
     <h5>
-      <tt>PERFORATED TAPE PUNCH</tt>
+      PERFORATED TAPE PUNCH
     </h5>
     <pre>
 <tt>INSTRUCTION  CODE #   EXPLANATION 
@@ -2055,7 +2043,7 @@ ppb        720006     Punch Perforated Tape Binary
 </tt>
 </pre>
     <h5>
-      <tt>ALPHANUMERIC ON-LINE TYPEWRITER</tt>
+      ALPHANUMERIC ON-LINE TYPEWRITER
     </h5>
     <pre>
 <tt>INSTRUCTION  CODE #   EXPLANATION 
@@ -2065,7 +2053,7 @@ tyi        720004     Type In
 </tt>
 </pre>
     <h5>
-      <tt>SEQUENCE BREAK SYSTEM TYPE 120</tt>
+      SEQUENCE BREAK SYSTEM TYPE 120
     </h5>
     <pre>
 <tt>INSTRUCTION  CODE #   EXPLANATION 
@@ -2080,7 +2068,7 @@ cac        720053     Clear All Channels
 </tt>
 </pre>
     <h5>
-      <tt>HIGH SPEED DATA CONTROL TYPE 131</tt>
+      HIGH SPEED DATA CONTROL TYPE 131
     </h5>
     <pre>
 <tt>INSTRUCTION  CODE #   EXPLANATION 
@@ -2093,7 +2081,7 @@ shr        720446     Set High Speed Channel Request
 </tt>
 </pre>
     <h5>
-      <tt>PRECISION CRT DISPLAY TYPE 30</tt>
+      PRECISION CRT DISPLAY TYPE 30
     </h5>
     <pre>
 <tt>INSTRUCTION  CODE #   EXPLANATION 
@@ -2102,7 +2090,7 @@ dpy        720007     Display One Point
 </tt>
 </pre>
     <h5>
-      <tt>SYMBOL GENERATOR TYPE 33</tt>
+      SYMBOL GENERATOR TYPE 33
     </h5>
     <pre>
 <tt>INSTRUCTION  CODE #   EXPLANATION 
@@ -2115,7 +2103,7 @@ sdb        722007     Load Buffer, No Intensity
 </tt>
 </pre>
     <h5>
-      <tt>ULTRA-PRECISION CRT DISPLAY TYPE 31</tt>
+      ULTRA-PRECISION CRT DISPLAY TYPE 31
     </h5>
     <pre>
 <tt>INSTRUCTION  CODE #   EXPLANATION 
@@ -2124,7 +2112,7 @@ dpp        720407     Display One Point on Ultra Precision CRT
 </tt>
 </pre>
     <h5>
-      <tt>CARD PUNCH CONTROL TYPE 40-1</tt>
+      CARD PUNCH CONTROL TYPE 40-1
     </h5>
     <pre>
 <tt>INSTRUCTION  CODE #   EXPLANATION 
@@ -2134,7 +2122,7 @@ pac        720043     Punch a Card
 </tt>
 </pre>
     <h5>
-      <tt>CARD READER TYPE 421</tt>
+      CARD READER TYPE 421
     </h5>
     <pre>
 <tt>INSTRUCTION  CODE #   EXPLANATION 
@@ -2145,7 +2133,7 @@ rcc        720032     Read Card Column
 </tt>
 </pre>
     <h5>
-      <tt>PROGRAMMED MAGNETIC TAPE CONTROL TYPE 51</tt>
+      PROGRAMMED MAGNETIC TAPE CONTROL TYPE 51
     </h5>
     <pre>
 <tt>INSTRUCTION  CODE #   EXPLANATION 
@@ -2158,7 +2146,7 @@ mrc        720072     Read Character
 </tt>
 </pre>
     <h5>
-      <tt>AUTOMATIC MAGNETIC TAPE CONTROL TYPE 52</tt>
+      AUTOMATIC MAGNETIC TAPE CONTROL TYPE 52
     </h5>
     <pre>
 <tt>INSTRUCTION  CODE #   EXPLANATION 
@@ -2174,7 +2162,7 @@ ccr        72s067     Clear Command Register
 </tt>
 </pre>
     <h5>
-      <tt>AUTOMATIC MAGNETIC TAPE CONTROL TYPE 510</tt>
+      AUTOMATIC MAGNETIC TAPE CONTROL TYPE 510
     </h5>
     <pre>
 <tt>INSTRUCTION  CODE #   EXPLANATION 
@@ -2189,7 +2177,7 @@ cgo        720073     Clear Go
 </tt>
 </pre>
     <h5>
-      <tt>MULTIPLEXED A-D CONVERTER TYPE 138/139</tt>
+      MULTIPLEXED A-D CONVERTER TYPE 138/139
     </h5>
     <pre>
 <tt>INSTRUCTION  CODE #   EXPLANATION 
@@ -2201,7 +2189,7 @@ icv        720060     Index Multiplexer
 </tt>
 </pre>
     <h5>
-      <tt>AUTOMATIC LINE PRINTER TYPE 64</tt>
+      AUTOMATIC LINE PRINTER TYPE 64
     </h5>
     <pre>
 <tt>INSTRUCTION  CODE #   EXPLANATION 
@@ -2212,7 +2200,7 @@ pas        721x45     Print and Space
 </tt>
 </pre>
     <h4>
-      <tt>SKIP GROUP</tt>
+      SKIP GROUP
     </h4>
     <pre>
 <tt>                                                                   OPER. TIME
@@ -2229,7 +2217,7 @@ szs        6400s0     Skip on ZERO sense switch                        5
 </tt>
 </pre>
     <h4>
-      <tt>SHIFT/ROTATE GROUP</tt>
+      SHIFT/ROTATE GROUP
     </h4>
     <pre>
 <tt>                                                                     OPER. TIME
@@ -2554,4 +2542,4 @@ Note: On the PDP-1 400000  to 700000  are negative integers with
 		<i>Last Updated On: Sun Oct 16 16:20:16 1994</i>
     </p>
     <hr /></li>
-  </ul></body>
+  </ul>
