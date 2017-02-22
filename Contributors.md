@@ -1,6 +1,7 @@
 Many individuals have contributed to the Computer History Simulation Project, including:
 
 | Individual | Association |
+| --- | --- |
 | Bill Ackerman | PDP-1 consulting |
 | Anders Ahgren | VMS Ethernet simulation, Windows direct device access |
 | Dave Babcock | IBM 1620 simulator debugging and enhancements |
