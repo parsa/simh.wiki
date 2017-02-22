@@ -91,11 +91,9 @@ equipment is available, including the following:
   
 All in-out operations are performed through the In-Out Register or through the high speed input-output channels.
 
-<p>The PDP-1 is also available with the optional Sequence Break System. This is a multi-channel priority interrupt feature which
-permits concurrent operation of several in-out devices. A one-channel Sequence Break System is included in the standard PDP-1.
-Optional Sequence Break Systems consist of 16, 32, 64, 128, and 256 channels.</p>
+The PDP-1 is also available with the optional Sequence Break System. This is a multi-channel priority interrupt feature which permits concurrent operation of several in-out devices. A one-channel Sequence Break System is included in the standard PDP-1. Optional Sequence Break Systems consist of 16, 32, 64, 128, and 256 channels.
 
-<h2><a name="PROGRAMMING_PDP-1">PROGRAMMING PDP-1</a></h2>
+## <a name="PROGRAMMING_PDP-1">PROGRAMMING PDP-1</a>
 
 The Central Processor of PDP-1 contains the Control Element, the Memory Buffer Register, the Arithmetic Element, and the
 Memory Addressing Element. The Control Element governs the complete operation of the computer including memory timing,
@@ -179,125 +177,131 @@ Sense Switches are present for manual intervention. The use of these switches is
 
 #### CONSOLE LEVER SWITCHES
 
-<h5>START</h5>
+##### START
 
-The first instruction executed comes from the memory location indicated by the Address and Extension Switches. If
-Start is pushed up, the computer enters the Sequence Break Mode before starting; if pushed down, the computer leaves the Sequence
-Break Mode. In either case, the overflow flip-flop is cleared and the Extend Switch condition is read into the Extend flip-flop.
+The first instruction executed comes from the memory location indicated by the Address and Extension Switches. If Start is pushed up, the computer enters the Sequence Break Mode before starting; if pushed down, the computer leaves the Sequence Break Mode. In either case, the overflow flip-flop is cleared and the Extend Switch condition is read into the Extend flip-flop.
 
-<h5>STOP</h5>
+##### STOP
 
 The computer will come to a halt at the completion of the current memory cycle.
 
-<h5>CONTINUE</h5>
+##### CONTINUE
 
 The computer will resume operation starting from the point where it was stopped.
 
-<h5>EXAMINE</h5>
+##### EXAMINE
 
-The contents of the memory register indicated by the Address and Extension Switches will be displayed in the
-Accumulator and Memory Buffer lights.
+The contents of the memory register indicated by the Address and Extension Switches will be displayed in the Accumulator and Memory Buffer lights.
 
-<h5>DEPOSIT</h5>
+##### DEPOSIT
 
-The word in the Test Word Switches will be put in the memory location indicated by the Address and Extension
-Switches.
-<h5>READ IN</h5>
+The word in the Test Word Switches will be put in the memory location indicated by the Address and Extension Switches.
+
+##### READ IN
 
 The Perforated Tape Reader will start operating in the Read-In mode.
-<h5>READER</h5>
+
+##### READER
 
 When pushed up, turns Perforated Tape Reader motor on; when pushed down, turns it off.
-<h5>TAPE FEED</h5>
 
-When switch is pressed, Tape Punch feeds blank tape.
-#### CONSOLE TOGGLE SWITCHES
+##### TAPE FEED
 
-<h5>EXTEND</h5>
+When switch is pressed, Tape Punch feeds blank tape. #### CONSOLE TOGGLE SWITCHES
+
+##### EXTEND
 
 When Start or Read In is pressed, the state of this switch is read into the Extend flip-flop.
-<h5>EXTENSION</h5>
+
+##### EXTENSION
 
 Specify which memory module will be used when Start, Examine, Deposit, or Read In are pressed.
-<h5>ADDRESS</h5>
+
+##### ADDRESS
 
 Specify memory location for Start, Examine, and Deposit.
-<h5>TEST WORD</h5>
+
+##### TEST WORD
 
 Specifies the word to be put in memory when Deposit is pressed. Can be read into the AC under program control.
-<h5>SENSE SWITCHES</h5>
 
-Convenient switches whose conditions may be individually tested by the program.
-#### CONSOLE INDICATOR LIGHTS
+##### SENSE SWITCHES
 
-<h5>RUN</h5>
+Convenient switches whose conditions may be individually tested by the program. #### CONSOLE INDICATOR LIGHTS
+
+##### RUN
 
 On while the computer is executing instructions.
-<h5>CYCLE</h5>
+
+##### CYCLE
 
 On after the completion of one or more instruction cycles with oneor more to follow.
-<h5>DEFER</h5>
+
+##### DEFER
 
 On immediately prior to and during the execution of any deferred cycle.
-<h5>HIGH SPEED CYCLE</h5>
+
+##### HIGH SPEED CYCLE
 
 On while the computer is executing a High Speed Channel Data Transfer.
-<h5>BREAK COUNTER 1</h5>
 
-On while the computer is executing cycle 1 (deposit Accumulator) and cycle 3 (deposit Input-Output
-Register) of a sequence break.
-<h5>BREAK COUNTER 2</h5>
+##### BREAK COUNTER 1
+
+On while the computer is executing cycle 1 (deposit Accumulator) and cycle 3 (deposit Input-Output Register) of a sequence break.
+
+##### BREAK COUNTER 2
 
 On while the computer is executing cycle 2 (deposit Program Counter) and cycle 3 of a sequence break.
-<h5>OVERFLOW</h5>
 
-On if overflow has occurred. (Can only be turned off or cleared by side} executing the Skip on Zero Overflow
-instruction or pressing Start.)
-<h5>READ IN</h5>
+##### OVERFLOW
+
+On if overflow has occurred. (Can only be turned off or cleared by side} executing the Skip on Zero Overflow instruction or pressing Start.)
+
+##### READ IN
 
 On while the computer is reading punched tape in the Read-In mode.
-<h5>SEQUENCE BREAK</h5>
+
+##### SEQUENCE BREAK
 
 On while the computer is in the Sequence Break mode.
-<h5>EXTEND</h5>
+
+##### EXTEND
 
 On while the computer is in the Extend mode.
-<h5>IN-OUT HALT</h5>
+
+##### IN-OUT HALT
 
 On while the computer is executing an Input-Output Transfer wait.
-<h5>IN-OUT COMMANDS</h5>
+
+##### IN-OUT COMMANDS
 
 On while in-out transfer instructions can be executed.
-<h5>IN-OUT SYNC</h5>
 
-On for the time between device completion and end of In-Out wait.
+##### IN-OUT SYNC
 
-#### PROGRAM FLAGS
+On for the time between device completion and end of In-Out wait. #### PROGRAM FLAGS On after the computer has executred the Set Selected Program Flag instruction or an in-out device has been activated, indicating its readiness to be serviced. (Can only be turned off or cleared by executing the Clear Selected Program Flag instruction.) #### REGISTER INDICATOR LIGHTS
 
-On after the computer has executred the Set Selected Program Flag instruction or an in-out device has been
-activated, indicating its readiness to be serviced. (Can only be turned off or cleared by executing the Clear Selected Program
-Flag instruction.)
-
-#### REGISTER INDICATOR LIGHTS
-
-<h5>PROGRAM COUNTER</h5>
+##### PROGRAM COUNTER
 
 Displays 12 or 16 bits which represent the address of the next instruction to be executed.
-<h5>INSTRUCTION</h5>
+
+##### INSTRUCTION
 
 Displays 5 bits which represent the basic operation code of the instruction being executed.
-<h5>MEMORY ADDRESS</h5>
 
-Displays 12 or 16 bits which represent the address of the instruction being executed (during cycle 0) or
-the address of the operand (in succeeding cycles)
-<h5>MEMORY BUFFER</h5>
+##### MEMORY ADDRESS
 
-Displays 18 bits which represent the instruction being executed (operation code and address part during
-cycle 0) or the 18-bit operand (in succeeding cycles)
-<h5>ACCUMULATOR</h5>
+Displays 12 or 16 bits which represent the address of the instruction being executed (during cycle 0) or the address of the operand (in succeeding cycles)
+
+##### MEMORY BUFFER
+
+Displays 18 bits which represent the instruction being executed (operation code and address part during cycle 0) or the 18-bit operand (in succeeding cycles)
+
+##### ACCUMULATOR
 
 Displays the 18 bits of the Accumulator which represent the results of arithmetic and logical operations.
-<h5>IN-OUT</h5>
+
+##### IN-OUT
 
 Displays the 18 bits of the Input-Output Register which represent information just transferred in or out of the
 computer or the results of certain arithmetic and logical operations
@@ -311,7 +315,7 @@ means the contents of the Accumulator; C(IO) means the contents of the In-Out Re
 the instructions is contained on pages 62 to 67 (of the FrameMaker copy).
 #### MEMORY REFERENCE INSTRUCTIONS
 
-<h5>ARITHMETIC INSTRUCTIONS</h5>
+##### ARITHMETIC INSTRUCTIONS
 
 <pre>
 Add (10 <i>u</i>sec)
@@ -373,7 +377,7 @@ Accumulator is positive, the Program Counter is advanced one extra position and 
 Overflow is not indicated. If the original C(Y) equals the integer, -1, the result after indexing is plus zero and the skip takes
 place.
 
-<h5>LOGICAL INSTRUCTIONS</h5>
+##### LOGICAL INSTRUCTIONS
 
 <pre>
 Logical AND (10 <i>u</i>sec)
@@ -549,7 +553,7 @@ sas Y Operation Code 52
 
 The C(Y) are compared with the C(AC). If the two numbers are identical, the Program Counter is indexed one extra position and
 the next instruction in the sequence is skipped. The C(AC) and the C(Y) are unaffected by this operation.
-  #### AUGMENTED INSTRUCTIONS
+#### AUGMENTED INSTRUCTIONS
 
 <pre>
 Load Accumulator with N (5 <i>u</i>sec)
@@ -564,19 +568,15 @@ Shift Group (5 <i>u</i>sec)
 sft Operation Code 66
 </pre>
 
-This group of instructions will rotate of shift the Accumulator and/or the In-Out Register. When the two registers operate
-combined, the In-Out Register is considered to be and 18-bit magnitude extension of the right end of the Accumulator.
-  <p>Rotate is a non-arithmetic cyclic shift. That is the two ends of the register are logically tied together and information is
-  rotated as though the reigster were a ring.</p>
-  <p>Shift is an arithmetic operation and is, in effect, multiplication of the number in the register by 2N, where N is the number
-  of shifts; plus is left and minus is right. As bits are shifted out from one end of a register they are replaced at the other end
-  by ones if the number negative and zeroes if the number is positive. The sign bit is not shifted.</p>
-  <p>The number of shift or rotate steps to be performed (N) is indicated by the number of ONE&#39;s in Bits 9 through 17 of the
-  instruction word. Thus Rotate Accumulator Right nine times is 671777. A shift or rotate of one place can be indicated nine
-  different ways. The usual convention is to use the right end of the instruction word (rar 1 = 671001).</p>
-  <p>When operating the PDP-1 in the single-step or single-instruction mode, shift group instructions may appear to operating
-  incorrectly (i.e., judging from the indicator lights of the control console). This occurs because some shift group instructions
-  overlap into the beginning of the next instruction.</p>
+This group of instructions will rotate of shift the Accumulator and/or the In-Out Register. When the two registers operate combined, the In-Out Register is considered to be and 18-bit magnitude extension of the right end of the Accumulator.
+
+Rotate is a non-arithmetic cyclic shift. That is the two ends of the register are logically tied together and information is rotated as though the reigster were a ring.
+
+Shift is an arithmetic operation and is, in effect, multiplication of the number in the register by 2N, where N is the number of shifts; plus is left and minus is right. As bits are shifted out from one end of a register they are replaced at the other end by ones if the number negative and zeroes if the number is positive. The sign bit is not shifted.
+
+The number of shift or rotate steps to be performed (N) is indicated by the number of ONE's in Bits 9 through 17 of the instruction word. Thus Rotate Accumulator Right nine times is 671777\. A shift or rotate of one place can be indicated nine different ways. The usual convention is to use the right end of the instruction word (rar 1 = 671001).
+
+When operating the PDP-1 in the single-step or single-instruction mode, shift group instructions may appear to operating incorrectly (i.e., judging from the indicator lights of the control console). This occurs because some shift group instructions overlap into the beginning of the next instruction.
 
 <pre>
 Rotate Acumulator Right (5 <i>u</i>sec)
@@ -679,13 +679,11 @@ Skip Group (5 <i>u</i>sec)
 skp Operation Code 64
 </pre>
 
-This group of instructions senses the state of various flip-flops and switches in the machine. The address portion of the
-instruction selects the particular function to be sensed. All members of this group have the same operation code. The instructions
-in the Skip Group may be combined to form the inclusive OR of the separate skips. Thus, if Address 3000 is selected, the skip would
-occur if the overflow flip-flop equals ZERO or if the In-Out Register is positive.
-  <p>The combined instruction would still take 5 microseconds.</p>
-  <p>The intent of any skip instruction can be reversed by making Bit 5 (normally the Indirect Address Bit) equal to One. For
-  example, the Skip on Zero Accumulator instruction, with Bit euqal to one, becomes Do Not Skip on Zero Accumulator.</p>
+This group of instructions senses the state of various flip-flops and switches in the machine. The address portion of the instruction selects the particular function to be sensed. All members of this group have the same operation code. The instructions in the Skip Group may be combined to form the inclusive OR of the separate skips. Thus, if Address 3000 is selected, the skip would occur if the overflow flip-flop equals ZERO or if the In-Out Register is positive.
+
+The combined instruction would still take 5 microseconds.
+
+The intent of any skip instruction can be reversed by making Bit 5 (normally the Indirect Address Bit) equal to One. For example, the Skip on Zero Accumulator instruction, with Bit euqal to one, becomes Do Not Skip on Zero Accumulator.
 
 <pre>
 Skip on ZERO Accumulator (5 <i>u</i>sec)
@@ -744,10 +742,9 @@ Operate Group (5 <i>u</i>sec)
 opr Operation Code 76
 </pre>
 
-This instruction group performs miscellaneous operations on various Central Processor Registers. The address portion of the
-instruction specifies the action to be performed.
-  <p>The instructions in the Operate Group can be combined to give the union of the functions. The instruction opr 3200 will clear
-  the AC, put TW to AC, and complement AC.</p>
+This instruction group performs miscellaneous operations on various Central Processor Registers. The address portion of the instruction specifies the action to be performed.
+
+The instructions in the Operate Group can be combined to give the union of the functions. The instruction opr 3200 will clear the AC, put TW to AC, and complement AC.
 
 <pre>
 Clear In-Out Register (5 <i>u</i>sec)
@@ -818,30 +815,21 @@ In-Out Transfer Group (5 <i>u</i>sec without in-out wait
 iot Operation Code 72
 </pre>
 
-The variations within this group of instructions perform all the in-out control and information transfer functions. If Bit 5
-(normally the Indirect Address bit) is a ONE, the computer will enter a special waiting state until the completion pulse from the
-activated device has returned. When this device delivers its completion, the computer will resume operation of the instruction
-sequence.
-  <p>The computer may be interrupted from the special waiting state to serve a sequence break request or a high speed channel
-  request.</p>
-  <p>Most in-out operations require a known minimum time before completion. This time may be utilized for programming. The
-  appropriate In-Out Transfer can be given with no in-out wait (Bit 5 a ZERO and Bit 6 a ONE). The instruction sequence then
-  continues. This sequence must include an iot instruction 730000 which performs nothing but the in-out wait. The computer will
-  then enter the special waiting state until the device returns the in-out restart pulse. If the device has already returned the
-  completion pulse before the instruction 730000, the computer will proceed immediately.</p>
-  <p>Bit 6 determines whether a completion pulse will or will not be received from the in-out device. When it is different than Bit
-  5, a completion pulse will be received. When it is the same as Bit 5, a completion pulse will not be received.</p>
-  <p>In addition to the control function of Bits 5 and 6, Bits 7 through 11 are also used as control bits serving to extend greatly
-  the power of the iot instructions. For example, Bits 12 through 17, which are used to designate a class of input or output
-  devices such as typewriters, may be further defined by Bits 7 through 11 as referring to Typewriter 1, 2, 3, etc. In several of
-  the optional in-out devices, in particular the magnetic tape, Bits 7 through 11 specify particular functions such as forward,
-  backward etc. If a large number of specialized devices are to be attached, these bits may be used to further the in-out transfer
-  instruction to perform totally distinct functions.</p>
-  <h2><a name="STANDARD_AND_OPTIONAL_EQUIPMENT">STANDARD AND OPTIONAL EQUIPMENT</a></h2>
+The variations within this group of instructions perform all the in-out control and information transfer functions. If Bit 5 (normally the Indirect Address bit) is a ONE, the computer will enter a special waiting state until the completion pulse from the activated device has returned. When this device delivers its completion, the computer will resume operation of the instruction sequence.
 
-  <h3><a name="Standard_Equipment">Standard Equipment</a></h3>
+The computer may be interrupted from the special waiting state to serve a sequence break request or a high speed channel request.
 
-  #### PERFORATED TAPE READER
+Most in-out operations require a known minimum time before completion. This time may be utilized for programming. The appropriate In-Out Transfer can be given with no in-out wait (Bit 5 a ZERO and Bit 6 a ONE). The instruction sequence then continues. This sequence must include an iot instruction 730000 which performs nothing but the in-out wait. The computer will then enter the special waiting state until the device returns the in-out restart pulse. If the device has already returned the completion pulse before the instruction 730000, the computer will proceed immediately.
+
+Bit 6 determines whether a completion pulse will or will not be received from the in-out device. When it is different than Bit 5, a completion pulse will be received. When it is the same as Bit 5, a completion pulse will not be received.
+
+In addition to the control function of Bits 5 and 6, Bits 7 through 11 are also used as control bits serving to extend greatly the power of the iot instructions. For example, Bits 12 through 17, which are used to designate a class of input or output devices such as typewriters, may be further defined by Bits 7 through 11 as referring to Typewriter 1, 2, 3, etc. In several of the optional in-out devices, in particular the magnetic tape, Bits 7 through 11 specify particular functions such as forward, backward etc. If a large number of specialized devices are to be attached, these bits may be used to further the in-out transfer instruction to perform totally distinct functions.
+
+## <a name="STANDARD_AND_OPTIONAL_EQUIPMENT">STANDARD AND OPTIONAL EQUIPMENT</a>
+
+### <a name="Standard_Equipment">Standard Equipment</a>
+
+#### PERFORATED TAPE READER
 
 The Perforated Tape Reader of the PDP-1 is a photoelectric device capable of reading 400 lines per
   second. Three lines form the standard 18-bit word when reading binary punched 8-hole tape. Five, six and seven hole tape may also
@@ -887,10 +875,8 @@ Reader Buffer 100 010 101 001 011 111
 </pre>
 
 (Vertical dashed line indicates sprocket holes and the symbols "X" indicate holes punched in tape).
-  <p>If bits 5 and 6 of the rpb instruction are both zero (720002), the contents of the Reader Buffer must be transferred to the IO
-  Register by executing a rrb instruction. When the Reader Buffer has information ready to be transfer red to the IO Register,
-  Status Register Bit 1 is set to one. If bits 5 and 6 are different (730002 or 724002) the 18-bit word read from tape is
-  automatically transferred to the IO Register via the Reader Buffer.</p>
+
+If bits 5 and 6 of the rpb instruction are both zero (720002), the contents of the Reader Buffer must be transferred to the IO Register by executing a rrb instruction. When the Reader Buffer has information ready to be transfer red to the IO Register, Status Register Bit 1 is set to one. If bits 5 and 6 are different (730002 or 724002) the 18-bit word read from tape is automatically transferred to the IO Register via the Reader Buffer.
 
 <pre>
 Read Reader Buffer
@@ -912,7 +898,7 @@ instructions. Even-numbered groups o three lines are data. The "Read-In" mode in
 in-out" (dio Y) or "jump" (jmp Y). If the instruction is dio Y, the next group of three binary lines will be stored
 in memory location Y and the reader continues moving. If the instruction is jmp Y, the "Read-In" mode is terminated, and
 the computer will commence operation at the address of the jump instruction.
-  #### PERFORATED TAPE PUNCH
+#### PERFORATED TAPE PUNCH
 
 The standard PDP-1 Perforated Tape Punch operates at a speed of 63 lines per second. It can operate
   in either the alphanumeric mode or the binary mode.
@@ -932,7 +918,8 @@ ppb Addres 0006
 
 For each In-Out Transfer instruction one line of tape is punched. In-Out Register Bit 5 conditions Hole 1. Bit 4 conditions
 Hole 2, etc. Bit 0 conditions Hole 6. Hole 7 is left blank. Hole 8 is always punched in this mode.
-  #### ALPHANUMERIC ON-LINE TYPEWRITER
+
+#### ALPHANUMERIC ON-LINE TYPEWRITER
 
 The typewriter will operate in the input mode or the output mode.
 
@@ -950,40 +937,24 @@ tyi Address 0004
 </pre>
 
 This operation is completely asynchronous and is therefore handled differently than any of the preceding in-out operations.
-  <p>When a typewriter key is struck, the code for the struck key is placed in the typewriter buffer, Program Flag 1 is set, and
-  the type-in status bit is set to one. A program designed to accept typed-in data would periodically check Program Flag 1, and if
-  found to be set, an In-Out Transfer Instruction with address 4 could be executed for the information to be transferred to the
-  In-Out Register. This In-Out Transfer should not use the optional in-out wait. The information contained in the typewriter buffer
-  is then transferred to the right six bits of the In-Out Register. The tyi instruction automatically clears the In-Out Register
-  before transferring the information and also clears the type-in status bit.</p>
-  #### SEQUENCE BREAK MODE
 
-The purpose of the Sequence Break Mode (or program interrupt) is to allow concurrent operation of
-  several in-out devices and the main program sequence. It also provides a means of indicating to the computer that an in-out
-  device is ready to accept or furnish data.
-  <p>Interrupt requests can be received from any number of in-out devices. Each such request sets a unique status bit. If the
-  channel is free, the main program sequence is interrupted after completion of the current memory cycle and the C(AC) are
-  automatically stored in memory location zero, the C(PC) in location 1, and the C(IO) in location 2. The time required to
-  accomplish this is 15 
-  <i>u</i>sec. The C(PC) as stored in location includes the state of the overflow flip-flop in bit zero. The Program Counter is
-  then reset to the address 0003 and the program begins operating in the new sequence. The program beginning at location 0003 is
-  usually designed to inspect the status bits, through the use of the Check Status instruction, to determine which in-out device
-  caused the interrupt. A jump to the appropriate in-out subroutine can then be executed. Each such subroutine is terminated by the
-  following instructions:</p>
+When a typewriter key is struck, the code for the struck key is placed in the typewriter buffer, Program Flag 1 is set, and the type-in status bit is set to one. A program designed to accept typed-in data would periodically check Program Flag 1, and if found to be set, an In-Out Transfer Instruction with address 4 could be executed for the information to be transferred to the In-Out Register. This In-Out Transfer should not use the optional in-out wait. The information contained in the typewriter buffer is then transferred to the right six bits of the In-Out Register. The tyi instruction automatically clears the In-Out Register before transferring the information and also clears the type-in status bit.
 
-<pre>
+#### SEQUENCE BREAK MODE The purpose of the Sequence Break Mode (or program interrupt) is to allow concurrent operation of several in-out devices and the main program sequence. It also provides a means of indicating to the computer that an in-out device is ready to accept or furnish data.
+
+Interrupt requests can be received from any number of in-out devices. Each such request sets a unique status bit. If the channel is free, the main program sequence is interrupted after completion of the current memory cycle and the C(AC) are automatically stored in memory location zero, the C(PC) in location 1, and the C(IO) in location 2\. The time required to accomplish this is 15 _u_sec. The C(PC) as stored in location includes the state of the overflow flip-flop in bit zero. The Program Counter is then reset to the address 0003 and the program begins operating in the new sequence. The program beginning at location 0003 is usually designed to inspect the status bits, through the use of the Check Status instruction, to determine which in-out device caused the interrupt. A jump to the appropriate in-out subroutine can then be executed. Each such subroutine is terminated by the following instructions:
+
+```
 lac              0000 (to restore the AC)
 lio              0002 (to restore the IO)
 jmp (indirect)   0001 (to resume the main program)
-</pre>
+```
 
-The last of these three instructions restores the overflow and PC flip-flops and frees the channel thus allowing the next
-interrupt request received by the system to be processed. Interrupt requests that occurred while the channel was busy set status
-bits, and cause interrupts when the channel next becomes free.
-  <p>In the standard PDP-1 the reader, punch, and typewriter are attached to the One-Channel Sequence Break System and five status
-  bits are defined (see Check Status instruction). The number of status bits is expanded as required by optional in-out
-  equipment.</p>
-  <p>Three instructions are directly associated wih the One-Channel Sequence Break System on the standard PDP-1:</p>
+The last of these three instructions restores the overflow and PC flip-flops and frees the channel thus allowing the next interrupt request received by the system to be processed. Interrupt requests that occurred while the channel was busy set status bits, and cause interrupts when the channel next becomes free.
+
+In the standard PDP-1 the reader, punch, and typewriter are attached to the One-Channel Sequence Break System and five status bits are defined (see Check Status instruction). The number of status bits is expanded as required by optional in-out equipment.
+
+Three instructions are directly associated wih the One-Channel Sequence Break System on the standard PDP-1:
 
 <pre>
 Enter Sequence Break Mode
@@ -1007,7 +978,7 @@ cbs Address 0056
 
 This instruction clears certain control flip-flops in the Sequence Break System thus nullifying the effect of any interrupt
 requests just granted or about to be granted (i.e., just prior to the transfer of the C(AC) to location zero).
-  #### CHECK STATUS
+#### CHECK STATUS
 
 <pre>
 Check Status
@@ -1087,11 +1058,9 @@ interrogation as follows:
 </tr>
 </table>
 
-  <h3>
-    <a name="Central_Processor_Options">Central Processor Options</a>
-  </h3>
+### <a name="Central_Processor_Options">Central Processor Options</a>
 
-  #### PROGRAMMED MULTIPLY AND DIVIDE
+#### PROGRAMMED MULTIPLY AND DIVIDE
 
 In order to maintain compatibility with older programs, and in cases where the maximum
   automatic multiply and divide times are not allowable, switches are provided to select programmed multiply and divide, using the
@@ -1111,18 +1080,17 @@ Divide Step (10 <i>u</i>sec)
 dis Y Operation Code 56
 </pre>
 
-The Accumulator and the In-Out Register are rotated left one place. IO Bit 17 receives the complement of AC Bit 0. If IO Bit
-17 is ONE, the C(Y) are subtraced from C(AC).
-  <p>If IO Bit 17 is ZERO, C(Y) + 1 are added to C(AC). This instruction is used in the divide subroutine A result of minus zero is
-  changed to plus zero.</p>
-  #### MEMORY MODULE (TYPE 12)
+The Accumulator and the In-Out Register are rotated left one place. IO Bit 17 receives the complement of AC Bit 0\. If IO Bit 17 is ONE, the C(Y) are subtraced from C(AC).
 
-Each Memory Module consists of 4096, 18-bit words. A maximum of sixteen such modules may be
-  connected to the PDP-1 thus allowing for a maximum memory capacity of 65536 words.
-  #### MEMORY EXPANSION CONTROL (TYPE 15)
+If IO Bit 17 is ZERO, C(Y) + 1 are added to C(AC). This instruction is used in the divide subroutine A result of minus zero is changed to plus zero.
 
-This control allows for memory expansion beyond 4096 to a maximum of 65536 18-bit
-  words in increments of 4096-word modules. It provides a single-level, indirect address mode called "extend", in
+#### MEMORY MODULE (TYPE 12)
+
+Each Memory Module consists of 4096, 18-bit words. A maximum of sixteen such modules may be connected to the PDP-1 thus allowing for a maximum memory capacity of 65536 words.
+
+#### MEMORY EXPANSION CONTROL (TYPE 15)
+
+This control allows for memory expansion beyond 4096 to a maximum of 65536 18-bit words in increments of 4096-word modules. It provides a single-level, indirect address mode called "extend", in
   addition to the normal multiple-level, indirect address mode of the standard PDP-1. A toggle switch labelled "extend",
   which is on the control console, provides for initial selection of the extend or normal mode in conjunction with the use of the
   Start of Read-In Push-Buttons. During the operation of the program, the extend or normal mode can be selected as required through
@@ -1150,49 +1118,15 @@ Leave Extend Mode (5 <i>u</i>sec)
 lem 720074
 </pre>
 
-This instruction places the computer in the multiple-level, indirect address mode called "normal". In this mode,
-the PDP-1 operates as usual and all addresing refers to the 4096 words in the memory module designated by the program counter
-extension, PC bits 2 through 5. As in the extend mode, the instructions jsp, jda, cal, and lap (with address 300) supply the AC
-with the contents of the overflow, indirect address mode, and PC flip-flops. In the normal mode, the cal instruction uses memory
-locations 0100 and 0101 in the memory module designated by the program counter extension, PC bits 2 through 5.
-  <p>High Speed Channel transfers performed with extended memory refer directly to any of 65536 memory locations, regardless of the
-  state of the indirect address mode (extend or normal).</p>
-  <p>Sequence break operations with extended memory use Memory Module zero, locations 00 through 03 (one-channel system) or 00
-  through 77 (sixteen-channel system) to store the C(AC), C(PC), and C(IO) and to jump to the new sequence. The C(PC) as stored in
-  the second fixed location assigned to each channel includes the state of the overflow flip-flop in bit zero, the state of the
-  indirect address mode (extend = 1, normal = 0) in bit 1, and the contents of the extended Program Counter in bits 2 through 17.
-  At the beginning of a sequence break the overflow and indirect addres mode flip-flops are automatically set to zero. The indirect
-  jump that terminates a sequence break requires the Sequence Break System to be on, temporarily places the computer in the extend
-  mode, then restores the overflow, indirect address mode, and PC flip-flops to their previous stages (i.e., just prior to the
-  beginning of the sequence break).</p>
-  #### HIGH SPEED CHANNEL CONTROL (TYPE 19)
+This instruction places the computer in the multiple-level, indirect address mode called "normal". In this mode, the PDP-1 operates as usual and all addresing refers to the 4096 words in the memory module designated by the program counter extension, PC bits 2 through 5\. As in the extend mode, the instructions jsp, jda, cal, and lap (with address 300) supply the AC with the contents of the overflow, indirect address mode, and PC flip-flops. In the normal mode, the cal instruction uses memory locations 0100 and 0101 in the memory module designated by the program counter extension, PC bits 2 through 5.
 
-This control is used in conjunction with the High Speed Data Control (Type 131). A
-  maximum of three such channels can be attached to the PDP-1 through this control. Automatic Magnetic Tape Control Type 52
-  includes the installation of a Type 19 control. A high speed channel is used to automatically transfer blocks of words between
-  core memory and an in-out device. Each channel is automatically interrogated at the completion of each memory cycle on a priority
-  basis. The priority is wired and fixed. The Sequence Break System has an overall priority just below that of the lowest priority
-  high speed channel. When wired to this channel, a device communicates directly with memory through the Memory Buffer Register, by
-  passing the IO Register. After proper initiation, data transfers proceed without disturbing the main program. If the channel has
-  a word for or needs a word from the memory, the current program sequence pauses for on memory cycle (5 
-  <i>u</i>sec) to serve that channel, then continues. The maximum rate of transfer is 200,000 (18-bit) words per second.
-  #### SEQUENCE BREAK SYSTEM (TYPE 120)
+High Speed Channel transfers performed with extended memory refer directly to any of 65536 memory locations, regardless of the state of the indirect address mode (extend or normal).
 
-The purpose of the Sequence Break System (or program interrupt system) is to allow
-  concurrent operation of several in-out devices and the main program sequence. This system has, nominally, sixteen automatic
-  interrupt channels arranged in a priority chain. Four fixed and unique memory locations are assigned to each sequence break
-  channel. Channel zero (highest priority) uses locations 0, 1, 2, and 3; channel one uses locations 4, 5, 6, and 7; etc. A break
-  to a particular sequence can be initiated by the completion of an in-out device, the program or any external signal. If this
-  sequence has priority, the C(AC) are automatically stored in the first of four assigned memory location, the C(PC) in the
-  second,. and the C(IO) in the third. The time required to accomplish this is 15 microseconds (during which other interrupts
-  cannot occur). The C(PC) as stored in the second location includes the state of the overflow flip-flop in bit zero. The Program
-  Counter is reset to the addres of the fourth fixed location and the program begins operating in the new sequence. This new
-  sequence may be broken by a higher priority sequence. A typical program for handling an in-out sequence would contain several
-  instructions, including the appropriate IOT instruction. These are followed by load AC and load IO from their fixed locations and
-  an indirect jump to the location of the previous C(PC). This last instruction also restores the previous state of the overflow
-  flip-flop and terminates the sequence.
-  <p>When the Type 120 Sequence Break System is installed in the PDP-1, the standard one-channel system is removed. The three
-  instructions asociated with the one-channel system are retained and four additional instructions are provided:</p>
+Sequence break operations with extended memory use Memory Module zero, locations 00 through 03 (one-channel system) or 00 through 77 (sixteen-channel system) to store the C(AC), C(PC), and C(IO) and to jump to the new sequence. The C(PC) as stored in the second fixed location assigned to each channel includes the state of the overflow flip-flop in bit zero, the state of the indirect address mode (extend = 1, normal = 0) in bit 1, and the contents of the extended Program Counter in bits 2 through 17. At the beginning of a sequence break the overflow and indirect addres mode flip-flops are automatically set to zero. The indirect jump that terminates a sequence break requires the Sequence Break System to be on, temporarily places the computer in the extend mode, then restores the overflow, indirect address mode, and PC flip-flops to their previous stages (i.e., just prior to the beginning of the sequence break).
+
+#### HIGH SPEED CHANNEL CONTROL (TYPE 19) This control is used in conjunction with the High Speed Data Control (Type 131). A maximum of three such channels can be attached to the PDP-1 through this control. Automatic Magnetic Tape Control Type 52 includes the installation of a Type 19 control. A high speed channel is used to automatically transfer blocks of words between core memory and an in-out device. Each channel is automatically interrogated at the completion of each memory cycle on a priority basis. The priority is wired and fixed. The Sequence Break System has an overall priority just below that of the lowest priority high speed channel. When wired to this channel, a device communicates directly with memory through the Memory Buffer Register, by passing the IO Register. After proper initiation, data transfers proceed without disturbing the main program. If the channel has a word for or needs a word from the memory, the current program sequence pauses for on memory cycle (5 _u_sec) to serve that channel, then continues. The maximum rate of transfer is 200,000 (18-bit) words per second. #### SEQUENCE BREAK SYSTEM (TYPE 120) The purpose of the Sequence Break System (or program interrupt system) is to allow concurrent operation of several in-out devices and the main program sequence. This system has, nominally, sixteen automatic interrupt channels arranged in a priority chain. Four fixed and unique memory locations are assigned to each sequence break channel. Channel zero (highest priority) uses locations 0, 1, 2, and 3; channel one uses locations 4, 5, 6, and 7; etc. A break to a particular sequence can be initiated by the completion of an in-out device, the program or any external signal. If this sequence has priority, the C(AC) are automatically stored in the first of four assigned memory location, the C(PC) in the second,. and the C(IO) in the third. The time required to accomplish this is 15 microseconds (during which other interrupts cannot occur). The C(PC) as stored in the second location includes the state of the overflow flip-flop in bit zero. The Program Counter is reset to the addres of the fourth fixed location and the program begins operating in the new sequence. This new sequence may be broken by a higher priority sequence. A typical program for handling an in-out sequence would contain several instructions, including the appropriate IOT instruction. These are followed by load AC and load IO from their fixed locations and an indirect jump to the location of the previous C(PC). This last instruction also restores the previous state of the overflow flip-flop and terminates the sequence.
+
+When the Type 120 Sequence Break System is installed in the PDP-1, the standard one-channel system is removed. The three instructions asociated with the one-channel system are retained and four additional instructions are provided:
 
 <pre>
 Deactivate Sequence Break Channel
@@ -1222,16 +1156,14 @@ cac 720053
 </pre>
 
 Turns off all sixteen channels.
-  <p>Sequence Break Systems with 32, 64, 128, and 256 channels are also available and operate in the same manner.</p>
-  #### HIGH SPEED DATA CONTROL (TYPE 131)
 
-The High Speed Data Control Type 131 automatically transfers data between the PDP-1
-  and an input-output device. After proper inititialization, data-transfers to and from the Data Control proceed concurrently with
-  the main computer program. The maximum transfer rate is 200,000 18-bit words per second, based on the 5 
-  <i>u</i>sec computer memory cycle.
-  <p>A maximum of three Data Controls can be attached to a Type 19 High Speed Channel Control of the PDP-1. Each Data Control is
-  asigned a priority to halt the program for data transfers with core memory. Each Data Control can operate three devices, one at a
-  time. The Type 131 contains five major registers:</p>
+Sequence Break Systems with 32, 64, 128, and 256 channels are also available and operate in the same manner.
+
+#### HIGH SPEED DATA CONTROL (TYPE 131)
+
+The High Speed Data Control Type 131 automatically transfers data between the PDP-1 and an input-output device. After proper inititialization, data-transfers to and from the Data Control proceed concurrently with the main computer program. The maximum transfer rate is 200,000 18-bit words per second, based on the 5 _u_sec computer memory cycle.
+
+A maximum of three Data Controls can be attached to a Type 19 High Speed Channel Control of the PDP-1\. Each Data Control is asigned a priority to halt the program for data transfers with core memory. Each Data Control can operate three devices, one at a time. The Type 131 contains five major registers:
 
 <pre>
 ONE BUFFER (1 Buf)
@@ -1266,16 +1198,13 @@ is transferred. This register is loaded from the IO Register.
 WORD COUNTER (WC)
 </pre>
 
-A 16-bit register containing the complement of the number of words remaining to be transferred in the data block. The counter
-is ad- vanced one each time a word is transferred to an external device DWB. Note that the Word Counter outputs are decoded and
-combined with logic levels to stop all further high speed channel requests at the proper time. This register is loaded from the IO
-Register.
-  <p>The IOT instruction structure for the Type 131 Data Control is 72xxyy, where</p>
-  <ul>
-    <li>72 specifies IOT</li>
-    <li>xx microprogramming</li>
-    <li>yy Data Control selection</li>
-  </ul>
+A 16-bit register containing the complement of the number of words remaining to be transferred in the data block. The counter is ad- vanced one each time a word is transferred to an external device DWB. Note that the Word Counter outputs are decoded and combined with logic levels to stop all further high speed channel requests at the proper time. This register is loaded from the IO Register.
+
+The IOT instruction structure for the Type 131 Data Control is 72xxyy, where
+
+*   72 specifies IOT
+*   xx microprogramming
+*   yy Data Control selection
 
 <pre>
 Set Word Counter
@@ -1338,32 +1267,30 @@ shr Address 0446
 </pre>
 
 Forces a high speed channel cycle request to transfer data.
-  <p>In the sequence break mode of operation the Word Count Equal to Zero (WC = 0) output signal of the Data Control is assigned to
-  a particular channel on the Type 120 Sequence Break System. Therefore, programming to synchronize on the completion of the issued
-  transfer instruction varies according to the channel assignment. To synchronize on the completion of the transfer with the
-  standard Single Channel Sequence Break System the WC = 0 signal is sent to bit 8 of the computer Status Register.</p>
-  <p>Synchronization for transfer completion can be accomplished out of the sequence break mode by use of the rlc instruction. In
-  this manner, WC = 0 when a ZERO is transferred to bit 0 of the IO Register.</p>
-  <h3>
-    <a name="Input-Output" equipment="" options="">Input-Output Equipment Options</a>
-  </h3>
 
-  #### PRECISION CRT DISPLAY (TYPE 30)
+In the sequence break mode of operation the Word Count Equal to Zero (WC = 0) output signal of the Data Control is assigned to a particular channel on the Type 120 Sequence Break System. Therefore, programming to synchronize on the completion of the issued transfer instruction varies according to the channel assignment. To synchronize on the completion of the transfer with the standard Single Channel Sequence Break System the WC = 0 signal is sent to bit 8 of the computer Status Register.
 
-This sixteen-inch cathode ray tube display is intended to be used as an on-line output
-  device for the PDP-1. It is useful for high speed presentation of graphs, diagrams, drawings, and alphanumerical information. The
-  unit is solid state, self-powered and completely buffered. It has magnetic focus and deflection.
-  <p>Display characteristics are as follows:</p>
-  <ul>
-    <li>Random point plotting</li>
-    <li>Accuracy of points +/-3 per cent of raster size</li>
-    <li>Raster size 9.25 by 9.25 inches</li>
-    <li>1024 by 1024 addressable locations</li>
-    <li>Fixed origin at center of CRT</li>
-    <li>Ones complement binary arithmetic</li>
-    <li>Plots 20,000 points per second</li>
-  </ul>Resolution is such that 512 points along each axis are discernable on the face of the tube.
-  <p>One instruction is added to the PDP-1 with the installation of this display:</p>
+Synchronization for transfer completion can be accomplished out of the sequence break mode by use of the rlc instruction. In this manner, WC = 0 when a ZERO is transferred to bit 0 of the IO Register.
+
+### <a name="Input-Output" equipment="" options="">Input-Output Equipment Options</a>
+
+#### PRECISION CRT DISPLAY (TYPE 30)
+
+This sixteen-inch cathode ray tube display is intended to be used as an on-line output device for the PDP-1\. It is useful for high speed presentation of graphs, diagrams, drawings, and alphanumerical information. The unit is solid state, self-powered and completely buffered. It has magnetic focus and deflection.
+
+Display characteristics are as follows:
+
+*   Random point plotting
+*   Accuracy of points +/-3 per cent of raster size
+*   Raster size 9.25 by 9.25 inches
+*   1024 by 1024 addressable locations
+*   Fixed origin at center of CRT
+*   Ones complement binary arithmetic
+*   Plots 20,000 points per second
+
+Resolution is such that 512 points along each axis are discernable on the face of the tube.
+
+One instruction is added to the PDP-1 with the installation of this display:
 
 <pre>
 Display One Point On CRT
@@ -1372,17 +1299,20 @@ dpy Address 0007
 
 This instruction clears the light pen status bit and displays one point using bits 0 through 9 of the AC to represent the
 (signed) X coordinate of the point and bits 0 through 9 of the IO as the (signed) Y coordinate.
-  <p>Many variations of the Type 30 Display are available. Some of these include hardware for line and curve generation.</p>
-  #### SYMBOL GENERATOR (TYPE 33)
+
+Many variations of the Type 30 Display are available. Some of these include hardware for line and curve generation.
+
+#### SYMBOL GENERATOR (TYPE 33)
 
 The Type 33 Symbol Generator automatically translates digital computer words into format
-  information for rapid display on a Type 30 CRT. The Type 33 plots symbols on a 5 x 7, 35-dot matrix in one of four sizes.
-  Individual symbols are displayed by intensifying spots within the matrix under program control. Character and symbol information
-  is received from the computer in the form of two 18-bit words.
-  <p>The Type 33 greatly increases the Type 30&#39;s capacity for character and symbol generation. Plotting rate is increased
-  approximately ten times: a total of 220 characters (based on an average character of 16 points) can be displayed flicker free.
-  Any symbol compatible with a 5 x 7, 35-dot matrix can be displayed. The Type 33 includes a subscript control with adjustable
-  offset and an increment control which spaces successive symbols one position to the right.</p>
+information for rapid display on a Type 30 CRT. The Type 33 plots symbols on a 5 x 7, 35-dot matrix in one of four sizes.
+Individual symbols are displayed by intensifying spots within the matrix under program control. Character and symbol information
+is received from the computer in the form of two 18-bit words.
+
+The Type 33 greatly increases the Type 30&#39;s capacity for character and symbol generation. Plotting rate is increased
+approximately ten times: a total of 220 characters (based on an average character of 16 points) can be displayed flicker free.
+Any symbol compatible with a 5 x 7, 35-dot matrix can be displayed. The Type 33 includes a subscript control with adjustable
+offset and an increment control which spaces successive symbols one position to the right.
 
 <pre>
 Generator Plot Left
@@ -1438,9 +1368,10 @@ sdb Address 2007
 By use of the MB bit 12, the normal point plotting instruction dpy can be used to load the position co-ordinates of the first
 character to be displayed without illuminating that point. When the "No Intensify" instruction is performed the display
 will not generate a completion pulse, therefore the programmer must allow at least 25 usec before executing a gpl instruction.
-  <p>Except for the gcf, glf and sdb instructions, which do not cause the generation of a completion pulse, the preceding iot
-  instructions can be coded to perform the in-out wait operations.</p>
-  #### LIGHT PEN (TYPE 32)
+
+Except for the gcf, glf and sdb instructions, which do not cause the generation of a completion pulse, the preceding iot instructions can be coded to perform the in-out wait operations.
+
+#### LIGHT PEN (TYPE 32)
 
 The Light Pen is designed to be used with the CRT Display Type 30. By "writing" on the face
   of the CRT, stored or displayed information can be expanded, deleted or modified. Specifically, each time a light-pulse strikes
@@ -1449,17 +1380,18 @@ The Light Pen is designed to be used with the CRT Display Type 30. By "writing" 
   AC and bits 0 through 9 of the IO, repsectively (if the Display Instruction was given the optional in-out wait). A program
   designed to accept Light Pen input would periodically check the Light Pen status bit and when found to be set, would store the
   C(AC) and the C(IO) thereby defining the point just "seen" by the pen.
-  #### ULTRA-PRECISION CRT DISPLAY (TYPE 31)
 
-The operation of this high resolution, five-inch cathode ray tube display is
-  similar to that of the Type 30. Its resolution, accuracy, and stability, however, are such that it is much more suitable for the
-  accurate, photographic recording of data. The specifications differ as follows:
-  <ul>
-    <li>Raster Size 3 by 3 inches</li>
-    <li>Accuracy of points is +/- 1/2 percent of raster size</li>
-    <li>4096 by 4096 addressable locations</li>
-  </ul>Resolution is such that 1024 points along each axis are discernable on the face of the tube.
-  <p>One instruction is added to the PDP-1 with the installation of this display:</p>
+#### ULTRA-PRECISION CRT DISPLAY (TYPE 31)
+
+The operation of this high resolution, five-inch cathode ray tube display is similar to that of the Type 30\. Its resolution, accuracy, and stability, however, are such that it is much more suitable for the accurate, photographic recording of data. The specifications differ as follows:
+
+*   Raster Size 3 by 3 inches
+*   Accuracy of points is +/- 1/2 percent of raster size
+*   4096 by 4096 addressable locations
+
+Resolution is such that 1024 points along each axis are discernable on the face of the tube.
+
+One instruction is added to the PDP-1 with the installation of this display:
 
 <pre>
 Display One Point on Precision CRT
@@ -1468,7 +1400,8 @@ dpp Address 0407
 
 This instruction displays one point using bits 0 through 11 of the AC to represent the (signed) X coordinate of the point and
 bits 0 through 11 of the IO as the (signed) Y coordinate.
-  #### CARD PUNCH CONTROL (TYPE 40-1)
+
+#### CARD PUNCH CONTROL (TYPE 40-1)
 
 This control allows for on-line, buffered operation of standard card punch equipment. It
   contains an 80-bit buffer, loaded from the IO Register using one iot five times for each card row punched. Since any or all
@@ -1488,15 +1421,13 @@ pac address 0043
 </pre>
 
 Starts the punching operation.
-  #### CARD READER AND CONTROL (TYPE 421)
+#### CARD READER AND CONTROL (TYPE 421)
 
-The Type 41 provides on-line reading of standard punched cards. Cards are read
-  lengthwise and sensed optically. They may be read in the alphanumeric or binary mode at rates of up to 200 cards per minute.
-  Output is 6 parallel bits.
-  <p>The alphanumeric mode converts the 12-bit Hollerith code of one column into the 6-bit binary-coded decimal code with code
-  validity checking. The binary mode reads a 12-bit column directly into the computer. Hopper and stacker capacity is 500
-  cards.</p>
-  <p>The instructions for the Type 421 Card Reader are:</p>
+The Type 41 provides on-line reading of standard punched cards. Cards are read lengthwise and sensed optically. They may be read in the alphanumeric or binary mode at rates of up to 200 cards per minute. Output is 6 parallel bits.
+
+The alphanumeric mode converts the 12-bit Hollerith code of one column into the 6-bit binary-coded decimal code with code validity checking. The binary mode reads a 12-bit column directly into the computer. Hopper and stacker capacity is 500 cards.
+
+The instructions for the Type 421 Card Reader are:
 
 <pre>
 Read Card Alpha
@@ -1520,21 +1451,24 @@ rcc Address 0032
 
 Read the card column buffer information into the IO Register and the clear the Card Reader flag. One rcc reads alphanumeric
 information Two rcc instructions read the upper and lower column binary information.
-  #### TAPE TRANSPORT (TYPE 50)
+
+#### TAPE TRANSPORT (TYPE 50)
 
 This transport is compatible with IBM tape formats with a recording density of 200 7-bit
   characters per inch, an inter-record gap of 3/4 inches, and an interfile gap of 3-1/2 inches. The read-write speed of 75 inches
   per second provides for a 15,000 character per second transfer rate. Rewind speed is 225 inches per second. The method of
   recording is non-return to zero. Standard IBM reels with the "file-protect ring" feature are used. A maximum of 24 tape
   transports may be connected to the PDP-1.
-  #### PROGRAMMED MAGNETIC TAPE CONTROL (TYPE 51)
+
+#### PROGRAMMED MAGNETIC TAPE CONTROL (TYPE 51)
 
 This control transfers information between the computer and the tape one
   character at a time. All transfer operations, including timing, formatting, error checking and assembly of characters into
   computer words are performed by stored programs. The Type 51 allows a choice of tape format, including the standard IBM format
   described under Tape Transport Type 50. A maximum of three Tape Transports Type 50 can be connected to the PDP-1 through the Type
   51 Control.
-  <p>Five instructions are added to the PDP-1 with the installation of this option.</p>
+  
+  Five instructions are added to the PDP-1 with the installation of this option.
 
 <pre>
 Magnetic Tape Select Mode (5 <i>u</i>sec)
@@ -1555,17 +1489,17 @@ IO Bit Positions | If Zero        | If One
 
 Bit positions 16 and 17 represent a 2-bit number used to select one of three transports as follows:
 
-<pre>
+```
 00   No Transport
 01   Transport 1
 10   Transport 2
 11   Transport 3
-</pre>
+```
 
 For convenience, let an 18-bit word be designated by 6 octal digits labelled x1, x2, x3, x4, x5, x6. The octal notation that
 would then correspond to the above but defintions for mode of operation would be:
 
-<pre>
+```
 x4 (Control)   = 0 or 1  Do Not Operate (i.e., stop selected transport if not 
                  already stopped, unless rewinding)
                = 2 Operate (i.e., according to octal digits x5 and x6)
@@ -1586,7 +1520,7 @@ x6 (transport) = 0 No Transport
                = 5 Not Used
                = 6 Not Used
                = 7 Not Used
-</pre>
+```
 
 Rewind constitutes a special case wherein x5 must be 4, 5, 6, or 7 because reverse motion must be indicated.
 
@@ -1598,7 +1532,7 @@ msc 720034
 Set IO bits 0 through 5 for subsequent program interrogation as follows:
 
 IO Bit Positions | If One               | If Zero
----------------- | -------------------- | -------
+---------------- | -------------------- | -----------------------------------------------------------
       0          | Not Ready            | Ready
       1          | Not-Rewinding        | Rewinding
       2          | Not-In-File-Protect  | In File-Protect (ring out of reel)
@@ -1609,71 +1543,50 @@ IO Bit Positions | If One               | If Zero
       7          | In Manual Mode       | In Automatic Mode
 
 In the above status-bit definitions, "ready" means that a tape transport:
-  <ul>
-    <li>has been properly selected</li>
-    <li>tape is not in motion</li>
-    <li>is in "automatic"</li>
-    <li>has its AC power on</li>
-  </ul>Status may be checked for the transport currently in operation or the transport that was last selected, but currently
-  operating, by executing the mcs instruction alone. To check the status of any transport, execute a msm instruction using a code
-  which selects the transport to be checked, but does not operate that transport, then the mcs instruction. Never, however, issue a
-  msm instruction to the Control Unit if any transport is reading or writing.
+
+*   has been properly selected
+*   tape is not in motion
+*   is in "automatic"
+*   has its AC power on
+
+Status may be checked for the transport currently in operation or the transport that was last selected, but currently operating, by executing the mcs instruction alone. To check the status of any transport, execute a msm instruction using a code which selects the transport to be checked, but does not operate that transport, then the mcs instruction. Never, however, issue a msm instruction to the Control Unit if any transport is reading or writing.
 
 <pre>
 Magnetic Tape Clear Buffer (5 <i>u</i>sec)
 mcb 720070
 </pre>
 
-Clears the Character Buffer and the Write Buffer. When writing IBM format, the end-of-record mark is written onto tape by
-executing a mcb instruction. Each of the 7 bits of the end-of-record mark represents the longitudinal parity of all all the bits of
-the corresponding channel throughout the length of the record. The mcb instruction should immediately follow any msm instruction
-which calls for tape read or tape write.
-  <p>If this is not done, the Character Buffer may never detect a character read from tape or an incorrect end-of-record mark may
-  be written because the original state of the Write Buffer was unknown.</p>
+Clears the Character Buffer and the Write Buffer. When writing IBM format, the end-of-record mark is written onto tape by executing a mcb instruction. Each of the 7 bits of the end-of-record mark represents the longitudinal parity of all all the bits of the corresponding channel throughout the length of the record. The mcb instruction should immediately follow any msm instruction which calls for tape read or tape write.
+
+If this is not done, the Character Buffer may never detect a character read from tape or an incorrect end-of-record mark may be written because the original state of the Write Buffer was unknown.
 
 <pre>
 Magnetic Tape Write a Character (5 <i>u</i>sec)
 mwc 720071
 </pre>
 
-Each mwc instruction clears the Character Buffer, transfers the 6 most significant bits of the Input- Output Register to the
-Character Buffer (where the correct lateral parity bit is added) and writes the final, 7-bit character onto tape.
-  <p>The mwc instruction that writes the first character on tape should be executed no sooner than 3 milliseconds after the msm
-  instruction for operate-write (to account for tape start-time). Succeeding mwc instructions should occur every 65 microseconds
-  (to write 200 characters per inch). After the last character of a record is written, 260 microseconds should elapse (e.g., by
-  employing a time delay subroutine) and then the mcb instruction should be executed to mark the end-of-record. The time delay of
-  260 microseconds spaces tape such that 3 missing characters will be interpreted at this point when reading and hence, the read
-  operation will recognize an end-of-record.</p>
+Each mwc instruction clears the Character Buffer, transfers the 6 most significant bits of the Input- Output Register to the Character Buffer (where the correct lateral parity bit is added) and writes the final, 7-bit character onto tape.
+
+The mwc instruction that writes the first character on tape should be executed no sooner than 3 milliseconds after the msm instruction for operate-write (to account for tape start-time). Succeeding mwc instructions should occur every 65 microseconds (to write 200 characters per inch). After the last character of a record is written, 260 microseconds should elapse (e.g., by employing a time delay subroutine) and then the mcb instruction should be executed to mark the end-of-record. The time delay of 260 microseconds spaces tape such that 3 missing characters will be interpreted at this point when reading and hence, the read operation will recognize an end-of-record.
 
 <pre>
 Magnetic Tape Read Character (5 <i>u</i>sec)
 mrc 720072
 </pre>
 
-Each mrc instruction transfers the contents of the Character Buffer (six data bits ... the parity bit having been checked and
-dropped-out) to the 6 least significant bit positions of the Input-Output Register, clears the Character Buffer, and clears Program
-Flag 2.
-  <p>It is generally desirable to program to read three characters from tape, assemble them in the Input- Output Register to form
-  one computer word, and then deposit that word in a selected memory location. Since information transferred from the Character
-  Buffer is combined with the contents of the Input-Output Register by an "inclusive or" operation, it is necessary that
-  the Input-Output Register be cleared prior to assembling each group of three characters.</p>
-  <p>Program Flag 2 is automatically set by Tape Control Unit when the first bit of a character read from tape enters the Character
-  Buffer. Due to tape skew, all 7 bits of a character are not read simultaneously. Instead, at a tape speed of 75 inches per
-  second, it may require as much as 25 microseconds for 7 bits to be read and entered into the Character Buffer. To read a
-  character into the Input-Output Register it is necessary, therefore, to continually "look" at Program Flag 2 and
-  immediately after finding it to be set, delay 25 microseconds and then execute the mrc instruction. This procedure assures the
-  programmer that all 6 data bits were read and transferred to the Input-Output Register.</p>
-  <p>Due to the speed of tape and the density of the characters written on it, the mrc instruction must immediately be followed by
-  the Program Flag 2 "look" procedure to find the next character on tape. This can, indeed, be done because the mrc
-  instruction has made the necessary preparations by clearing the Character Buffer and Program Flag 2. Of necessity, therefore, the
-  first 6 bits transferred to the Input-Output Register cannot be manipulated by the program until the next 6 bits begin entering
-  the Character Buffer (as indicated by Program Flag 2).</p>
-  <p>At this point, the required 25 microsecond time period that accounts for tape skew can be used to manipulate the information
-  in the Input-Output Register and to prepare to accept the next 6 bits or information from the Characater Buffer.</p>
-  <p>The "look" for the first character of a record need not begin until approximately 3 milliseconds after the execution
-  of the msm instruction for operate-read (to account for tape start-time). This time can be used by the programmer for any useful
-  purpose.</p>
-  <p>The following Program Flags are used with the Basic Magnetic Tape Control Unit:</p>
+Each mrc instruction transfers the contents of the Character Buffer (six data bits ... the parity bit having been checked and dropped-out) to the 6 least significant bit positions of the Input-Output Register, clears the Character Buffer, and clears Program Flag 2.
+
+It is generally desirable to program to read three characters from tape, assemble them in the Input- Output Register to form one computer word, and then deposit that word in a selected memory location. Since information transferred from the Character Buffer is combined with the contents of the Input-Output Register by an "inclusive or" operation, it is necessary that the Input-Output Register be cleared prior to assembling each group of three characters.
+
+Program Flag 2 is automatically set by Tape Control Unit when the first bit of a character read from tape enters the Character Buffer. Due to tape skew, all 7 bits of a character are not read simultaneously. Instead, at a tape speed of 75 inches per second, it may require as much as 25 microseconds for 7 bits to be read and entered into the Character Buffer. To read a character into the Input-Output Register it is necessary, therefore, to continually "look" at Program Flag 2 and immediately after finding it to be set, delay 25 microseconds and then execute the mrc instruction. This procedure assures the programmer that all 6 data bits were read and transferred to the Input-Output Register.
+
+Due to the speed of tape and the density of the characters written on it, the mrc instruction must immediately be followed by the Program Flag 2 "look" procedure to find the next character on tape. This can, indeed, be done because the mrc instruction has made the necessary preparations by clearing the Character Buffer and Program Flag 2\. Of necessity, therefore, the first 6 bits transferred to the Input-Output Register cannot be manipulated by the program until the next 6 bits begin entering the Character Buffer (as indicated by Program Flag 2).
+
+At this point, the required 25 microsecond time period that accounts for tape skew can be used to manipulate the information in the Input-Output Register and to prepare to accept the next 6 bits or information from the Characater Buffer.
+
+The "look" for the first character of a record need not begin until approximately 3 milliseconds after the execution of the msm instruction for operate-read (to account for tape start-time). This time can be used by the programmer for any useful purpose.
+
+The following Program Flags are used with the Basic Magnetic Tape Control Unit:
 
 <pre>
 Program Flag 2
@@ -1690,7 +1603,8 @@ This flag is automatically set if a parity error occurs while reading. To keep f
 provided by the program, it is generally desirable to read to the end-of-record before stopping the tape even though a parity error
 may have occurred within the record. Therefore, the state of Flag 4 is usually only checked at the end of a record. Corrective
 action usually involves backspacing one record and rereading the record. (Flag 4 is never set while writing on tape.)
-  #### AUTOMATIC MAGNETIC TAPE CONTROL (TYPE 52)
+
+#### AUTOMATIC MAGNETIC TAPE CONTROL (TYPE 52)
 
 This control automatically transfers information between the computer memory
   and the tape in variable-length blocks of characters. It allows computation to continue while the transfer is in process by using
@@ -1783,49 +1697,28 @@ Magnetic Tape Unit and Final (5 <i>u</i>sec)
 muf 72ue76
 </pre>
 
-This instruction performs the following functions: Bits 6 and 7 of the instruction are used to select on of three (0-2)
-Magnetic Tape Control Units (MTCU) attached to the PDP-1. Bits 15, 16, and 17 of the Accumulator replace the C(TU). These bits are
-used to select one of eight (0-7) Tape Transports (Units) attached to the specified MTCU Bits 2 through 17 of the IO Register
-replace the C(FA). These bits represent a memory address equal to the final data word to be handled, plus one.
-  <p>Bits 10 and 11 of the muf instruction replace the C(SC). These bits are used to select one of three "end-of-record
-  actions":</p>
-  <ol>
-    <li>normal completion and stop,</li>
-    <li>early completion and stop, or</li>
-    <li>early completion and continue.</li>
-  </ol>Bits 5, 8, and 9 of the muf instruction should be zero. If the selected MTCU is not busy, the muf instruction is properly
-  executed and the next instruction in sequence is skipped. If busy, muf is performed as a nop instruction and the next instruction
-  in sequence is executed. In either event, the C(IO) and C(AC) remain unchanged.
-  <p>The "end-of-record actions" are defined as follows:</p>
-  <ul>
-    <li>Normal Completion and Stop. After the end-of-record has been reached, the transport either writes an inter-record gap and
-    stops or stops within an existing inter-record gap. After the 3 millsecond, transport stop-tiime has elapsed, the MTCU and
-    PDP-1 are notified that the tape operation has been completed. Until such notification has been received, the MTCU is
-    considered to be busy. Bit 3 of the State Register which can be examined by the computer program is a "one" if the
-    MTCU is busy or a "zero" if the record has been completed.</li>
-    <li>Early Completion and Stop. This end-of-record action is identical to Normal Completion and Stop except that the completion
-    notification is received by the MTCU 3 milliseconds earlier. Thus the programmer can initiate a tape operation on a different
-    Tape Transport attached to the same MTCU while the other Tape Transport is expending the 3 millisecond stop-time period. As
-    before, completion is indicated by Bit 3 of the State Register being set to zero.</li>
-    <li>Early Completion and Continue. This end-of-record action is identical to Early Completion and Stop, except that the
-    selected transport continues in motion and continues to be under control of the selected MTCU. From the time Bit 3 of the State
-    Register is set to zero (signifying "Record Complete") and up to 1.5 milliseconds thereafter, only muf and mic (not
-    mri or mrf) can be given, and the command should be given before the specified time or not at all. If the instructions are
-    given in time, many records can be handled without stopping tape. If the instructions are not given during this time, Early
-    Completion and Stop occurs after (a) two consecutive inter-record gaps (blank tape) have been written if the previous tape
-    command was "write"; (b) the next record has been spaced over (i.e., tape stops within the next available
-    inter-record gap) if the previous tape command was "read". In either case, the control will give another early
-    end-of-record notification.</li>
-    <li>If Early Completion and Continue have been specified (bits 10 and 11 of the previous muf instruction), the next muf
-    instruction will not change the tape unit register, that is AC bits 15-17 will not be transferred to the tape unit register.
-    Tape unit designation is therefore unnecessary.</li>
-    <li>Since any number of records can be "spaced" with a single tape command, Early Completion and Continue is not
-    normally specified with space commands unless the command is certainly intended to be changed during the 1.5 millisecond
-    period. Failure to change a space command during this time results in tape-spacing until the end-of-reel is reached.</li>
-  </ul>The octal digits, ue, within the muf instruction can be chosen from the following table to specify one of the allowable
-  functions:
+This instruction performs the following functions: Bits 6 and 7 of the instruction are used to select on of three (0-2) Magnetic Tape Control Units (MTCU) attached to the PDP-1\. Bits 15, 16, and 17 of the Accumulator replace the C(TU). These bits are used to select one of eight (0-7) Tape Transports (Units) attached to the specified MTCU Bits 2 through 17 of the IO Register replace the C(FA). These bits represent a memory address equal to the final data word to be handled, plus one.
+
+Bits 10 and 11 of the muf instruction replace the C(SC). These bits are used to select one of three "end-of-record actions":
+
+1.  normal completion and stop,
+2.  early completion and stop, or
+3.  early completion and continue.
+
+Bits 5, 8, and 9 of the muf instruction should be zero. If the selected MTCU is not busy, the muf instruction is properly executed and the next instruction in sequence is skipped. If busy, muf is performed as a nop instruction and the next instruction in sequence is executed. In either event, the C(IO) and C(AC) remain unchanged.
+
+The "end-of-record actions" are defined as follows:
+
+*   Normal Completion and Stop. After the end-of-record has been reached, the transport either writes an inter-record gap and stops or stops within an existing inter-record gap. After the 3 millsecond, transport stop-tiime has elapsed, the MTCU and PDP-1 are notified that the tape operation has been completed. Until such notification has been received, the MTCU is considered to be busy. Bit 3 of the State Register which can be examined by the computer program is a "one" if the MTCU is busy or a "zero" if the record has been completed.
+*   Early Completion and Stop. This end-of-record action is identical to Normal Completion and Stop except that the completion notification is received by the MTCU 3 milliseconds earlier. Thus the programmer can initiate a tape operation on a different Tape Transport attached to the same MTCU while the other Tape Transport is expending the 3 millisecond stop-time period. As before, completion is indicated by Bit 3 of the State Register being set to zero.
+*   Early Completion and Continue. This end-of-record action is identical to Early Completion and Stop, except that the selected transport continues in motion and continues to be under control of the selected MTCU. From the time Bit 3 of the State Register is set to zero (signifying "Record Complete") and up to 1.5 milliseconds thereafter, only muf and mic (not mri or mrf) can be given, and the command should be given before the specified time or not at all. If the instructions are given in time, many records can be handled without stopping tape. If the instructions are not given during this time, Early Completion and Stop occurs after (a) two consecutive inter-record gaps (blank tape) have been written if the previous tape command was "write"; (b) the next record has been spaced over (i.e., tape stops within the next available inter-record gap) if the previous tape command was "read". In either case, the control will give another early end-of-record notification.
+*   If Early Completion and Continue have been specified (bits 10 and 11 of the previous muf instruction), the next muf instruction will not change the tape unit register, that is AC bits 15-17 will not be transferred to the tape unit register. Tape unit designation is therefore unnecessary.
+*   Since any number of records can be "spaced" with a single tape command, Early Completion and Continue is not normally specified with space commands unless the command is certainly intended to be changed during the 1.5 millisecond period. Failure to change a space command during this time results in tape-spacing until the end-of-reel is reached.
+
+The octal digits, ue, within the muf instruction can be chosen from the following table to specify one of the allowable functions:
 
 #### MUF UNIT-END (UE) TABLE
+
 Function                      | Mnemonic | MTCU 0 | MTCU 1 | MTCU 2
 ----------------------------- | -------- | ------ | ------ | ------
 Normal Completion and Stop    |   mnp    |   00   |   20   |   40
@@ -1838,20 +1731,15 @@ mic 72uc75
 </pre>
 
 This instruction performs the following functions:
-  <ul>
-    <li>Bits 6 and 7 of the mic instruction are used to select on of three (0-2) Magnetic Tape Control Units (MTCU) attached to the
-    PDP-1.</li>
-    <li>Bits 2 through 17 of the IO Register replace the C(CA). These bits represent the initial address of a memory location whose
-    contents is to be manipulated in a magnetic tape operation.</li>
-    <li>Bits 8 through 11 of the mic instruction replace the C(CR). These bits are used to select one of eleven tape functions as
-    indicated in the MIC UNIT COMMAND (UC) TABLE given below.</li>
-    <li>The C(SR) are cleared.</li>
-    <li>The selected tape transport is set into motion and begins to execute the specified tape function.</li>
-  </ul>Bit 5 of the mic instruction should be zero. If the selected MTCU is not busy, the mic instruction is properly executed and
-  the next instrcution in the sequence is skipped. If busy, mic is performed as a nop instruction and the next instruction in
-  sequence is executed. In either event, the C(IO) remain unchanged.
-  <p>The octal digits, uc, within the mic instruction can be chosen from the following table to specify one of the allowable tape
-  command:</p>
+*   Bits 6 and 7 of the mic instruction are used to select on of three (0-2) Magnetic Tape Control Units (MTCU) attached to the PDP-1.
+*   Bits 2 through 17 of the IO Register replace the C(CA). These bits represent the initial address of a memory location whose contents is to be manipulated in a magnetic tape operation.
+*   Bits 8 through 11 of the mic instruction replace the C(CR). These bits are used to select one of eleven tape functions as indicated in the MIC UNIT COMMAND (UC) TABLE given below.
+*   The C(SR) are cleared.
+*   The selected tape transport is set into motion and begins to execute the specified tape function.
+
+Bit 5 of the mic instruction should be zero. If the selected MTCU is not busy, the mic instruction is properly executed and the next instrcution in the sequence is skipped. If busy, mic is performed as a nop instruction and the next instruction in sequence is executed. In either event, the C(IO) remain unchanged.
+
+The octal digits, uc, within the mic instruction can be chosen from the following table to specify one of the allowable tape command:
 
 Function                        | Mnemonic | MTCU 0 | MTCU 1 | MTCU 2
 ------------------------------- | -------- | ------ | ------ | ------
@@ -1877,21 +1765,17 @@ moving in the forward direction. The programmer must wait 3 milliseconds after t
 the direction of the tape (on the same drive); i.e., at early completion on writing and stop given, the programmer would wait 3
 milliseconds before giving the backspace command. Ten milliseconds must elapse after the stop command is given before attempting to
 continue in the same direction on the same drive.
-  <p>In stop after reading, the following rules should be followed:</p>
-  <ul>
-    <li>Stop command must be given within 100 microseconds of early completion pulse request if next command is write;</li>
-    <li>If stop is given after more than 100 microseconds but less then a.5 milliseconds, the commands, read, read and compare, or
-    forward space may be given. If thenext command is to be write, the tape must be repositioned by backspacing one record and
-    forward spacing one record (read, read and compare, forward space) before writing;</li>
-    <li>If stop is given after more than 1.5 milliseconds, it is suggested that the tape be backspaced two records and the position
-    determined by programming.</li>
-  </ul>In stop after writing, the following rules should be observed:
-  <ul>
-    <li>Stop should be given within 200 microseconds if possible. All delays from early completion add to the size of the end of
-    record gap.</li>
-    <li>If stop is given after 200 microseconds, it is suggested that the tape be repositioned with one backspace, one forward
-    space, then writing.</li>
-  </ul>
+
+In stop after reading, the following rules should be followed:
+
+*   Stop command must be given within 100 microseconds of early completion pulse request if next command is write;
+*   If stop is given after more than 100 microseconds but less then a.5 milliseconds, the commands, read, read and compare, or forward space may be given. If thenext command is to be write, the tape must be repositioned by backspacing one record and forward spacing one record (read, read and compare, forward space) before writing;
+*   If stop is given after more than 1.5 milliseconds, it is suggested that the tape be backspaced two records and the position determined by programming.
+
+In stop after writing, the following rules should be observed:
+
+*   Stop should be given within 200 microseconds if possible. All delays from early completion add to the size of the end of record gap.
+*   If stop is given after 200 microseconds, it is suggested that the tape be repositioned with one backspace, one forward space, then writing.
 
 <pre>
 SPACE
@@ -1905,32 +1789,28 @@ characters and for even or odd parity. Errors, if any, are indicated by the C(SR
 WRITE
 </pre>
 
-With one execption, the first word of a record is written onto tape 5 milliseconds after the tape is set into motion. When
-starting a write operation at the Load Point, an 81 millisecond delay is used such that the first record on tape begins 6 inches
-from the Load Point Marker. The remainder of each record is written at the rate of one word every 200 microseconds. Writing
-continues until the C(CA) = C(FA).
-  <p>When the C(CA) = C(FA) condition occurs:</p>
-  <ul>
-    <li>bit 7 of the State Register is set to one (signifying ":Addresses Equal"),</li>
-    <li>a sequence break occurs if the Sequence Break System is on,</li>
-    <li>information transfers cease, but tape motion continues, and</li>
-    <li>the address of the last word taken from memory is equal to the C(FA)-1.</li>
-  </ul>If mrf and mri instructions (defined below) are executed within 100 microseconds after the C(CA) = C(FA) condition occurs,
-  the writing operation continues. This process is called "gather write". That is, information contained in scattered
-  areas of memory can be "gathered" and written onto tape as a single, continuous record.
-  <p>If the C(CA) = C(FA) condition continues to exist for more than 100 microseconds, a longitudinal check character, defining the
-  end-of-record, is automatically written. (each of the 7 bits of the longitudinal check character represents the even parity of
-  all the bits of the corrsponding channel throughout the length of the record.</p>
-  <p>If a Write Command is executed with C(CA) = C(FA) initially, then one inter-record gap is written and one of the
-  "end-of-record actions" is taken. Controlled lengths of blank tape can be written in this manner by using "Early
-  Completion and Continue".</p>
-  <p>Each character written onto tape is read and checked 4 milliseconds after it is written. If a parity error of missing
-  character error occurs, it is indicated by the C(SR).</p>
-  <p>The memory contents of the PDP-1 are unchanged by magnetic tape write operations.</p>
-  <p>A character written onto tape that is comprised of seven, zero-bits is defined as an illegal character. Using PDP-1 Concise
-  Code, such a "zero character" can be generated by writing a "space" or "tape-feed" character with
-  even parity.</p>
-  <p>Replacement of records is not allowed. It is therefore assumed that each write command is writing the last record on tape.</p>
+With one exception, the first word of a record is written onto tape 5 milliseconds after the tape is set into motion. When starting a write operation at the Load Point, an 81 millisecond delay is used such that the first record on tape begins 6 inches from the Load Point Marker. The remainder of each record is written at the rate of one word every 200 microseconds. Writing continues until the C(CA) = C(FA).
+
+When the C(CA) = C(FA) condition occurs:
+
+*   bit 7 of the State Register is set to one (signifying ":Addresses Equal"),
+*   a sequence break occurs if the Sequence Break System is on,
+*   information transfers cease, but tape motion continues, and
+*   the address of the last word taken from memory is equal to the C(FA)-1.
+
+If mrf and mri instructions (defined below) are executed within 100 microseconds after the C(CA) = C(FA) condition occurs, the writing operation continues. This process is called "gather write". That is, information contained in scattered areas of memory can be "gathered" and written onto tape as a single, continuous record.
+
+If the C(CA) = C(FA) condition continues to exist for more than 100 microseconds, a longitudinal check character, defining the end-of-record, is automatically written. (each of the 7 bits of the longitudinal check character represents the even parity of all the bits of the corrsponding channel throughout the length of the record.
+
+If a Write Command is executed with C(CA) = C(FA) initially, then one inter-record gap is written and one of the "end-of-record actions" is taken. Controlled lengths of blank tape can be written in this manner by using "Early Completion and Continue".
+
+Each character written onto tape is read and checked 4 milliseconds after it is written. If a parity error of missing character error occurs, it is indicated by the C(SR).
+
+The memory contents of the PDP-1 are unchanged by magnetic tape write operations.
+
+A character written onto tape that is comprised of seven, zero-bits is defined as an illegal character. Using PDP-1 Concise Code, such a "zero character" can be generated by writing a "space" or "tape-feed" character with even parity.
+
+Replacement of records is not allowed. It is therefore assumed that each write command is writing the last record on tape.
 
 <pre>
 READ
@@ -1938,25 +1818,25 @@ READ
 
 The first word of a record is read from tape 9 milliseconds after the tape is set into motion. The remainder of each record
 is read at the rate of one word every 200 microseconds. Reading continues until the C(CA) = C(FA) or the end-of-record is found.
-  <p>When the C(CA) = C(FA) condition occurs:</p>
-  <ul>
-    <li>bit 7 of the State Register is set to one (signifying "Addresses Equal"),</li>
-    <li>a sequence break occurs if the Sequence Break System is on,</li>
-    <li>information transfers cease, but tape motion continues, and the address of the last word stored in memory is equal to
-    C(CA)-1.</li>
-  </ul>If mrf and mri instructions (defined below) are executed within 100 microseconds after the C(CA) = C(FA) condition occurs,
-  the reading operation continues. This process is called "scatter read". That is, information read from a single,
-  continuous record can be stored in scattered areas of memory.
-  <p>If the C(CA) = C(FA) condition continues to exist for more than 100 microseconds, tape movement continues until the
-  end-of-record is found. Information transfers do not occur during this time.</p>
-  <p>When the end-of-record is found:</p>
-  <ul>
-    <li>bit 3 of the State Register is set to zero (signifying "Record Complete",</li>
-    <li>a sequence break occurs if the Sequence Break System is on,</li>
-    <li>the selected "end-of-record action" is taken, and</li>
-    <li>the address of the last word stored in memory is equal to the C(CA) - 1.</li>
-  </ul>If a parity error or missing character error is detected while reading a record, it is indicated by the C(SR). The read
-  operation, however, is in no way affected.
+
+When the C(CA) = C(FA) condition occurs:
+
+*   bit 7 of the State Register is set to one (signifying "Addresses Equal"),
+*   a sequence break occurs if the Sequence Break System is on,
+*   information transfers cease, but tape motion continues, and the address of the last word stored in memory is equal to C(CA)-1.
+
+If mrf and mri instructions (defined below) are executed within 100 microseconds after the C(CA) = C(FA) condition occurs, the reading operation continues. This process is called "scatter read". That is, information read from a single, continuous record can be stored in scattered areas of memory.
+
+If the C(CA) = C(FA) condition continues to exist for more than 100 microseconds, tape movement continues until the end-of-record is found. Information transfers do not occur during this time.
+
+When the end-of-record is found:
+
+*   bit 3 of the State Register is set to zero (signifying "Record Complete",
+*   a sequence break occurs if the Sequence Break System is on,
+*   the selected "end-of-record action" is taken, and
+*   the address of the last word stored in memory is equal to the C(CA) - 1.
+
+If a parity error or missing character error is detected while reading a record, it is indicated by the C(SR). The read operation, however, is in no way affected.
 
 <pre>
 READ AND COMPARE
@@ -1967,29 +1847,32 @@ Buffer, but is not transferred to the computer. At the same time, the contents o
 Address Register is transferred to the selected MTCU. The two 18-bit words are then compared, bit by bit. The remainder of each
 record is read and compared with memory at the rate of one word every 200 microseconds. The read and compare operation continues
 until the C(CA) = C(FA), the end of record is found, or a read-compare error occurs.
-  <p>When the C(C)A = C(FA) condition occurs:</p>
-  <ul>
-    <li>bit 7 of the State Register is set to one (signifying "Addresses Equal"),</li>
-    <li>a sequence break occurs if the Sequence Break System is on,</li>
-    <li>the read-compare operation ceases, but tape motion continues, and</li>
-    <li>the address of the last word taken from memory for comparison is euqal to the C(CA) - 1.</li>
-  </ul>If mrf and mri instructions (defined below) are executed within 100 microseconds after the C(CA) = C(FA) condition occurs,
-  the read-compare operation continues. This process is called "gather- read-compare". That is, information contained in
-  scattered areas of memory can be "gathered" and compared with information being read from a single, continuous record.
-  <p>If the C(CA) = C(FA) condition continues to exist for more than 100 microseconds, tape movememnt continues until the
-  end-of-record is found. Information is not read and compared during this time.</p>
-  <p>When the end-of-record is found:</p>
-  <ul>
-    <li>bit 3 of the State Register is set to zero (signifying "Record-Complete"),</li>
-    <li>a sequence break occurs if the Sequence Break System is on,</li>
-    <li>the selected "end-of-record action" is taken, and</li>
-    <li>the address of the last word taken from memory for comparison is equal to the C(CA) - 1.</li>
-  </ul>When a read-compare error occurs:
-  <ul>
-    <li>bit 4 of the State Register is set to one (signifying "Read-Compare Error"),</li>
-    <li>the read-compare operation ceases, but tape movement continues until the end-of-record is found, and</li>
-    <li>the address of the last word taken from memory and successfully compared is equal to the C(CA) - 1.</li>
-  </ul>The memory contents of the PDP-1 are unchaged by magnetic tape read-compare operations.
+
+When the C(C)A = C(FA) condition occurs:
+
+*   bit 7 of the State Register is set to one (signifying "Addresses Equal"),
+*   a sequence break occurs if the Sequence Break System is on,
+*   the read-compare operation ceases, but tape motion continues, and
+*   the address of the last word taken from memory for comparison is euqal to the C(CA) - 1.
+
+If mrf and mri instructions (defined below) are executed within 100 microseconds after the C(CA) = C(FA) condition occurs, the read-compare operation continues. This process is called "gather- read-compare". That is, information contained in scattered areas of memory can be "gathered" and compared with information being read from a single, continuous record.
+
+If the C(CA) = C(FA) condition continues to exist for more than 100 microseconds, tape movememnt continues until the end-of-record is found. Information is not read and compared during this time.
+
+When the end-of-record is found:
+
+*   bit 3 of the State Register is set to zero (signifying "Record-Complete"),
+*   a sequence break occurs if the Sequence Break System is on,
+*   the selected "end-of-record action" is taken, and
+*   the address of the last word taken from memory for comparison is equal to the C(CA) - 1.
+
+When a read-compare error occurs:
+
+*   bit 4 of the State Register is set to one (signifying "Read-Compare Error"),
+*   the read-compare operation ceases, but tape movement continues until the end-of-record is found, and
+*   the address of the last word taken from memory and successfully compared is equal to the C(CA) - 1.
+
+The memory contents of the PDP-1 are unchaged by magnetic tape read-compare operations.
 
 <pre>
 Magnetic Tape Reset Final (5 <i>u</i>sec)
@@ -1997,18 +1880,19 @@ mrf 72u067
 </pre>
 
 This instruction performs the following functions:
-  <ul>
-    <li>Bits 6 and 7 of the mrf instruction are used to select on of the three (0-2) Magnetic Tape Control Units (MTCU) attached to
-    the PDP-1.</li>
-    <li>Bits 2 through 17 of the IO Register replace the C(FA). These bits represent a memory address of the final data word to be
-    handled, plus (should say 1 here?)</li>
-  </ul>The Tape Transport and the "end-of-record action" selected by the last executed muf instruction remain selected.
-  <p>Bit 5 and bits 8 through 11 of the mrf instruction should be zero.</p>
-  <p>The instruction following the mrf instruction is always executed. The C(IO) remain unchanged.</p>
-  <p>The mrf instruction is used for gather write, scatter-read, and gather-read-compare operations. To be effective, it must be
-  given within 100 microseconds after the C(CA) = C(FA) consdition occurs. If used in a sequence with the mri instruction as is the
-  usual case, both the mrf and mri must be given within the 100 microsecond period.</p>
-  <p>The octal digit, u, within the mrf instruction can be 0, 2, or 4 to select MTCU 0, 1, or 2, respectively.</p>
+
+*   Bits 6 and 7 of the mrf instruction are used to select on of the three (0-2) Magnetic Tape Control Units (MTCU) attached to the PDP-1.
+*   Bits 2 through 17 of the IO Register replace the C(FA). These bits represent a memory address of the final data word to be handled, plus (should say 1 here?)
+
+The Tape Transport and the "end-of-record action" selected by the last executed muf instruction remain selected.
+
+Bit 5 and bits 8 through 11 of the mrf instruction should be zero.
+
+The instruction following the mrf instruction is always executed. The C(IO) remain unchanged.
+
+The mrf instruction is used for gather write, scatter-read, and gather-read-compare operations. To be effective, it must be given within 100 microseconds after the C(CA) = C(FA) consdition occurs. If used in a sequence with the mri instruction as is the usual case, both the mrf and mri must be given within the 100 microsecond period.
+
+The octal digit, u, within the mrf instruction can be 0, 2, or 4 to select MTCU 0, 1, or 2, respectively.
 
 <pre>
 Magnetic Tape Reset Initial (5 <i>u</i>sec)
@@ -2016,22 +1900,20 @@ mri 72Ug66
 </pre>
 
 This instruction performs the following functions:
-  <ul>
-    <li>Bits 6 and 7 of the mri instruction are used to select on of three (0-2) Magnetic Tape Control Units (MTCU) attached to the
-    PDP-1.</li>
-    <li>Bits 2 through 17 of the IO Register replace the C(CA). These bits represent the initial address of a memory location whose
-    contents is to be manipulated in a magnetic tape operation.</li>
-    <li>Bit 10 of the mri instruction replaces bit 2 of the Command Register. This bit may be used to change the tape operation in
-    process from read to read-compare or read-compare to read. It is also used to specify continuation of a write, read, or
-    read-compare operation.</li>
-  </ul>The Tape Transport and the "end-of-record action" selected by the last executed muf instruction remain selected.
-  <p>Bits 5, 8, 9, and 11 of the mri instruction should be zero.</p>
-  <p>The instruction following the mri instruction is always executed. The C(IO) remain unchanged.</p>
-  <p>The mri instruction is normally used in sequence with the mrf instruction to affect gather write, scatter read, and
-  gather-read-compare operations. To be effective, both instructions must be given within 100 microseconds after the C(CA) = C(FA)
-  condition occurs.</p>
-  <p>The octal digits, ug, within the mri instruction can be chosen from the following table to specify one of the allowable tape
-  comand changes or continuations.</p>
+
+*   Bits 6 and 7 of the mri instruction are used to select on of three (0-2) Magnetic Tape Control Units (MTCU) attached to the PDP-1.
+*   Bits 2 through 17 of the IO Register replace the C(CA). These bits represent the initial address of a memory location whose contents is to be manipulated in a magnetic tape operation.
+*   Bit 10 of the mri instruction replaces bit 2 of the Command Register. This bit may be used to change the tape operation in process from read to read-compare or read-compare to read. It is also used to specify continuation of a write, read, or read-compare operation.
+
+The Tape Transport and the "end-of-record action" selected by the last executed muf instruction remain selected.
+
+Bits 5, 8, 9, and 11 of the mri instruction should be zero.
+
+The instruction following the mri instruction is always executed. The C(IO) remain unchanged.
+
+The mri instruction is normally used in sequence with the mrf instruction to affect gather write, scatter read, and gather-read-compare operations. To be effective, both instructions must be given within 100 microseconds after the C(CA) = C(FA) condition occurs.
+
+The octal digits, ug, within the mri instruction can be chosen from the following table to specify one of the allowable tape comand changes or continuations.
 
 #### MRI UNIT-CHANGE (UG) TABLE
 
@@ -2263,9 +2145,9 @@ transferred to the Device Register.
 Seven basic input-output transfer instructions are added to the PDP-1 with the installation of the Tape Control. The octal
 format of these instructions is 72xxyy, where
 
-* 72 indicates the specified in-out transfer instruction</li>
-* xx are used in microprogramming of iot pulses</li>
-* yy specify which Tape Control is selected</li>
+* 72 indicates the specified in-out transfer instruction
+* xx are used in microprogramming of iot pulses
+* yy specify which Tape Control is selected
 
 ```
 Skip if Tape Control is Free
@@ -2338,7 +2220,7 @@ Tape Control Busy flip-flop is cleared and a restart pulse is sent to tthe compu
 flip-flop is set to 1 and a restart pulse is sent. The instruction also clears the Tape Indicate On condition in the tape
 transport.
 
-<p>The xx bits are decoded as follows:</p>
+The xx bits are decoded as follows:
 
 MB Bit | State | Description
 ------ | ----- | -----------
@@ -2360,10 +2242,11 @@ MB Bit | State | Description
 The Type 138 A-D Converter transforms an analog voltage to a binary number,
   selectable between six and eleven bits. Conversion time is variable, depending upon the number of bits desired and the required
   system accuracy. Different combinations of switching point accuracy and number of bits can be selected on the front panel.
-  <p>The table below shows the conversion time as a function of switching point accuracy and number of bits. Normally, the choice
-  is made from on of the times in the diagonal row indicated in the table. Settings shown on the top line give a minimum
-  uncertainty in the switching points for applications such as pulse height analysis. Total conversion error is equal to the
-  maximum switching point error +/- 1/2 LSB (least significant bit).</p>
+
+The table below shows the conversion time as a function of switching point accuracy and number of bits. Normally, the choice
+is made from on of the times in the diagonal row indicated in the table. Settings shown on the top line give a minimum
+uncertainty in the switching points for applications such as pulse height analysis. Total conversion error is equal to the
+maximum switching point error +/- 1/2 LSB (least significant bit).
 
 ```
 Max. Switching          Number of Bits
@@ -2378,18 +2261,22 @@ Point Error       6     7    8    9   10  11
 ```
 The table shows the actual conversion time. The minimum time between conversions is the conversion time rounded up to the
 nearest multiple of PDP-1 cycle times, plus the time required to read out the buffer.
-  <p>The Type 139 Multiplexer Control permits up to 64 channels of analog information to be applied singly to the input of the Type
-  138 A-D Converter. The multiplexer can be operated in either the Individual Address of Sequential Address mode. Individual
-  Addressing routes any preselected channel to the converter input. In the Sequential Address mode, an indexing command instructs
-  the multiplexer control to advance the multiplexer channel address by one. In this mode, the multiplexer automatically returns to
-  zero when an advance from the last channel is requested. Sequenced operation can be short-cycled when the number of channels used
-  is less than the maximum.</p>
-  <p>The Type 138 output is a binary number of seven to twelve bits. When the word length selector is set for N-bit conversion, the
-  readout is N + 1 bits in 2&#39;s complement notation. The additional bit is always 1. Thus quantization error is always within
-  one-half the Nth bit. A -10 volt analog input corresponds to the largest negative digital output; a 0 volt input results in the
-  largest possible digital output.</p>
-  <p>The temperature range for the above accuracies is 20 to 30 degrees Centigrade.</p>
-  <p>The instructions provided for the Type 138/139 Multiplexed A-D Converter are as follows:</p>
+
+The Type 139 Multiplexer Control permits up to 64 channels of analog information to be applied singly to the input of the Type
+138 A-D Converter. The multiplexer can be operated in either the Individual Address of Sequential Address mode. Individual
+Addressing routes any preselected channel to the converter input. In the Sequential Address mode, an indexing command instructs
+the multiplexer control to advance the multiplexer channel address by one. In this mode, the multiplexer automatically returns to
+zero when an advance from the last channel is requested. Sequenced operation can be short-cycled when the number of channels used
+is less than the maximum.
+
+The Type 138 output is a binary number of seven to twelve bits. When the word length selector is set for N-bit conversion, the
+readout is N + 1 bits in 2&#39;s complement notation. The additional bit is always 1. Thus quantization error is always within
+one-half the Nth bit. A -10 volt analog input corresponds to the largest negative digital output; a 0 volt input results in the
+largest possible digital output.
+
+The temperature range for the above accuracies is 20 to 30 degrees Centigrade.
+
+The instructions provided for the Type 138/139 Multiplexed A-D Converter are as follows:
 
 <pre>
 Read Converter Buffer
@@ -2419,7 +2306,7 @@ icv Address 0060
 </pre>
 
 Indexes the multiplexer channel by one.
-  #### AUTOMATIC LINE PRINTER (TYPE 64)
+#### AUTOMATIC LINE PRINTER (TYPE 64)
 
 The Type 64 Printer is an on-line printing station capable of operating at a maximum
   speed of 300 lines per minute. A rotating drum contains 64 rows, each containing 120 identical characters. As the drum rotates to
@@ -2481,77 +2368,64 @@ Print and Space
 pas Address 1x45
 </pre>
 
-The PAS signal causes the printer to print the line stored in its buffers and space to the next line (x is decoded to select
-on of 8 format channels). It sets the End-of-Line flip-flop to the ONE state, and strobes spacing control bits MB9, MB10, and MB11
-into the control unit, where they are compared with information sent back by the printer during spacing. When comparison is made, a
-STOP FORMS signal is issued to the printer, and the PAS Flag flip-flop is set to the ONE state.
-  <h2><a name="PROGRAM_LIBRARY">STANDARD DEC PROGRAM LIBRARY FOR PDP-1</a></h2>
+The PAS signal causes the printer to print the line stored in its buffers and space to the next line (x is decoded to select on of 8 format channels). It sets the End-of-Line flip-flop to the ONE state, and strobes spacing control bits MB9, MB10, and MB11 into the control unit, where they are compared with information sent back by the printer during spacing. When comparison is made, a STOP FORMS signal is issued to the printer, and the PAS Flag flip-flop is set to the ONE state.
+
+## <a name="PROGRAM_LIBRARY">STANDARD DEC PROGRAM LIBRARY FOR PDP-1</a>
 
 The standard library is designed to provide the nucleus of a growing system of programs and subroutines for the PDP-1. It
   consists of two broad categories of programs: (1) General and (2) Maintenance, all of which operate with the Standard PDP-1.
-  ### GENERAL
 
-  ## MACRO ASSEMBLY PROGRAM
+### GENERAL
 
-MACRO is a two-pass assembly program which produces a self-loading, machine language version of a
-  program written in MACRO Symbolic Language. Important features of MACRO include:
-  <ul>
-    <li>Complete macro-instruction facilities with automatic dummy-argument assignment at call-time.</li>
-    <li>Automatic "constant" and "variable" assignment. Only unique constants are stored.</li>
-    <li>Symbol assignment printout in alphabetical or numerical order (at programmer option).</li>
-    <li>Symbol table punchout acceptable by the DDT Program (see below) to allow symbolic debugging.</li>
-    <li>Informative error printouts.</li>
-    <li>Automatic repeated assembly of a specified symbolic statement.</li>
-    <li>Automatic block storage assignment.</li>
-    <li>Punched block-letter tape labelling.</li>
-  </ul>The MACRO package includes:
-  <ul>
-    <li>(1) the Internal Operations Manual with complete, symbolic program lisiting,</li>
-    <li>(2) the Programming Manual and</li>
-    <li>(3) the necessary symbolic and self-loading machine language tapes.</li>
-  </ul>
-  ### DDT (DEC DEBUGGING TAPE)
+## MACRO ASSEMBLY PROGRAM
 
-This program is a complete symbolic-octal debugging aid. Its operation is controlled from the
-  typewriter. Its major features are:
-  <ul>
-    <li>Ability to read MACRO generated symbol table tapes to allow completely symbolic debugging.</li>
-    <li>Examination and modification of the contents of selected memory locations.</li>
-    <li>Block-search according to specified bits within a specified word.</li>
-    <li>Printout or punchout of specified areas of memory.</li>
-    <li>Read and compare tape with memory and printout discrepancies.</li>
-  </ul>
-  ### EXPENSIVE TYPEWRITER
+MACRO is a two-pass assembly program which produces a self-loading, machine language version of a program written in MACRO Symbolic Language. Important features of MACRO include:
+
+*   Complete macro-instruction facilities with automatic dummy-argument assignment at call-time.
+*   Automatic "constant" and "variable" assignment. Only unique constants are stored.
+*   Symbol assignment printout in alphabetical or numerical order (at programmer option).
+*   Symbol table punchout acceptable by the DDT Program (see below) to allow symbolic debugging.
+*   Informative error printouts.
+*   Automatic repeated assembly of a specified symbolic statement.
+*   Automatic block storage assignment.
+*   Punched block-letter tape labelling.
+
+The MACRO package includes:
+
+*   (1) the Internal Operations Manual with complete, symbolic program lisiting,
+*   (2) the Programming Manual and
+*   (3) the necessary symbolic and self-loading machine language tapes.
+
+### DDT (DEC DEBUGGING TAPE)
+
+This program is a complete symbolic-octal debugging aid. Its operation is controlled from the typewriter. Its major features are:
+
+*   Ability to read MACRO generated symbol table tapes to allow completely symbolic debugging.
+*   Examination and modification of the contents of selected memory locations.
+*   Block-search according to specified bits within a specified word.
+*   Printout or punchout of specified areas of memory.
+*   Read and compare tape with memory and printout discrepancies.
+
+### EXPENSIVE TYPEWRITER
 
 Under typewriter control, this program is capable of editing symbolic tapes by reading a tape into
   its "buffer", accepting addition and corrections, and punching out the amended "buffer" contents. It can
   perform tape-to-tape, tape-to-typewriter, and typewriter-to-tape translations.
-  ### UTILITY PROGRAM GROUP
 
-  <ul>
-    <li>
-      <tt>RANDOM, a random number generation subroutine for 18 bits</tt>
-    </li>
-    <li>
-      <tt>SINGLEDEC, a single precision floating point package for arithmetic using an 18-bit fraction and an 18-bit exponent</tt>
-    </li>
-    <li>
-      <tt>Master Tape Duplicator, a perforated tape duplicator that verifies tape with character count and checksum</tt>
-    </li>
-    <li>
-      <tt>DO, a short "Debug in Octal" routine</tt>
-    </li>
-    <li>
-      <tt>PUNCHOUT, a routine that saves all non-zero memory</tt>
-    </li>
-    <li>
-    <tt>Octal Typeout, a short routine for octal output to typewriter</tt>
-    ### MAINTENANCE
+### UTILITY PROGRAM GROUP
 
-    <tt>A complete set of standard test tapes and their description and use is delivered with each PDP-1.</tt>
-    <h2><a name="APPENDIX">APPENDIX</a></h2>
+*   RANDOM, a random number generation subroutine for 18 bits
+*   SINGLEDEC, a single precision floating point package for arithmetic using an 18-bit fraction and an 18-bit exponent
+*   Master Tape Duplicator, a perforated tape duplicator that verifies tape with character count and checksum
+*   DO, a short "Debug in Octal" routine
+*   PUNCHOUT, a routine that saves all non-zero memory
+*   Octal Typeout, a short routine for octal output to typewriter
 
-  </ul>
+### MAINTENANCE
+
+A complete set of standard test tapes and their description and use is delivered with each PDP-1.
+
+## <a name="APPENDIX">APPENDIX</a>
 
 ### Abbreviated Instruction List
 
@@ -2605,7 +2479,7 @@ stf         | 76001f | Set selected Program Flag                |   5
 
 #### IN-OUT TRANSFER GROUP
 
-<h5>PERFORATED TAPE READER</h5>
+##### PERFORATED TAPE READER
 
 INSTRUCTION | CODE # | EXPLANATION 
 -------------------- | -----------------------------------------------------
@@ -2613,21 +2487,21 @@ rpa         | 720001 | Read Perforated Tape Alphanumeric
 rpb         | 720002 | Read Perforated Tape Binary
 rrb         | 720030 | Read Reader Buffer
 
-<h5>PERFORATED TAPE PUNCH</h5>
+##### PERFORATED TAPE PUNCH
 
 INSTRUCTION | CODE # | EXPLANATION 
 ----------- | ------ | ----------------------------------
 ppa         | 720005 | Punch Perforated Tape Alphanumeric
 ppb         | 720006 | Punch Perforated Tape Binary
 
-<h5>ALPHANUMERIC ON-LINE TYPEWRITER</h5>
+##### ALPHANUMERIC ON-LINE TYPEWRITER
 
 INSTRUCTION | CODE # | EXPLANATION 
 ----------- | ------ | -----------
 tyo         | 720003 | Type Out
 tyi         | 720004 | Type In
 
-<h5>SEQUENCE BREAK SYSTEM TYPE 120</h5>
+##### SEQUENCE BREAK SYSTEM TYPE 120
 
 INSTRUCTION | CODE # | EXPLANATION 
 ----------- | ------ | ------------------------------------------------------
@@ -2639,7 +2513,7 @@ asc         | 72kn51 | Activate Sequence Break Channel
 isb         | 72kn52 | Initiate Sequence Break
 cac         | 720053 | Clear All Channels
 
-<h5>HIGH SPEED DATA CONTROL TYPE 131</h5>
+##### HIGH SPEED DATA CONTROL TYPE 131
 
 INSTRUCTION | CODE # | EXPLANATION 
 ----------- | ------ | ------------------------------
@@ -2649,13 +2523,13 @@ sdf         | 720146 | Stop Data Flow
 rlc         | 720366 | Read Location Counter
 shr         | 720446 | Set High Speed Channel Request
 
-<h5>PRECISION CRT DISPLAY TYPE 30</h5>
+##### PRECISION CRT DISPLAY TYPE 30
 
 INSTRUCTION | CODE # | EXPLANATION 
 ----------- | ------ | ------------------------------------------------------
 dpy         | 720007 | Display One Point
 
-<h5>SYMBOL GENERATOR TYPE 33</h5>
+##### SYMBOL GENERATOR TYPE 33
 
 INSTRUCTION | CODE # | EXPLANATION 
 ----------- | ------ | ------------------------------------------------------
@@ -2665,20 +2539,20 @@ glf         | 722026 | Load Format
 gsp         | 720026 | Space
 sdb         | 722007 | Load Buffer, No Intensity
 
-<h5>ULTRA-PRECISION CRT DISPLAY TYPE 31</h5>
+##### ULTRA-PRECISION CRT DISPLAY TYPE 31
 
 INSTRUCTION | CODE # | EXPLANATION 
 ----------- | ------ | ------------------------------------------------------
 dpp         | 720407 | Display One Point on Ultra Precision CRT
 
-<h5>CARD PUNCH CONTROL TYPE 40-1</h5>
+##### CARD PUNCH CONTROL TYPE 40-1
 
 INSTRUCTION | CODE # | EXPLANATION 
 ----------- | ------ | ------------------------------------------------------
 lag         | 720044 | Load a Group
 pac         | 720043 | Punch a Card
 
-<h5>CARD READER TYPE 421</h5>
+##### CARD READER TYPE 421
 
 INSTRUCTION | CODE # | EXPLANATION 
 ----------- | ------ | ------------------------------------------------------
@@ -2686,7 +2560,7 @@ rac         | 720041 | Read Card Alpha
 rbc         | 720042 | Read Card Binary
 rcc         | 720032 | Read Card Column
 
-<h5>PROGRAMMED MAGNETIC TAPE CONTROL TYPE 51</h5>
+##### PROGRAMMED MAGNETIC TAPE CONTROL TYPE 51
 
 INSTRUCTION | CODE # | EXPLANATION 
 ----------- | ------ | ------------------------------------------------------
@@ -2696,7 +2570,7 @@ mcb         | 720070 | Clear Buffer
 mwc         | 720071 | Write a Character
 mrc         | 720072 | Read Character
 
-<h5>AUTOMATIC MAGNETIC TAPE CONTROL TYPE 52</h5>
+##### AUTOMATIC MAGNETIC TAPE CONTROL TYPE 52
 
 INSTRUCTION | CODE # | EXPLANATION 
 ----------- | ------ | ------------------------------------------------------
@@ -2709,7 +2583,7 @@ mel         | 72u036 | Examine Location
 inr         | 72ur67 | Initiate a High Speed Channel Request
 ccr         | 72s067 | Clear Command Register
 
-<h5>AUTOMATIC MAGNETIC TAPE CONTROL TYPE 510</h5>
+##### AUTOMATIC MAGNETIC TAPE CONTROL TYPE 510
 
 INSTRUCTION | CODE # | EXPLANATION 
 ----------- | -------| ------------------------------------------------------
@@ -2721,7 +2595,7 @@ dur         | 72xx70 | Load Density, Unit, Rewind
 mtf         | 73xx71 | Load Tape Function Register
 cgo         | 720073 | Clear Go
 
-<h5>MULTIPLEXED A-D CONVERTER TYPE 138/139</h5>
+##### MULTIPLEXED A-D CONVERTER TYPE 138/139
 
 INSTRUCTION | CODE # | EXPLANATION 
 ----------- | ------ | ------------------------------------------------------
@@ -2730,7 +2604,7 @@ cad         | 720040 | Convert a Voltage
 scv         | 72mm47 | Select Multiplexer (1 of 64 Channels)
 icv         | 720060 | Index Multiplexer
 
-<h5>AUTOMATIC LINE PRINTER TYPE 64</h5>
+##### AUTOMATIC LINE PRINTER TYPE 64
 
 INSTRUCTION | CODE # | EXPLANATION 
 ----------- | ------ | ------------------------------------------------------
@@ -3066,12 +2940,13 @@ Note: On the PDP-1 400000  to 700000  are negative integers with
 
 ### Table Of Powers Of Two
 
-    (Omitted since it won&#39;t fit right.)
-    <!-- DON'T TOUCH THIS LINE OR ANYTHING AFTER IT! -->
-    <hr />This page maintained by 
-    <b>greeng3@rpi.edu</b>
-    <p>
-		<i>Last Updated On: Sun Oct 16 16:20:16 1994</i>
-    </p>
-    <hr /></li>
-  </ul>
+(Omitted since it won&#39;t fit right.)
+<!-- DON'T TOUCH THIS LINE OR ANYTHING AFTER IT! -->
+
+* * *
+
+This page maintained by **greeng3@rpi.edu**
+
+*Last Updated On: Sun Oct 16 16:20:16 1994*
+
+* * *
