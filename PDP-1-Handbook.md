@@ -1969,7 +1969,7 @@ xor Y       | 06     | Exclusive OR C(Y) with C(AC)                    |   10
 
 #### OPERATE GROUP
 
-    INSTRUCTION | CODE # | EXPLANATION                              | (<i>u</i>sec)
+INSTRUCTION | CODE # | EXPLANATION                              | (<i>u</i>sec)
 ----------- | ------ | ---------------------------------------- | ---------
 cla         | 760200 | Clear AC                                 |   5
 clf         | 76000f | Clear selected Program Flag (f = flag #) |   5
@@ -1985,165 +1985,136 @@ stf         | 76001f | Set selected Program Flag                |   5
 
 <h5>PERFORATED TAPE READER</h5>
 
-```
-INSTRUCTION  CODE #   EXPLANATION 
-------------------------------------------------------------------------------
-rpa        720001     Read Perforated Tape Alphanumeric
-rpb        720002     Read Perforated Tape Binary
-rrb        720030     Read Reader Buffer
-```
+INSTRUCTION | CODE # | EXPLANATION 
+-------------------- | -----------------------------------------------------
+rpa         | 720001 | Read Perforated Tape Alphanumeric
+rpb         | 720002 | Read Perforated Tape Binary
+rrb         | 720030 | Read Reader Buffer
 
 <h5>PERFORATED TAPE PUNCH</h5>
 
-```
-INSTRUCTION  CODE #   EXPLANATION 
-------------------------------------------------------------------------------
-ppa        720005     Punch Perforated Tape Alphanumeric
-ppb        720006     Punch Perforated Tape Binary
-```
+INSTRUCTION | CODE # | EXPLANATION 
+----------- | ------ | ----------------------------------
+ppa         | 720005 | Punch Perforated Tape Alphanumeric
+ppb         | 720006 | Punch Perforated Tape Binary
 
 <h5>ALPHANUMERIC ON-LINE TYPEWRITER</h5>
 
-```
-INSTRUCTION  CODE #   EXPLANATION 
-------------------------------------------------------------------------------
-tyo        720003     Type Out
-tyi        720004     Type In
-```
+INSTRUCTION | CODE # | EXPLANATION 
+----------- | ------ | -----------
+tyo         | 720003 | Type Out
+tyi         | 720004 | Type In
 
 <h5>SEQUENCE BREAK SYSTEM TYPE 120</h5>
 
-```
-INSTRUCTION  CODE #   EXPLANATION 
-------------------------------------------------------------------------------
-esm        720055     Enter Sequence Break Mode
-lsm        720054     Leave Sequence Break Mode
-cbs        720056     Clear Sequence Break System
-dsc        72kn50     Deactivate Sequence Break Channel
-asc        72kn51     Activate Sequence Break Channel
-isb        72kn52     Initiate Sequence Break
-cac        720053     Clear All Channels
-```
+INSTRUCTION | CODE # | EXPLANATION 
+----------- | ------ | ------------------------------------------------------
+esm         | 720055 | Enter Sequence Break Mode
+lsm         | 720054 | Leave Sequence Break Mode
+cbs         | 720056 | Clear Sequence Break System
+dsc         | 72kn50 | Deactivate Sequence Break Channel
+asc         | 72kn51 | Activate Sequence Break Channel
+isb         | 72kn52 | Initiate Sequence Break
+cac         | 720053 | Clear All Channels
 
 <h5>HIGH SPEED DATA CONTROL TYPE 131</h5>
 
-```
-INSTRUCTION  CODE #   EXPLANATION 
-------------------------------------------------------------------------------
-swc        72x046     Set Word Counter
-sia        720346     Set Location Counter
-sdf        720146     Stop Data Flow
-rlc        720366     Read Location Counter
-shr        720446     Set High Speed Channel Request
-```
+INSTRUCTION | CODE # | EXPLANATION 
+----------- | ------ | ------------------------------
+swc         | 72x046 | Set Word Counter
+sia         | 720346 | Set Location Counter
+sdf         | 720146 | Stop Data Flow
+rlc         | 720366 | Read Location Counter
+shr         | 720446 | Set High Speed Channel Request
 
 <h5>PRECISION CRT DISPLAY TYPE 30</h5>
 
-```
-INSTRUCTION  CODE #   EXPLANATION 
-------------------------------------------------------------------------------
-dpy        720007     Display One Point
-```
+INSTRUCTION | CODE # | EXPLANATION 
+----------- | ------ | ------------------------------------------------------
+dpy         | 720007 | Display One Point
 
 <h5>SYMBOL GENERATOR TYPE 33</h5>
 
-```
-INSTRUCTION  CODE #   EXPLANATION 
-------------------------------------------------------------------------------
-gpl        722027     Generator Plot Left
-gpr        720027     Generator Plot Right
-glf        722026     Load Format
-gsp        720026     Space
-sdb        722007     Load Buffer, No Intensity
-```
+INSTRUCTION | CODE # | EXPLANATION 
+----------- | ------ | ------------------------------------------------------
+gpl         | 722027 | Generator Plot Left
+gpr         | 720027 | Generator Plot Right
+glf         | 722026 | Load Format
+gsp         | 720026 | Space
+sdb         | 722007 | Load Buffer, No Intensity
 
 <h5>ULTRA-PRECISION CRT DISPLAY TYPE 31</h5>
 
-```
-INSTRUCTION  CODE #   EXPLANATION 
-------------------------------------------------------------------------------
-dpp        720407     Display One Point on Ultra Precision CRT
-```
+INSTRUCTION | CODE # | EXPLANATION 
+----------- | ------ | ------------------------------------------------------
+dpp         | 720407 | Display One Point on Ultra Precision CRT
 
 <h5>CARD PUNCH CONTROL TYPE 40-1</h5>
 
-```
-INSTRUCTION  CODE #   EXPLANATION 
-------------------------------------------------------------------------------
-lag        720044     Load a Group
-pac        720043     Punch a Card
-```
+INSTRUCTION | CODE # | EXPLANATION 
+----------- | ------ | ------------------------------------------------------
+lag         | 720044 | Load a Group
+pac         | 720043 | Punch a Card
 
 <h5>CARD READER TYPE 421</h5>
 
-```
-INSTRUCTION  CODE #   EXPLANATION 
-------------------------------------------------------------------------------
-rac        720041     Read Card Alpha
-rbc        720042     Read Card Binary
-rcc        720032     Read Card Column
-```
+INSTRUCTION | CODE # | EXPLANATION 
+----------- | ------ | ------------------------------------------------------
+rac         | 720041 | Read Card Alpha
+rbc         | 720042 | Read Card Binary
+rcc         | 720032 | Read Card Column
 
 <h5>PROGRAMMED MAGNETIC TAPE CONTROL TYPE 51</h5>
 
-```INSTRUCTION  CODE #   EXPLANATION 
-------------------------------------------------------------------------------
-msm        720073     Select Mode
-mcs        720034     Check Status
-mcb        720070     Clear Buffer
-mwc        720071     Write a Character
-mrc        720072     Read Character
-```
+INSTRUCTION | CODE # | EXPLANATION 
+----------- | ------ | ------------------------------------------------------
+msm         | 720073 | Select Mode
+mcs         | 720034 | Check Status
+mcb         | 720070 | Clear Buffer
+mwc         | 720071 | Write a Character
+mrc         | 720072 | Read Character
 
 <h5>AUTOMATIC MAGNETIC TAPE CONTROL TYPE 52</h5>
 
-```
-INSTRUCTION  CODE #   EXPLANATION 
-------------------------------------------------------------------------------
-muf        72ue76     Tape Unit and FinalT
-mic        72ue75     Initial and Command
-mrf        72u067     Reset Final
-mri        72ug66     Reset Initial
-mes        72u035     Examine States
-mel        72u036     Examine Location
-inr        72ur67     Initiate a High Speed Channel Request
-ccr        72s067     Clear Command Register
-```
+INSTRUCTION | CODE # | EXPLANATION 
+----------- | ------ | ------------------------------------------------------
+muf         | 72ue76 | Tape Unit and FinalT
+mic         | 72ue75 | Initial and Command
+mrf         | 72u067 | Reset Final
+mri         | 72ug66 | Reset Initial
+mes         | 72u035 | Examine States
+mel         | 72u036 | Examine Location
+inr         | 72ur67 | Initiate a High Speed Channel Request
+ccr         | 72s067 | Clear Command Register
 
 <h5>AUTOMATIC MAGNETIC TAPE CONTROL TYPE 510</h5>
 
-```
-INSTRUCTION  CODE #   EXPLANATION 
-------------------------------------------------------------------------------
-sfc        720072     Skip if Tape Control Free
-rsr        720172     Read State Register
-crf        720272     Clear End-of-Record Flip-Flop
-cpm        720472     Clear Proceed Mode
-dur        72xx70     Load Density, Unit, Rewind
-mtf        73xx71     Load Tape Function Register
-cgo        720073     Clear Go
-```
+INSTRUCTION | CODE # | EXPLANATION 
+----------- | -------| ------------------------------------------------------
+sfc         | 720072 | Skip if Tape Control Free
+rsr         | 720172 | Read State Register
+crf         | 720272 | Clear End-of-Record Flip-Flop
+cpm         | 720472 | Clear Proceed Mode
+dur         | 72xx70 | Load Density, Unit, Rewind
+mtf         | 73xx71 | Load Tape Function Register
+cgo         | 720073 | Clear Go
 
 <h5>MULTIPLEXED A-D CONVERTER TYPE 138/139</h5>
 
-```
-INSTRUCTION  CODE #   EXPLANATION 
-------------------------------------------------------------------------------
-rcb        720031     Read Converter Buffer
-cad        720040     Convert a Voltage
-scv        72mm47     Select Multiplexer (1 of 64 Channels)
-icv        720060     Index Multiplexer
-```
+INSTRUCTION | CODE # | EXPLANATION 
+----------- | ------ | ------------------------------------------------------
+rcb         | 720031 | Read Converter Buffer
+cad         | 720040 | Convert a Voltage
+scv         | 72mm47 | Select Multiplexer (1 of 64 Channels)
+icv         | 720060 | Index Multiplexer
 
 <h5>AUTOMATIC LINE PRINTER TYPE 64</h5>
 
-```
-INSTRUCTION  CODE #   EXPLANATION 
-------------------------------------------------------------------------------
-clrbuf     722045     Clear Buffer
-lpb        720045     Load Printer Buffer
-pas        721x45     Print and Space
-```
+INSTRUCTION | CODE # | EXPLANATION 
+----------- | ------ | ------------------------------------------------------
+clrbuf      | 722045 | Clear Buffer
+lpb         | 720045 | Load Printer Buffer
+pas         | 721x45 | Print and Space
     
 #### SKIP GROUP
 
@@ -2471,7 +2442,7 @@ Note: On the PDP-1 400000  to 700000  are negative integers with
 700000  -32767
 ```
 
-###Table Of Powers Of Two
+### Table Of Powers Of Two
 
     (Omitted since it won&#39;t fit right.)
     <!-- DON'T TOUCH THIS LINE OR ANYTHING AFTER IT! -->
