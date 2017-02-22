@@ -4,7 +4,7 @@ The Computer History Simulation Project is a loose Internet-based collective of 
 
 V3.9 (and bug fixes to it) is the last feature release of SimH that will be hosted at this web site. All future versions can be found in a [public source repository](https://github.com/simh/simh).
 
-## [Simulators](hardware.html)
+## [[Simulators|Available Simulators]]
 
 SIMH is a highly portable, multi-system simulator.
 
