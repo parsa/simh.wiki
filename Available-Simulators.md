@@ -1,5 +1,3 @@
-# Available Simulators
-
 For details on the simulated implementation of each system, please click on the appropriate link.  Except where noted, all simulators have been developed by Bob Supnik.
 
 * Data General [Nova](nova.html) (substantially revised by Bruce Ray)
