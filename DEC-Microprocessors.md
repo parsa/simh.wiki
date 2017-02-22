@@ -47,7 +47,7 @@ Selected microcode listings, specifications, and memoranda from the heyday of Di
 *   NVAX:
     *   [Instruction timing](semi/docs/nvax_timing.txt)
     *   [Microcode listing](semi/ucode/nvax/nvaxbm.acr)
-*   Raven: [[microcode sources|semi/raven]]
+*   Raven: [[microcode sources|Raven]]
 *   Cross-generational:
     *   [Instruction sets](semi/docs/vax_proc.txt)
     *   [Microcode size budgets](semi/docs/vax_ubudget.txt)
