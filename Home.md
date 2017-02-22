@@ -13,7 +13,7 @@ SIMH is a highly portable, multi-system simulator.
 *   Download a zip file containing [Windows executables](sources/simhv39-0-exe.zip) for all the SIMH simulators.  The VAX and PDP-11 are compiled without Ethernet support.
 *   Download PDF copies of the documentation [[here|pdf/all_docs.html]].
 *   Download the Word masters of the documentation [here](sources/simhv39-0-doc_masters.zip).
-*   Bug fixes for 3.9-0 can be found [[here|interim/index.html]]. These include important fixes for the VAX780, PDP-11, and 1401.
+*   Bug fixes for 3.9-0 can be found [[here|Index of interim]]. These include important fixes for the VAX780, PDP-11, and 1401.
 
 SIMH implements simulators for:
 
