@@ -1,5 +1,6 @@
 Many individuals have contributed to the Computer History Simulation Project, including:
 
+| Individual | Association |
 | Bill Ackerman | PDP-1 consulting |
 | Anders Ahgren | VMS Ethernet simulation, Windows direct device access |
 | Dave Babcock | IBM 1620 simulator debugging and enhancements |
@@ -101,12 +102,12 @@ Many individuals have contributed to the Computer History Simulation Project, in
 
 In addition, the following companies have graciously licensed their software for hobbyist use:
 
-Data General Corporation
-Digital Equipment Corporation
-Compaq Computer Corporation
-[Hewlett-Packard Corporation](http://www.hp.com)
-Mentec Corporation
-The Santa Cruz Operation
-Caldera Corporation
+* Data General Corporation
+* Digital Equipment Corporation
+* Compaq Computer Corporation
+* [Hewlett-Packard Corporation](http://www.hp.com)
+* Mentec Corporation
+* The Santa Cruz Operation
+* Caldera Corporation
 
 Last, but hardly least, I would like to thank the Computer History Museum, Mountain View, California, and the Rhode Island Retro-Computing Society, Providence, Rhode Island, and their staffs and volunteers, for their support and help.
