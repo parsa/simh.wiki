@@ -791,23 +791,6 @@ interrogation as follows:
 </tr>
 </table>
 
---------- | --------------------------
-   0      | Set to 1 when light-pulse strikes pen
-          | Set to 0 at the start of each dpy instruction
-   1      | Set to 1 when Punched Tape Reader Buffer has information ready to
-          | be transferred to IO Register
-          | Set to 0 be the reader return pulse or by the rrb instruction
-   2      | Set to 1 when typewriter is free to receive a tyo instruction
-          | Set to 0 at the start of each tyo instruction
-   3      | Set to 1 when typewriter key is struck
-          | Set to 0 by completion of tyi instruction
-   4      | Set to 1 when tape punch is free to receive a ppa or ppb instruction
-          | Set to 0 at the start of each ppa or ppb instruction
-   5      | Set to 1 when Type 23 Drum address equals address specified by dba
-          | instruction
-          | Set to 0 by the dcc instruction
-   6      | Set to 1 on entering the Sequence Break mode
-          | Set to 0 on leaving the Sequence Break mode
   <h3>
     <a name="Central_Processor_Options">Central Processor Options</a>
   </h3>
