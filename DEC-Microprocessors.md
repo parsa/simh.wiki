@@ -40,10 +40,10 @@ Selected microcode listings, specifications, and memoranda from the heyday of Di
     *   [Chip specification](semi/docs/cvaxspec.txt)
     *   [Design specification](semi/docs/cvaxdesign.txt)
     *   [Microcode documentation](semi/docs/cvaxudoc.txt)
-    *   [Microcode sources](semi/cvax_ucode)
+    *   [Microcode sources](CVAX Microcode Sources)
 *   Rigel and Mariah:
     *   [Instruction timing](semi/docs/rigel_timing.txt)
-    *   [Microcode sources](semi/rigel_ucode)
+    *   [Microcode sources](Rigel and Mariah Microcode Sources)
 *   NVAX:
     *   [Instruction timing](semi/docs/nvax_timing.txt)
     *   [Microcode listing](semi/ucode/nvax/nvaxbm.acr)
@@ -52,4 +52,4 @@ Selected microcode listings, specifications, and memoranda from the heyday of Di
     *   [Instruction sets](semi/docs/vax_proc.txt)
     *   [Microcode size budgets](semi/docs/vax_ubudget.txt)
     *   [Bugs and causal analysis](semi/docs/bug_anal.txt)
-    *   [Microcode tools](semi/ucode_tools)
+    *   [Microcode tools](Microcode Tools)
