@@ -1,5 +1,6 @@
 | ![ICO](icons/blank.gif) | Name                                | Last modified    | Size |
 | ----------------------- | ----------------------------------- | ---------------- | ---- |
+| ![TXT](icons/back.gif)  | [[..|Index of ucode]]               |                  |      |
 | ![TXT](icons/text.gif)  | [align.mic](semi/ucode/rigel/align.mic) | 2005-10-30 08:56 | 16K |
 | ![TXT](icons/text.gif)  | [alloc.com](semi/ucode/rigel/alloc.com) | 2005-10-30 08:56 | 1.0K |
 | ![TXT](icons/text.gif)  | [b.com](semi/ucode/rigel/b.com) | 2005-10-30 08:56 | 1.0K |
