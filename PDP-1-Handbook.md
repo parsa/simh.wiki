@@ -935,16 +935,16 @@ swc Address x046
 time should contain the address specifications concerning the number of computer words to be transferred via the High Speed Channel
 Control Type 19. In addition, Memory Buffer Register bits 6 through 8 are transferred to the Device Register. These bits should
 specify he direction of data transfer and the device to be connected to the Data Control.
-  <pre>
-MB Bit   State   Description
-----------------------------
-  6        0     Data is to be transferred into the computer
-  6        1     Data is to transferred out from the computer
-7 and 8    00    No device connected
-7 and 8    10    Connect Tape Control, Type 510
-7 and 8    01    Connect device 2
-7 and 8    11    Connect device 3
-</pre>
+
+MB Bit  | State | Description
+--------|-------|------------
+  6     |   0   | Data is to be transferred into the computer
+  6     |   1   | Data is to transferred out from the computer
+7 and 8 |   00  | No device connected
+7 and 8 |   10  | Connect Tape Control, Type 510
+7 and 8 |   01  | Connect device 2
+7 and 8 |   11  | Connect device 3
+
   <pre>
 Set Initial Address
 sia Address 0346
@@ -962,16 +962,15 @@ rlc Address 0366
 to compare the results before accepting the location as a check of synchronism. The asynchronous nature of this instruction makes
 it useful to examine the contents of the Initial Location Counter at any time. In addition, this instruction transfers two status
 bits into the IO Register.
-  <pre>
-IO Bit  State  Description
---------------------------
-  0       0    Transfer in progress
-  0       1    Word counter equals zero; transfers complete
-  1       0    Data Transfer is on time
-  1       1    Data transfer is later. This signifies that the computer did
-               not take the data in and new data was transferred in over old
-               in the Data Control buffers.
-</pre>NOTE: The data late condition can exist with the Tape Control on the third priority high speed channel if simultaneous
+
+IO Bit | State | Description
+------ | ----- | -----------
+  0    |   0   | Transfer in progress
+  0    |   1   | Word counter equals zero; transfers complete
+  1    |   0   | Data Transfer is on time
+  1    |   1   | Data transfer is later. This signifies that the computer did not take the data in and new data was transferred in over old in the Data Control buffers.
+
+NOTE: The data late condition can exist with the Tape Control on the third priority high speed channel if simultaneous
 request on all channels is preceeded by multiply or divide, when operating the Tape Control at a density of 800 cpi.
   <pre>
 Set High Speed Channel Request
@@ -1123,16 +1122,17 @@ Magnetic Tape Select Mode (5 <i>u</i>sec)
 msm 720073
 </pre>Clears the Control Unit Command Buffer, depostis the 8 least significant bits of the Input-Output register in the Command
 Buffer, and selects a mode of operation based on the definition of each of the 8 bits as follows:
-  <pre>
-IO Bit Positions    If Zero             If One
-----------------------------------------------
-     10             Do not operate      Operate
-     11             Do not rewind       Rewind
-     12             Forward             Reverse
-     13             Read                Write
-     14             Odd Parity          Even Parity
-     15             75 inches/sec.      Not Used
-</pre>Bit positions 16 and 17 represent a 2-bit number used to select one of three transports as follows:
+
+IO Bit Positions | If Zero        | If One
+---------------- | -------------- | ------
+     10          | Do not operate | Operate
+     11          | Do not rewind  | Rewind
+     12          | Forward        | Reverse
+     13          | Read           | Write
+     14          | Odd Parity     | Even Parity
+     15          | 75 inches/sec. | Not Used
+
+Bit positions 16 and 17 represent a 2-bit number used to select one of three transports as follows:
   <pre>
 00   No Transport
 01   Transport 1
@@ -1166,22 +1166,19 @@ x6 (transport) = 0 No Transport
 Magnetic Tape Check Status (5 <i>u</i>sec)
 msc 720034
 </pre>Set IO bits 0 through 5 for subsequent program interrogation as follows:
-  <pre>
-IO Bit Positions   If One                If Zero
-------------------------------------------------
-      0            Not Ready             Ready
-      1            Not-Rewinding         Rewinding
-      2            Not-In-File-Protect   In File-Protect (ring out of reel)
-      3            Not at Load Point     At Load Point (approx. 10 feet from
-                                         physical end of tape)
-      4            Not Full Tape Supply  Full Tape Supply (approx. 100 feet of
-                                         tape on take-up reel)
-      5            Not Low Tape Supply   Low Tape Supply (approx. 100 feet of
-                                         tape on supply reel)
-      6            Not at End Point      At End Point (approx. 14 feet from
-                                         trailing end of tape)
-      7            In Manual Mode        In Automatic Mode
-</pre>In the above status-bit definitions, &quot;ready&quot; means that a tape transport:
+
+IO Bit Positions | If One               | If Zero
+---------------- | -------------------- | -------
+      0          | Not Ready            | Ready
+      1          | Not-Rewinding        | Rewinding
+      2          | Not-In-File-Protect  | In File-Protect (ring out of reel)
+      3          | Not at Load Point    | At Load Point (approx. 10 feet from physical end of tape)
+      4          | Not Full Tape Supply | Full Tape Supply (approx. 100 feet of tape on take-up reel)
+      5          | Not Low Tape Supply  | Low Tape Supply (approx. 100 feet of tape on supply reel)
+      6          | Not at End Point     | At End Point (approx. 14 feet from trailing end of tape)
+      7          | In Manual Mode       | In Automatic Mode
+
+In the above status-bit definitions, &quot;ready&quot; means that a tape transport:
   <ul>
     <li>has been properly selected</li>
     <li>tape is not in motion</li>
@@ -1350,14 +1347,14 @@ replace the C(FA). These bits represent a memory address equal to the final data
     period. Failure to change a space command during this time results in tape-spacing until the end-of-reel is reached.</li>
   </ul>The octal digits, ue, within the muf instruction can be chosen from the following table to specify one of the allowable
   functions:
-  <pre>
-MUF UNIT-END (UE) TABLE
-Function                     Mnemonic  MTCU 0  MTCU 1  MTCU 2
--------------------------------------------------------------
-Normal Completion and Stop     mnp       00      20      40
-Early Completion and Stop      mep       01      21      41
-Early Completion and Continue  mec       03      23      43
-</pre>
+
+#### MUF UNIT-END (UE) TABLE
+Function                      | Mnemonic | MTCU 0 | MTCU 1 | MTCU 2
+----------------------------- | -------- | ------ | ------ | ------
+Normal Completion and Stop    |   mnp    |   00   |   20   |   40
+Early Completion and Stop     |   mep    |   01   |   21   |   41
+Early Completion and Continue |   mec    |   03   |   23   |   43
+
   <pre>
 Magnetic Tape Initial and Command (5 <i>u</i>sec)
 mic 72uc75
@@ -1376,21 +1373,21 @@ mic 72uc75
   sequence is executed. In either event, the C(IO) remain unchanged.
   <p>The octal digits, uc, within the mic instruction can be chosen from the following table to specify one of the allowable tape
   command:</p>
-  <pre>
-Function                       Mnemonic  MTCU 0  MTCU 1  MTCU 2
----------------------------------------------------------------
-Stop                             mst       00       20     40
-Rewind                           mrw       01       21     41
-Backspace                        mbs       03       23     43
-Forward Space Check Even Parity  mfe       10       30     50
-Forward Space Check Odd Parity   mfo       11       31     51
-Write Even Parity                mwe       12       32     52
-Write Odd Parity                 mwo       13       33     53
-Read and Compare Even Parity     mce       14       34     54
-Read and Copare Odd Parity       mco       15       35     55
-Read Even Parity                 mre       16       36     56
-Read Odd Parity                  mro       17       37     57
-</pre>
+
+Function                        | Mnemonic | MTCU 0 | MTCU 1 | MTCU 2
+------------------------------- | -------- | ------ | ------ | ------
+Stop                            |   mst    |   00   |    20  |   40
+Rewind                          |   mrw    |   01   |    21  |   41
+Backspace                       |   mbs    |   03   |    23  |   43
+Forward Space Check Even Parity |   mfe    |   10   |    30  |   50
+Forward Space Check Odd Parity  |   mfo    |   11   |    31  |   51
+Write Even Parity               |   mwe    |   12   |    32  |   52
+Write Odd Parity                |   mwo    |   13   |    33  |   53
+Read and Compare Even Parity    |   mce    |   14   |    34  |   54
+Read and Copare Odd Parity      |   mco    |   15   |    35  |   55
+Read Even Parity                |   mre    |   16   |    36  |   56
+Read Odd Parity                 |   mro    |   17   |    37  |   57
+
   <pre>
 STOP
 </pre>The stop command should not be used in any action except the Early Completion and Continue, and even then it should be
@@ -1536,19 +1533,19 @@ mri 72Ug66
   condition occurs.</p>
   <p>The octal digits, ug, within the mri instruction can be chosen from the following table to specify one of the allowable tape
   comand changes or continuations.</p>
-  <pre>
-MRI UNIT-CHANGE (UG) TABLE
-Function                                        Mnemonic MTCU 0 MTCU 1 MTCU 2
------------------------------------------------------------------------------
-Change Read-Compare to Read (Even or Odd Parity)  mgr      02     22     42
-Continue to Write (Even or Odd Parity)            mcw      02     22     42
-Continue to Read (Even or Odd Parity)             mcr      02     22     42
-Change Read to Read-Compare (Even or Odd Parity)  mgc      00     20     40
-Continue to Read-Compare (Even or Odd Parity)     mcc      00     20     40
-Read to Read-Compare, Even                        mrc      00     20     40
-Read to Read-Compare, Odd                         mrc      00     20     40
-Continue to Read-Compare                          mcc      00     20     40
-</pre>
+
+#### MRI UNIT-CHANGE (UG) TABLE
+Function                                         | Mnemonic | MTCU 0 | MTCU 1 | MTCU 2
+------------------------------------------------ | -------- | ------ | ------ | ------
+Change Read-Compare to Read (Even or Odd Parity) |   mgr    |   02   |   22   |   42
+Continue to Write (Even or Odd Parity)           |   mcw    |   02   |   22   |   42
+Continue to Read (Even or Odd Parity)            |   mcr    |   02   |   22   |   42
+Change Read to Read-Compare (Even or Odd Parity) |   mgc    |   00   |   20   |   40
+Continue to Read-Compare (Even or Odd Parity)    |   mcc    |   00   |   20   |   40
+Read to Read-Compare, Even                       |   mrc    |   00   |   20   |   40
+Read to Read-Compare, Odd                        |   mrc    |   00   |   20   |   40
+Continue to Read-Compare                         |   mcc    |   00   |   20   |   40
+
   <pre>
 Magnetic Tape Examine States (5 <i>u</i>sec)
 mes 72u035
@@ -1674,34 +1671,35 @@ STATE REGISTER (STR)
 </pre>An 18-bit register that may provide information concerning the conditions present in the Tape Control and the selected tape
 transport which can be interrogated by the program. All IO bits are 1 for the event described unless otherwise state. Bit
 assignments are as follows:
-  <pre>
-IO Bit  Name            Description
------------------------------------
-   0    Select &amp; Ready  Selected tape unit is not interlocked, density is ok,
-                        and the unit is ready for operation
-   1    Error           Inclusive OR of STR bits 0 and 2 through 7
-   2    Illegal         Function given last was illegal i.e.
-                           a) write and not select ready write
-                           b) rewind or backward and at load point
-                           c) read type and not select ready read
-   3    LTPE            Lateral parity error reading, writing, or forward
-                        spacing
-   4    LNPE            Longitudinal parity error
-   5    CSKE            Character skipped error
-   6    DXLE            Data transfer late error
-   7    TIOE            Tape indicate on error.
-                        Write Get End Point.
-   8    TCNF            Tape control not free
-   9    ODD             Odd parity (1) even (0)
-  10    556             Density 556 cpi
-  11    800             Density 800 cpi
-  12    SRLP            Tape unit selected, ready, and at load point
-  13    ERF             End of record flag
-  14    EOF             End of file marker
-  15    PCP             Proceed condition present
-  16    LSLR            Low slice level read
-  17    RND             Tape unit rewinding
-</pre>To operate the control alone (no data transmission), three iot instructions are required. The first is a microprogrammed
+
+IO Bit | Name           | Description
+------ |--------------- | -----------
+   0   | Select &amp;  Ready | Selected tape unit is not interlocked, density is ok,
+       |                | and the unit is ready for operation
+   1   | Error          | Inclusive OR of STR bits 0 and 2 through 7
+   2   | Illegal        | Function given last was illegal i.e.
+       |                |    a) write and not select ready write
+       |                |    b) rewind or backward and at load point
+       |                |    c) read type and not select ready read
+   3   | LTPE           | Lateral parity error reading, writing, or forward
+       |                | spacing
+   4   | LNPE           | Longitudinal parity error
+   5   | CSKE           | Character skipped error
+   6   | DXLE           | Data transfer late error
+   7   | TIOE           | Tape indicate on error.
+       |                | Write Get End Point.
+   8   | TCNF           | Tape control not free
+   9   | ODD            | Odd parity (1) even (0)
+  10   | 556            | Density 556 cpi
+  11   | 800            | Density 800 cpi
+  12   | SRLP           | Tape unit selected, ready, and at load point
+  13   | ERF            | End of record flag
+  14   | EOF            | End of file marker
+  15   | PCP            | Proceed condition present
+  16   | LSLR           | Low slice level read
+  17   | RND            | Tape unit rewinding
+
+To operate the control alone (no data transmission), three iot instructions are required. The first is a microprogrammed
 instruction combining sfc, rsr, crf, and cpm, as described in the instruction list below. The second is dur and the third is mtf,
 with bit assignments as described below.
   <p>To operate the Tape Control with the Data Control connected for data transmission functions, the same instructions Are used,
@@ -1768,22 +1766,20 @@ Tape Control Busy flip-flop is cleared and a restart pulse is sent to tthe compu
 flip-flop is set to 1 and a restart pulse is sent. The instruction also clears the Tape Indicate On condition in the tape
 transport.
   <p>The xx bits are decoded as follows:</p>
-  <pre>
-MB Bit  State  Description
---------------------------
-  6       0    No change of slice level during read
-  6       1    Change to low slice level during read
-  7       0    No EOF
-  7       1    Write EOF
-  8       0    Backward
-  8       1    Forward
-  9       0    Write
-  9       1    Read
-  10      0    Odd Parity
-  10      1    Even Parity
-  11      0    Normal block transfer
-  11      1    Proceed to next block transfer
-</pre>
+MB Bit | State | Description
+------ | ----- | -----------
+  6    |   0   | No change of slice level during read
+  6    |   1   | Change to low slice level during read
+  7    |   0   | No EOF
+  7    |   1   | Write EOF
+  8    |   0   | Backward
+  8    |   1   | Forward
+  9    |   0   | Write
+  9    |   1   | Read
+  10   |   0   | Odd Parity
+  10   |   1   | Even Parity
+  11   |   0   | Normal block transfer
+  11   |   1   | Proceed to next block transfer
   <h4>MULTIPLEXED A-D CONVERTER (TYPE 138/139)</h4>The Type 138 A-D Converter transforms an analog voltage to a binary number,
   selectable between six and eleven bits. Conversion time is variable, depending upon the number of bits desired and the required
   system accuracy. Different combinations of switching point accuracy and number of bits can be selected on the front panel.
