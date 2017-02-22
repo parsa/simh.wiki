@@ -1766,6 +1766,7 @@ Tape Control Busy flip-flop is cleared and a restart pulse is sent to tthe compu
 flip-flop is set to 1 and a restart pulse is sent. The instruction also clears the Tape Indicate On condition in the tape
 transport.
   <p>The xx bits are decoded as follows:</p>
+
 MB Bit | State | Description
 ------ | ----- | -----------
   6    |   0   | No change of slice level during read
@@ -1938,59 +1939,51 @@ STOP FORMS signal is issued to the printer, and the PAS Flag flip-flop is set to
     <h4>
       BASIC INSTRUCTIONS
     </h4>
-    <pre>
-<tt>                                                                   OPER. TIME
-INSTRUCTION  CODE #  EXPLANATION                                     (<i>u</i>sec)
-------------------------------------------------------------------------------
-add Y        40      Add C(Y) to C(AC)                                 10
-and Y        02      Logical AND C(Y) with C(AC)                       10
-cal Y        16      Equals jda 100                                    10
-dac Y        24      Deposit C(AC) in Y                                10
-dap Y        26      Deposit contents of address part of AC in Y       10
-dio Y        32      Deposit C(IO) in Y                                10
-dip Y        30      Deposit contents of instruction part of AC in Y   10
-div Y        56      Divide                                          40 max
-dzm Y        34      Deposit zero in Y                                 10
-idx Y        44      Index (add one) C(Y), leave in Y &amp; AC             10
-ior Y        04      Inclusive OR C(Y) with C(AC)                      10
-iot Y        72      In-out transfer, see below
-isp Y        46      Index and skip if result is positive              10
-jda Y        17      Equals dac Y and jsp Y+1                          10
-jmp Y        60      Take next instruction from Y                      5
-jsp Y        62      Jump to Y and save program counter in AC          5
-lac Y        20      Load the AC with C(Y)                             10
-law N        70      Load the AC with the number N                     5
-law-N        71      Load the AC with the number -N                    5
-lio Y        22      Load IO with C(Y)                                 10
-mul Y        54      Multiply                                        25 max
-opr          76      Operate, see below                                5
-sad Y        50      Skip next instruction if C(AC) &lt;&gt; C(Y)            10
-sas Y        52      Skip next instruction if C(AC) = C(Y)             10
-sft          66      Shift, see below                                  5
-skp          64      Skip, see below                                   5
-sub Y        42      Subtract C(Y) from C(AC)                          10
-xct Y        10      Execute instruction in Y                          5+
-xor Y        06      Exclusive OR C(Y) with C(AC)                      10
-</tt>
-</pre>
+    INSTRUCTION | CODE # | EXPLANATION                                     | (<i>u</i>sec)
+----------- | ------ | ----------------------------------------------- | ---------
+add Y       | 40     | Add C(Y) to C(AC)                               |   10
+and Y       | 02     | Logical AND C(Y) with C(AC)                     |   10
+cal Y       | 16     | Equals jda 100                                  |   10
+dac Y       | 24     | Deposit C(AC) in Y                              |   10
+dap Y       | 26     | Deposit contents of address part of AC in Y     |   10
+dio Y       | 32     | Deposit C(IO) in Y                              |   10
+dip Y       | 30     | Deposit contents of instruction part of AC in Y |   10
+div Y       | 56     | Divide                                          | 40 max
+dzm Y       | 34     | Deposit zero in Y                               |   10
+idx Y       | 44     | Index (add one) C(Y), leave in Y &amp; AC       |       10
+ior Y       | 04     | Inclusive OR C(Y) with C(AC)                    |   10
+iot Y       | 72     | In-out transfer, see below                      | 
+isp Y       | 46     | Index and skip if result is positive            |   10
+jda Y       | 17     | Equals dac Y and jsp Y+1                        |   10
+jmp Y       | 60     | Take next instruction from Y                    |   5
+jsp Y       | 62     | Jump to Y and save program counter in AC        |   5
+lac Y       | 20     | Load the AC with C(Y)                           |   10
+law N       | 70     | Load the AC with the number N                   |   5
+law-N       | 71     | Load the AC with the number -N                  |   5
+lio Y       | 22     | Load IO with C(Y)                               |   10
+mul Y       | 54     | Multiply                                        | 25 max
+opr         | 76     | Operate, see below                              |   5
+sad Y       | 50     | Skip next instruction if C(AC) &lt;&gt; C(Y)    |         10
+sas Y       | 52     | Skip next instruction if C(AC) = C(Y)           |   10
+sft         | 66     | Shift, see below                                |   5
+skp         | 64     | Skip, see below                                 |   5
+sub Y       | 42     | Subtract C(Y) from C(AC)                        |   10
+xct Y       | 10     | Execute instruction in Y                        |   5+
+xor Y       | 06     | Exclusive OR C(Y) with C(AC)                    |   10
     <h4>
       OPERATE GROUP
     </h4>
-    <pre>
-<tt>                                                                   OPER. TIME
-INSTRUCTION  CODE #   EXPLANATION                                    (<i>u</i>sec)
-------------------------------------------------------------------------------
-cla        760200     Clear AC                                         5
-clf        76000f     Clear selected Program Flag (f = flag #)         5
-cli        764000     Clear IO                                         5
-cma        761000     Complement AC                                    5
-hlt        760400     Halt                                             5
-lap        760100     Load AC with Program Counter                     5
-lat        762200     Load AC from Test Word switches                  5
-nop        760000     No operation                                     5
-stf        76001f     Set selected Program Flag                        5
-</tt>
-</pre>
+    INSTRUCTION | CODE # | EXPLANATION                              | (<i>u</i>sec)
+----------- | ------ | ---------------------------------------- | ---------
+cla         | 760200 | Clear AC                                 |   5
+clf         | 76000f | Clear selected Program Flag (f = flag #) |   5
+cli         | 764000 | Clear IO                                 |   5
+cma         | 761000 | Complement AC                            |   5
+hlt         | 760400 | Halt                                     |   5
+lap         | 760100 | Load AC with Program Counter             |   5
+lat         | 762200 | Load AC from Test Word switches          |   5
+nop         | 760000 | No operation                             |   5
+stf         | 76001f | Set selected Program Flag                |   5
     <h4>
       IN-OUT TRANSFER GROUP
     </h4>
@@ -2175,129 +2168,122 @@ pas        721x45     Print and Space
     <h4>
       SKIP GROUP
     </h4>
-    <pre>
-<tt>                                                                   OPER. TIME
-INSTRUCTION  CODE #   EXPLANATION                                    (<i>u</i>sec)
-------------------------------------------------------------------------------
-sma        640400     Dkip on minus AC                                 5
-spa        640200     Skip on plus AC                                  5
-spi        642000     Skip on plus IO                                  5
-sza        640100     Skip on ZERO (+0) AC                             5
-szf        6400f      Skip on ZERO flag                                5
-szo        641000     Skip on ZERO overflow (and clear overflow)       5
-szs        6400s0     Skip on ZERO sense switch                        5
-</tt>
-</pre>
-    <h4>
-      SHIFT/ROTATE GROUP
-    </h4>
-    <pre>
-<tt>                                                                     OPER. TIME
-INSTRUCTION  CODE #   EXPLANATION                                      (<i>u</i>sec)
-------------------------------------------------------------------------------
-  ral        661      Rotate AC left                                     5
-  rar        671      Rotate AC right                                    5
-  rcl        663      Rotate Combined AC &amp; IO left                       5
-  rcr        673      Rotate Combined AC &amp; IO right                      5
-  ril        662      Rotate IO left                                     5
-  rir        672      Rotate IO right                                    5
-  sal        665      Shift AC left                                      5
-  sar        675      Shift AC right                                     5
-  scl        667      Shift Combined AC &amp; IO left                        5
-  scr        677      Shift Combined AC &amp; IO right                       5
-  sil        666      Shift IO left                                      5
-  sir        676      Shift IO right                                     5
-</tt>
-</pre>
-    <h3>Alphabetical Instruction List</h3>
-    <pre>
-<tt>INSTRUCTION   CODE     INSTRUCTION   CODE     INSTRUCTION   CODE
---------------------------------------------------------------------
-add           40       jsp           46       ril           66 2
-and           02       jda           17       rir           67 2
-asc           72 kn51  jmp           60       rlc           72 0366
-cac           72 0053  jsp           62       rpa           72 0001
-cad           72 0040  lac           20       rpb           72 0002
-cal           16       lag           72 0044  rrb           72 0030
-cbs           72 0056  lat           76 2200  rsk           72 0047
-ccr           72 s067  law           70       rsr           72 0172
-cgo           72 0073  lem           72 0074  sad           50
-cks           72 0033  lio           22       sal           66 5
-cla           76 0200  lpb           72 0045  sar           67 5
-clf           76 000f  lsm           72 0054  sas           62
-cli           76 4000  mcb           72 0070  sci           72 c157
-clrbuf        72 2045  mcs           72 0034  scl           66 7
-cma           76 1000  mel           72 u036  scr           67 7
-cpm           72 0472  mes           72 u035  scv           72 mm47
-crf           72 0272  mic           72 uc75  scw           72 c057
-dac           24       mrc           72 0072  sdb           72 2007
-dap           26       mrf           72 u067  sdf           72 0146
-dio           32       mri           72 ug66  sfc           72 0072
-dip           30       msm           72 0073  sft           66
-div           56       mtf           73 xx71  sla           72 0346
-dpp           72 0407  muf           72 uc76  sil           66 5
-dpy           72 0007  mul           54       sir           67 6
-dsc           72 kn50  mwc           72 0071  skp           72 2f45
-dur           72 xx70  nop           76 0000  slp           72 2145
-dzm           34       opr           76       sma           64 0400
-eem           72 4074  pac           72 0043  spa           64 0200
-esm           72 0055  pas           72 1x45  spi           64 2000
-flb           72 1045  ppa           72 0005  stf           76 001f
-glf           72 2026  ppb           72 0006  sub           42
-gpl           72 2027  prl           72 0045  swc           72 x046
-gpr           72 0027  ral           66 1     sza           64 0100
-gsp           72 0026  rar           67 1     szf           64 000f
-hlt           76 0400  rac           72 0041  szo           64 1000
-icv           72 0060  rbc           72 0042  szs           64 00s0
-idx           44       rcb           72 0031  tyi           72 0004
-inr           72 ur67  rcc           72 0032  tyo           72 0003
-ior           04       rcl           66 3     xct           10
-iot           72       rcr           67 3     xor           06
-isb           72 kn52  rdk           72 0037
-</tt>
-</pre>
-    <h3>Numerical Instruction List</h3>
-    <pre>
-<tt>CODE     INSTRUCTION   CODE     INSTRUCTION   CODE     INSTRUCTION
---------------------------------------------------------------------
-00       *             64 2000  spi           72 kn52   isb
-02       and           66       sft           72 0053   cac
-04       ior           66 1     ral           72 0054   ism
-06       xor           66 2     ril           72 0055   esm
-10       xct           66 3     rcl           72 0056   cbs
-12       *             66 5     sal           72 c057   scw
-14       *             66 6     sil           72 ug66   mri
-16       cal           66 7     scl           72 ur67   inr
-17       jda           67 1     rar           72 5067   ccr
-20       lac           67 2     rir           72 u067   mrf
-22       lio           67 3     rcr           72 0070   mcb
-24       dac           67 5     sar           72 0071   mwc
-26       dap           67 6     sir           72 0072   mrc
-30       dip           67 7     scr           72 0073   msm
-32       dio           70       law           72 0074   lem
-34       dzm           71       law -         72 uc75   mic
-36       *             72       iot           72 ue76   muf
-40       add           72 0001  rpa           72 c157   sci
-42       sub           72 0002  rpb           72 0407   dpp
-44       idx           72 0003  tyo           72 1045   flb
-46       isp           72 0004  tyi           72 2f45   slp
-50       sad           72 0005  ppa           72 4074   eem
-52       sas           72 0006  ppb           76        opr
-54       mul           72 0007  dpy           76 0000   nop
-56       div           72 0030  rrb           76 000f   clf
-60       jmp           72 0033  cks           76 001f   ztf
-62       jsp           72 0034  msc           76 0100   lap
-64       skp           72 u035  mes           76 0200   cla
-64 000f  szf           72 u036  mel           76 0400   hlt
-64 00s0  szs           72 0037  rdk           76 1000   cma
-64 0100  sza           72 0045  prl           76 2200   lat
-64 0200  spa           72 0047  rsk           76 4000   cli
-64 0400  sma           72 kn50  dsc
-64 1000  szo           72 kn51  asc
-</tt>
-</pre>
-    <h3>Alphnumeric Codes By Character</h3>
-    <pre>
+
+INSTRUCTION | CODE # | EXPLANATION                                | (<i>u</i>sec)
+----------- | ------ | ------------------------------------------ | -------
+sma         | 640400 | Dkip on minus AC                           | 5
+spa         | 640200 | Skip on plus AC                            | 5
+spi         | 642000 | Skip on plus IO                            | 5
+sza         | 640100 | Skip on ZERO (+0) AC                       | 5
+szf         | 6400f  | Skip on ZERO flag                          | 5
+szo         | 641000 | Skip on ZERO overflow (and clear overflow) | 5
+szs         | 6400s0 | Skip on ZERO sense switch                  | 5
+
+#### SHIFT/ROTATE GROUP
+
+INSTRUCTION | CODE # |  EXPLANATION                       | (<i>u</i>sec)
+----------- | ------ | ---------------------------------- | -------
+  ral       | 661    |  Rotate AC left                    | 5
+  rar       | 671    |  Rotate AC right                   | 5
+  rcl       | 663    |  Rotate Combined AC &amp; IO left  | 5
+  rcr       | 673    |  Rotate Combined AC &amp; IO right | 5
+  ril       | 662    |  Rotate IO left                    | 5
+  rir       | 672    |  Rotate IO right                   | 5
+  sal       | 665    |  Shift AC left                     | 5
+  sar       | 675    |  Shift AC right                    | 5
+  scl       | 667    |  Shift Combined AC &amp; IO left   | 5
+  scr       | 677    |  Shift Combined AC &amp; IO right  | 5
+  sil       | 666    |  Shift IO left                     | 5
+  sir       | 676    |  Shift IO right                    | 5
+
+### Alphabetical Instruction List
+
+INSTRUCTION | CODE    | INSTRUCTION | CODE    | INSTRUCTION | CODE
+----------- | ------- | ----------- | ------- | ----------- | --------
+add         | 40      | jsp         | 46      | ril         | 66 2
+and         | 02      | jda         | 17      | rir         | 67 2
+asc         | 72 kn51 | jmp         | 60      | rlc         | 72 0366
+cac         | 72 0053 | jsp         | 62      | rpa         | 72 0001
+cad         | 72 0040 | lac         | 20      | rpb         | 72 0002
+cal         | 16      | lag         | 72 0044 | rrb         | 72 0030
+cbs         | 72 0056 | lat         | 76 2200 | rsk         | 72 0047
+ccr         | 72 s067 | law         | 70      | rsr         | 72 0172
+cgo         | 72 0073 | lem         | 72 0074 | sad         | 50
+cks         | 72 0033 | lio         | 22      | sal         | 66 5
+cla         | 76 0200 | lpb         | 72 0045 | sar         | 67 5
+clf         | 76 000f | lsm         | 72 0054 | sas         | 62
+cli         | 76 4000 | mcb         | 72 0070 | sci         | 72 c157
+clrbuf      | 72 2045 | mcs         | 72 0034 | scl         | 66 7
+cma         | 76 1000 | mel         | 72 u036 | scr         | 67 7
+cpm         | 72 0472 | mes         | 72 u035 | scv         | 72 mm47
+crf         | 72 0272 | mic         | 72 uc75 | scw         | 72 c057
+dac         | 24      | mrc         | 72 0072 | sdb         | 72 2007
+dap         | 26      | mrf         | 72 u067 | sdf         | 72 0146
+dio         | 32      | mri         | 72 ug66 | sfc         | 72 0072
+dip         | 30      | msm         | 72 0073 | sft         | 66
+div         | 56      | mtf         | 73 xx71 | sla         | 72 0346
+dpp         | 72 0407 | muf         | 72 uc76 | sil         | 66 5
+dpy         | 72 0007 | mul         | 54      | sir         | 67 6
+dsc         | 72 kn50 | mwc         | 72 0071 | skp         | 72 2f45
+dur         | 72 xx70 | nop         | 76 0000 | slp         | 72 2145
+dzm         | 34      | opr         | 76      | sma         | 64 0400
+eem         | 72 4074 | pac         | 72 0043 | spa         | 64 0200
+esm         | 72 0055 | pas         | 72 1x45 | spi         | 64 2000
+flb         | 72 1045 | ppa         | 72 0005 | stf         | 76 001f
+glf         | 72 2026 | ppb         | 72 0006 | sub         | 42
+gpl         | 72 2027 | prl         | 72 0045 | swc         | 72 x046
+gpr         | 72 0027 | ral         | 66 1    | sza         | 64 0100
+gsp         | 72 0026 | rar         | 67 1    | szf         | 64 000f
+hlt         | 76 0400 | rac         | 72 0041 | szo         | 64 1000
+icv         | 72 0060 | rbc         | 72 0042 | szs         | 64 00s0
+idx         | 44      | rcb         | 72 0031 | tyi         | 72 0004
+inr         | 72 ur67 | rcc         | 72 0032 | tyo         | 72 0003
+ior         | 04      | rcl         | 66 3    | xct         | 10
+iot         | 72      | rcr         | 67 3    | xor         | 06
+isb         | 72 kn52 | rdk         | 72 0037 |             | 
+
+### Numerical Instruction List
+
+CODE   | INSTRUCTION | CODE    | INSTRUCTION | CODE    | INSTRUCTION
+-------| ----------- | ------- | ----------- | ------- | -----------
+00     | *           | 64 2000 | spi         | 72 kn52 | isb
+02     | and         | 66      | sft         | 72 0053 | cac
+04     | ior         | 66 1    | ral         | 72 0054 | ism
+06     | xor         | 66 2    | ril         | 72 0055 | esm
+10     | xct         | 66 3    | rcl         | 72 0056 | cbs
+12     | *           | 66 5    | sal         | 72 c057 | scw
+14     | *           | 66 6    | sil         | 72 ug66 | mri
+16     | cal         | 66 7    | scl         | 72 ur67 | inr
+17     | jda         | 67 1    | rar         | 72 5067 | ccr
+20     | lac         | 67 2    | rir         | 72 u067 | mrf
+22     | lio         | 67 3    | rcr         | 72 0070 | mcb
+24     | dac         | 67 5    | sar         | 72 0071 | mwc
+26     | dap         | 67 6    | sir         | 72 0072 | mrc
+30     | dip         | 67 7    | scr         | 72 0073 | msm
+32     | dio         | 70      | law         | 72 0074 | lem
+34     | dzm         | 71      | law -       | 72 uc75 | mic
+36     | *           | 72      | iot         | 72 ue76 | muf
+40     | add         | 72 0001 | rpa         | 72 c157 | sci
+42     | sub         | 72 0002 | rpb         | 72 0407 | dpp
+44     | idx         | 72 0003 | tyo         | 72 1045 | flb
+46     | isp         | 72 0004 | tyi         | 72 2f45 | slp
+50     | sad         | 72 0005 | ppa         | 72 4074 | eem
+52     | sas         | 72 0006 | ppb         | 76      | opr
+54     | mul         | 72 0007 | dpy         | 76 0000 | nop
+56     | div         | 72 0030 | rrb         | 76 000f | clf
+60     | jmp         | 72 0033 | cks         | 76 001f | ztf
+62     | jsp         | 72 0034 | msc         | 76 0100 | lap
+64     | skp         | 72 u035 | mes         | 76 0200 | cla
+64 000f| szf         | 72 u036 | mel         | 76 0400 | hlt
+64 00s0| szs         | 72 0037 | rdk         | 76 1000 | cma
+64 0100| sza         | 72 0045 | prl         | 76 2200 | lat
+64 0200| spa         | 72 0047 | rsk         | 76 4000 | cli
+64 0400| sma         | 72 kn50 | dsc         |         |
+64 1000| szo         | 72 kn51 | asc         |         |
+
+### Alphnumeric Codes By Character
+
+<pre>
 <tt> CHARACTER   FIO-DEC  CONCISE
 LOWER UPPER   CODE     CODE
 -----------------------------
