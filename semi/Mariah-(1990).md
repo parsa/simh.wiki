@@ -13,7 +13,7 @@ Mariah was implemented in DEC's 1u triple-metal CMOS process (CMOS3). Depending 
     <th>Comments</th>
   </tr>
   <tr>
-    <td><a href="pics/mariah_p.jpg">Mariah CPU</a></td>
+    <td><a href="semi/pics/mariah_p.jpg">Mariah CPU</a></td>
     <td></td>
     <td></td>
     <td></td>
@@ -28,14 +28,14 @@ Mariah was implemented in DEC's 1u triple-metal CMOS process (CMOS3). Depending 
     </td>
   </tr>
   <tr>
-    <td><a href="pics/mariah_f.jpg">Mariah FPU</a></td>
+    <td><a href="semi/pics/mariah_f.jpg">Mariah FPU</a></td>
     <td></td>
     <td></td>
     <td></td>
     <td>The Mariah FPU was a conversion of the Rigel FPU to CMOS3.</td>
   </tr>
   <tr>
-    <td><a href="pics/mariah_c.jpg">Mariah Cache Controller</a></td>
+    <td><a href="semi/pics/mariah_c.jpg">Mariah Cache Controller</a></td>
     <td></td>
     <td></td>
     <td></td>

@@ -15,7 +15,7 @@ The MicroVAX CPU and FPU were implemented in DEC's 3u double-metal NMOS process 
     <th>Comments</th>
   </tr>
   <tr>
-    <td><a href="pics/uvax_p.jpg">MicroVAX CPU</a></td>
+    <td><a href="semi/pics/uvax_p.jpg">MicroVAX CPU</a></td>
     <td>DC333</td>
     <td>353x358</td>
     <td>125,000 sites</td>
@@ -70,7 +70,7 @@ The MicroVAX CPU and FPU were implemented in DEC's 3u double-metal NMOS process 
       Power: 2.5W.</p></td>
   </tr>
   <tr>
-    <td><a href="pics/uvax_f.jpg">MicroVAX FPU</a></td>
+    <td><a href="semi/pics/uvax_f.jpg">MicroVAX FPU</a></td>
     <td>DC337</td>
     <td>339x272</td>
     <td>34,000</td>

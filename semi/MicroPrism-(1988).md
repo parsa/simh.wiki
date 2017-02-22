@@ -11,7 +11,7 @@ MicroPrism was implemented in 1.5u double-metal CMOS (CMOS2) and operated at 50M
     <th>Comments</th>
   </tr>
   <tr>
-    <td><a href="pics/uprism.jpg">MicroPrism</a></td>
+    <td><a href="semi/pics/uprism.jpg">MicroPrism</a></td>
     <td>DC536</td>
     <td>572x375</td>
     <td>294,353</td>

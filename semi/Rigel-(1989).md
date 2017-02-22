@@ -17,7 +17,7 @@ Rigel was implemented in DEC's 1.5u double-metal CMOS process (CMOS2) and ran, d
     <th>Comments</th>
   </tr>
   <tr>
-    <td><a href="pics/rigel_p.jpg">Rigel CPU (REX)</a></td>
+    <td><a href="semi/pics/rigel_p.jpg">Rigel CPU (REX)</a></td>
     <td>DC520</td>
     <td>475x475</td>
     <td>320,000</td>
@@ -59,7 +59,7 @@ Rigel was implemented in DEC's 1.5u double-metal CMOS process (CMOS2) and ran, d
       Power: 6W.</p></td>
   </tr>
   <tr>
-    <td><a href="pics/rigel_f.jpg">Rigel FPA (KIWI)</a></td>
+    <td><a href="semi/pics/rigel_f.jpg">Rigel FPA (KIWI)</a></td>
     <td>DC523</td>
     <td>500x435</td>
     <td>135,000</td>
@@ -99,7 +99,7 @@ Rigel was implemented in DEC's 1.5u double-metal CMOS process (CMOS2) and ran, d
       Power: 4W.</p></td>
   </tr>
   <tr>
-    <td><a href="pics/rigel_c.jpg">Rigel Cache Controller (COW)</a></td>
+    <td><a href="semi/pics/rigel_c.jpg">Rigel Cache Controller (COW)</a></td>
     <td>DC592</td>
     <td>425x425</td>
     <td>220,000</td>
@@ -123,7 +123,7 @@ Rigel was implemented in DEC's 1.5u double-metal CMOS process (CMOS2) and ran, d
       Power: 2.5W</p></td>
   </tr>
   <tr>
-    <td><a href="pics/rigel_clk1.jpg">Rigel Clock</a></td>
+    <td><a href="semi/pics/rigel_clk1.jpg">Rigel Clock</a></td>
     <td>DC521</td>
     <td>200x200</td>
     <td>350</td>
@@ -159,7 +159,7 @@ Rigel was the only VLSI VAX to support the VAX vector option. The chips for the 
     <th>Comments</th>
   </tr>
   <tr>
-    <td><a href="pics/verse.jpg">Vector Register Set (VERSE)</a></td>
+    <td><a href="semi/pics/verse.jpg">Vector Register Set (VERSE)</a></td>
     <td>DC555</td>
     <td>520x475</td>
     <td>200,000</td>
@@ -185,7 +185,7 @@ Rigel was the only VLSI VAX to support the VAX vector option. The chips for the 
       Power: 3W</p></td>
   </tr>
   <tr>
-    <td><a href="pics/favor.jpg">Vector Data Path (FAVOR)</a></td>
+    <td><a href="semi/pics/favor.jpg">Vector Data Path (FAVOR)</a></td>
     <td>DC556</td>
     <td>522x460</td>
     <td>135,000</td>
