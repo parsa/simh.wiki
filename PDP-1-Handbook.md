@@ -1536,6 +1536,7 @@ mri 72Ug66
   comand changes or continuations.</p>
 
 #### MRI UNIT-CHANGE (UG) TABLE
+
 Function                                         | Mnemonic | MTCU 0 | MTCU 1 | MTCU 2
 ------------------------------------------------ | -------- | ------ | ------ | ------
 Change Read-Compare to Read (Even or Odd Parity) |   mgr    |   02   |   22   |   42
@@ -1547,17 +1548,20 @@ Read to Read-Compare, Even                       |   mrc    |   00   |   20   | 
 Read to Read-Compare, Odd                        |   mrc    |   00   |   20   |   40
 Continue to Read-Compare                         |   mcc    |   00   |   20   |   40
 
-  <pre>
+```
 Magnetic Tape Examine States (5 <i>u</i>sec)
 mes 72u035
-</pre>This instruction performs the following functions:
-  <ul>
-    <li>Bits 6 and 7 of the mes instruction are used to select one of three (0-2) Magnetic Tape Control Units (MTCU) attached to
-    the PDP-1. The C(SR) replace the C(IO). The C(SR) remain unchanged.</li>
-  </ul>Bit5 and bits 8 through 11 of the mes instruction should be zero.
-  <p>The status of the selected MTCU and Tape Transport (TT) can be determined by programmed interrogation of the 18 binary digits
-  transferred to the IO Register.</p>
-  <pre>
+```
+
+This instruction performs the following functions:
+
+* Bits 6 and 7 of the mes instruction are used to select one of three (0-2) Magnetic Tape Control Units (MTCU) attached to the PDP-1. The C(SR) replace the C(IO). The C(SR) remain unchanged.
+
+Bit5 and bits 8 through 11 of the mes instruction should be zero.
+
+The status of the selected MTCU and Tape Transport (TT) can be determined by programmed interrogation of the 18 binary digits transferred to the IO Register.
+
+```
 IO Register   State of MTCU and Transport
 ------------------------------------------
    Bit 0 = 1    One or more of the conditions marked * exist
@@ -1581,95 +1585,141 @@ IO Register   State of MTCU and Transport
                 from trailing-end of tape)
    Bit 16 = 1   Early Completion and Stop has been selected
    Bit 17 = 1   Early Completion and Continue has been selected
-</pre>In the above status-bit definitions, &quot;ready&quot; (bit 8) means that a tape transport:
-  <ul>
-    <li>has been properly selected</li>
-    <li>tape is not in motion</li>
-    <li>is in &quot;automatic&quot;</li>
-    <li>has it AC power on</li>
-  </ul>To examine states during the processing ofa record, execute two mes instructions and accept the results only if they are
-  equal. This avoids making an erroneous transfer of the C(SR) should it be in a dynamic state.
-  <p>The octal digit, u, within the mes instruction can be 0, 2, or 4 to select MTCU 0, 1, or 2, respectively.</p>
-  <pre>
+```
+
+In the above status-bit definitions, &quot;ready&quot; (bit 8) means that a tape transport:
+
+* has been properly selected
+* tape is not in motion
+* is in "automatic"
+* has it AC power on
+
+To examine states during the processing ofa record, execute two mes instructions and accept the results only if they are equal. This avoids making an erroneous transfer of the C(SR) should it be in a dynamic state.
+
+The octal digit, u, within the mes instruction can be 0, 2, or 4 to select MTCU 0, 1, or 2, respectively.
+
+<pre>
 Magnetic Tape Examine Location (5 <i>u</i>sec)
 mel 72u036
-</pre>This instruction performs the following functions:
-  <ul>
-    <li>Bits 6 and 7 of the mel instruction are used to select one of three (0-2) Magnetic Tape Control Units (MTCU) attached to
-    the PDP-1.</li>
-    <li>The C(CA) replace bits 2 through 17 of the IO Register. IO bits zero and one are set to zero. The address of the last word
-    read into or compared with memory is equal to the C(CA) - 1.</li>
-  </ul>Bit 5 and bits 8 through 11 of the mel instruction should be zero.
-  <p>To examine the C(CA) during the processing of a record, execute two mel instructions and accept the results only if they are
-  equal. This avoids making an erroneous transfer of the C(CA) should it be in a dynamic state.</p>
-  <p>The octal digit, u, within the mel instruction can be 0, 2, or 4 to select MTCU 0, 1, or 2, respectively.</p>
-  <pre>
+</pre>
+
+This instruction performs the following functions:
+
+* Bits 6 and 7 of the mel instruction are used to select one of three (0-2) Magnetic Tape Control Units (MTCU) attached to the PDP-1.
+* The C(CA) replace bits 2 through 17 of the IO Register. IO bits zero and one are set to zero. The address of the last word read into or compared with memory is equal to the C(CA) - 1.
+
+Bit 5 and bits 8 through 11 of the mel instruction should be zero.
+
+To examine the C(CA) during the processing of a record, execute two mel instructions and accept the results only if they are
+equal. This avoids making an erroneous transfer of the C(CA) should it be in a dynamic state.
+
+The octal digit, u, within the mel instruction can be 0, 2, or 4 to select MTCU 0, 1, or 2, respectively.
+
+<pre>
 MAINTENANCE INSTRUCTIONS
-</pre>Two special instructions are available for maintenance and diagnostic operations. They by-pass all interlocks of the MTCU.
-  <pre>
+</pre>
+
+Two special instructions are available for maintenance and diagnostic operations. They by-pass all interlocks of the MTCU.
+
+<pre>
 Initiate a High Speed Channel Request (5 <i>u</i>sec)
 inr 72ur67
-</pre>This instruction forces the selected MTCU to initiate a High Speed Channel request. The contents of the memory location
+</pre>
+
+This instruction forces the selected MTCU to initiate a High Speed Channel request. The contents of the memory location
 specified by the Current Address Register are transferred to the Data Word Buffer.
-  <p>The octal digits, ur, within the inr instruction can be 02, 22, or 42 to select MTCU 0, 1, or 2, respectively and to initiate
-  the request.</p>
-  <pre>
+
+The octal digits, ur, within the inr instruction can be 02, 22, or 42 to select MTCU 0, 1, or 2, respectively and to initiate
+the request.
+
+<pre>
 Clear Command Register (5 <i>u</i>sec)
 ccr 772s067
-</pre>This instruction forces the C(CR) and the C(TU) of the selected MTCU to be set to zero and places the selected MTCU in a
+</pre>
+
+This instruction forces the C(CR) and the C(TU) of the selected MTCU to be set to zero and places the selected MTCU in a
 non-busy state. This, in turn, causes the selected Tape Transport to stop. It is the only way, under program control, to bring the
 tape to rest during the processing of a record. The ccr instruction is particularly useful for adjusting the start-stop
 characteristics of a transport.
-  <p>The octal digit, u , within the ccr instruction can be 1, 3, or 5 to select MTCU 0, 1, or 2, respectively and to clear the
-  Command Register.</p>
-  <pre>
+
+The octal digit, u , within the ccr instruction can be 1, 3, or 5 to select MTCU 0, 1, or 2, respectively and to clear the Command Register.
+
+<pre>
 AUTOMATIC MAGNETIC TAPE CONTROL (TYPE 510)
-</pre>The Automatic Magnetic Tape Control Type 510 transfers information between a high-density tape transport and the computer in
+</pre>
+
+The Automatic Magnetic Tape Control Type 510 transfers information between a high-density tape transport and the computer in
 systems containing a Type 131 High Speed Data Control and a Type 19 High Speed Channel Control. Block transfers of data into the
 computer pass from a transport such as IBM Type 729 IV or 729 VI to the Data Word Buffer of the Tape Control. The Tape Control
 presents the data to the One Buffer of the Data Control for transfer to computer core memory through the High Speed Channel
 Control. Data Transfers in this manner are interleaved with the computer program and can be made in or out of the Sequence Break
 mode. Up to eight transports can be operated by the Type 510 Tape Control.
-  <p>The Tape Control receives command specifications from bits 6 through 12 of the computer Memory Buffer Register during specific
-  input-output transfer (iot) instructions. The location of data deposits in the computer memory is determined by the Data Control
-  so that the Tape Control and Data Control must operate in synchronism during data transfers to or from tape. During functions of
-  the Tape Control which do not require data transfers, the Data Control is program-disconnected from the Control, allowing it to
-  commnicate with other devices. While program-connected to the Data Control, the Tape Control can perform some functions not
-  associated with data transfers, such as rewind or space.</p>
-  <p>The eight major registers of the Type 510 Tape Control are:</p>
-  <pre>
+  
+The Tape Control receives command specifications from bits 6 through 12 of the computer Memory Buffer Register during specific
+input-output transfer (iot) instructions. The location of data deposits in the computer memory is determined by the Data Control
+so that the Tape Control and Data Control must operate in synchronism during data transfers to or from tape. During functions of
+the Tape Control which do not require data transfers, the Data Control is program-disconnected from the Control, allowing it to
+commnicate with other devices. While program-connected to the Data Control, the Tape Control can perform some functions not
+associated with data transfers, such as rewind or space.
+
+The eight major registers of the Type 510 Tape Control are:
+
+<pre>
 DATA WORD BUFFER (DWB)
-</pre>An 18-bit register that assembles three 6-bit characters read from tape into an 18-bit computer word when reading. When
+</pre>
+
+An 18-bit register that assembles three 6-bit characters read from tape into an 18-bit computer word when reading. When
 writing it distributes a full computer word into three 6-bit tape characters. The division of the computer word is: Bits 0-5
 contain the first character, bits 6-11 contain the second character, and bits 12-17 contain the third character. This buffer
 receives a computer word from the Data Control during reading.
-  <pre>
+
+<pre>
 DENSITY, UNIT, AND REWIND REGISTER (DUR)
-</pre>A 6-bit register that specifies which one of the eight transports is to be operated, and at what density. This register also
+</pre>
+
+A 6-bit register that specifies which one of the eight transports is to be operated, and at what density. This register also
 specifies which of the eight transports is to be rewound. It is filled from the Memory Buffer Register busses at a specific iot
 time.
-  <pre>
+
+<pre>
 MAGNETIC TAPE FUNCTION REGISTER (MTF)
-</pre>A 6-bit register that is filled from the Memory Buffer Register busses at a specific iot time to specify the function that is
+</pre>
+
+A 6-bit register that is filled from the Memory Buffer Register busses at a specific iot time to specify the function that is
 to be carried out.
-  <pre>
+
+<pre>
 CHARACTER COUNTER (CHC)
-</pre>A 2-bit, three-position counter, used to specify which character of a computer word is presently being read or written.
-  <pre>
+</pre>
+
+A 2-bit, three-position counter, used to specify which character of a computer word is presently being read or written.
+
+<pre>
 LONGITUDINAL PARITY CHECK CHARACTER BUFFER (LPCC)
-</pre>A 7-bit buffer that stores the number of transitions read, on a track basis, and provides the necessary logic to determine
+</pre>
+
+A 7-bit buffer that stores the number of transitions read, on a track basis, and provides the necessary logic to determine
 the validity of the LPCC.
-  <pre>
+
+<pre>
 READ BUFFER (RB)
-</pre>A 7-bit buffer, used to collect the asynchronous bits of a given character as they are read from tape. Depending on the state
+</pre>
+
+A 7-bit buffer, used to collect the asynchronous bits of a given character as they are read from tape. Depending on the state
 of the CHC the contents of this buffer is read into the first, second, or third position of the DWB.
-  <pre>
+
+<pre>
 WRITE CLOCK (WC)
-</pre>A 6-bit counter, operated from a 1.233-
+</pre>
+
+A 6-bit counter, operated from a 1.233-
   <i>u</i>sec crystal clock. Its configuration is altered according to the bit density selected under program control.
-  <pre>
+
+<pre>
 STATE REGISTER (STR)
-</pre>An 18-bit register that may provide information concerning the conditions present in the Tape Control and the selected tape
+</pre>
+
+An 18-bit register that may provide information concerning the conditions present in the Tape Control and the selected tape
 transport which can be interrogated by the program. All IO bits are 1 for the event described unless otherwise state. Bit
 assignments are as follows:
 
@@ -1703,41 +1753,58 @@ IO Bit | Name           | Description
 To operate the control alone (no data transmission), three iot instructions are required. The first is a microprogrammed
 instruction combining sfc, rsr, crf, and cpm, as described in the instruction list below. The second is dur and the third is mtf,
 with bit assignments as described below.
-  <p>To operate the Tape Control with the Data Control connected for data transmission functions, the same instructions Are used,
-  and in addition, a standard computer instruction connects the Data Control to the Tape Control. The instructions also transfers
-  the contents of the IO Register bits 2 through 17 to the Initial Location Counter in the Data Control. A second instruction is
-  used to transfer the contents of the IO Register bits 0 through 17 to the Data Control.</p>
-  <p>Bits 2 through 17 of the IO Register are transferred to the Word Counter, and Memory Buffer Register bits 6 through 8 are
-  transferred to the Device Register.</p>
-  <p>Seven basic input-output transfer instructions are added to the PDP-1 with the installation of the Tape Control. The octal
-  format of these instructions is 72xxyy, where</p>
-  <ul>
-    <li>72 indicates the specified in-out transfer instruction</li>
-    <li>xx are used in microprogramming of iot pulses</li>
-    <li>yy specify which Tape Control is selected</li>
-  </ul>
-  <pre>
+
+To operate the Tape Control with the Data Control connected for data transmission functions, the same instructions Are used,
+and in addition, a standard computer instruction connects the Data Control to the Tape Control. The instructions also transfers
+the contents of the IO Register bits 2 through 17 to the Initial Location Counter in the Data Control. A second instruction is
+used to transfer the contents of the IO Register bits 0 through 17 to the Data Control.
+
+Bits 2 through 17 of the IO Register are transferred to the Word Counter, and Memory Buffer Register bits 6 through 8 are
+transferred to the Device Register.
+
+Seven basic input-output transfer instructions are added to the PDP-1 with the installation of the Tape Control. The octal
+format of these instructions is 72xxyy, where
+
+* 72 indicates the specified in-out transfer instruction</li>
+* xx are used in microprogramming of iot pulses</li>
+* yy specify which Tape Control is selected</li>
+
+```
 Skip if Tape Control is Free
 sfc Address 0072
-</pre>One is added to the contents of Program Counter in the computer and the next instruction is skipped.
-  <pre>
+```
+
+One is added to the contents of Program Counter in the computer and the next instruction is skipped.
+
+```
 Read State Register
 rsr Address 0172
-</pre>The contents of the State Register in the Tape Control are transferred to the IO Register of the computer.
-  <pre>
+```
+
+The contents of the State Register in the Tape Control are transferred to the IO Register of the computer.
+
+```
 Clear ERF
 crf Address 0272
-</pre>The End Of Record flip-flop is reset to 0 in the Tape Control.
-  <pre>
+```
+
+The End Of Record flip-flop is reset to 0 in the Tape Control.
+
+```
 Clear Proceed Mode
 cpm Address 0472
-</pre>The Proceed flip-flop is reset to 0 and the Tape Control is dismissed after it completes its present function.
-  <pre>
+```
+
+The Proceed flip-flop is reset to 0 and the Tape Control is dismissed after it completes its present function.
+
+```
 Set DUR
 dur Address xx70
-</pre>Bits 6 through 11 of the MEmory Buffer Register busses are transferred to the Tape Control DUR Register. The xx bits are
-decoded as follows:
-  <pre>
+```
+
+Bits 6 through 11 of the MEmory Buffer Register busses are transferred to the Tape Control DUR Register. The xx bits are decoded as follows:
+
+```
 MB Bit   State   Description
 ------------------------------
    6         0     No effect
@@ -1754,19 +1821,26 @@ MB Bit   State   Description
              110   Tape Unit 6
              111   Tape Unit 7
              000   Tape Unit 8
-</pre>
-  <pre>
+```
+
+```
 Clear Go
 cgo Address 0073
-</pre>This is a maintenance instruction provided to stop the tape transport.
-  <pre>
+```
+
+This is a maintenance instruction provided to stop the tape transport.
+
+```
 Magnetic Tape Function
 mtf Address xx71
-</pre>Bits 6 through 11 of the Memory Buffer Register busses are transferred to the MTF Register. If the function is illegal the
+```
+
+Bits 6 through 11 of the Memory Buffer Register busses are transferred to the MTF Register. If the function is illegal the
 Tape Control Busy flip-flop is cleared and a restart pulse is sent to tthe computer. If not illegal, the Tape Control Busy
 flip-flop is set to 1 and a restart pulse is sent. The instruction also clears the Tape Indicate On condition in the tape
 transport.
-  <p>The xx bits are decoded as follows:</p>
+
+<p>The xx bits are decoded as follows:</p>
 
 MB Bit | State | Description
 ------ | ----- | -----------
@@ -1782,14 +1856,18 @@ MB Bit | State | Description
   10   |   1   | Even Parity
   11   |   0   | Normal block transfer
   11   |   1   | Proceed to next block transfer
-  <h4>MULTIPLEXED A-D CONVERTER (TYPE 138/139)</h4>The Type 138 A-D Converter transforms an analog voltage to a binary number,
+ 
+#### MULTIPLEXED A-D CONVERTER (TYPE 138/139)
+
+The Type 138 A-D Converter transforms an analog voltage to a binary number,
   selectable between six and eleven bits. Conversion time is variable, depending upon the number of bits desired and the required
   system accuracy. Different combinations of switching point accuracy and number of bits can be selected on the front panel.
   <p>The table below shows the conversion time as a function of switching point accuracy and number of bits. Normally, the choice
   is made from on of the times in the diagonal row indicated in the table. Settings shown on the top line give a minimum
   uncertainty in the switching points for applications such as pulse height analysis. Total conversion error is equal to the
   maximum switching point error +/- 1/2 LSB (least significant bit).</p>
-  <pre>
+
+```
 Max. Switching          Number of Bits
 Point Error       6     7    8    9   10  11
 ---------------------------------------------
@@ -1799,7 +1877,8 @@ Point Error       6     7    8    9   10  11
  +/-0.4%         15    17.5  20   -   -   -
  +/-0.8%         12     14   -    -   -   -
  +/-1.6%         9      -    -    -   -   -
-</pre>The table shows the actual conversion time. The minimum time between conversions is the conversion time rounded up to the
+```
+The table shows the actual conversion time. The minimum time between conversions is the conversion time rounded up to the
 nearest multiple of PDP-1 cycle times, plus the time required to read out the buffer.
   <p>The Type 139 Multiplexer Control permits up to 64 channels of analog information to be applied singly to the input of the Type
   138 A-D Converter. The multiplexer can be operated in either the Individual Address of Sequential Address mode. Individual
