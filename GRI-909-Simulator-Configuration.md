@@ -4,13 +4,13 @@ Photographs (courtesy of Al Kossow):
 
 *   [GRI-909](photos/gri909.jpg)
 
-| **Option** | **Description** | **Capacity** |
-| --- | --- | --- |
-| CPU and memory | GRI-909 | 4KW - 32KW |
- GRI-99 | 4KW - 32KW |
-| CPU options | Extended arithmetic operator |
-| Console | S42-001 Teletype input        |
- S42-002 Teletype output |
-| Paper tape | S42-004 High speed reader |
- S42-006 High speed punch |
-| Real time clock | line-time clock |
+| Option                   | Description                   | Capacity   |
+|--------------------------|-------------------------------|------------|
+| CPU and memory           | GRI-909                       | 4KW - 32KW |
+|                          | GRI-99                        | 4KW - 32KW |
+| CPU options              | Extended arithmetic operator  |            |
+| Console                  | S42-001 Teletype input        |            |
+|                          | S42-002 Teletype output       |            |
+| Paper tape               | S42-004 High speed reader     |            |
+|                          | S42-006 High speed punch      |            |
+| Real time clock          | line-time clock               |            |
