@@ -2244,96 +2244,96 @@ isb         | 72 kn52 | rdk         | 72 0037 |             |
 
 ### Numerical Instruction List
 
-CODE   | INSTRUCTION | CODE    | INSTRUCTION | CODE    | INSTRUCTION
--------| ----------- | ------- | ----------- | ------- | -----------
-00     | *           | 64 2000 | spi         | 72 kn52 | isb
-02     | and         | 66      | sft         | 72 0053 | cac
-04     | ior         | 66 1    | ral         | 72 0054 | ism
-06     | xor         | 66 2    | ril         | 72 0055 | esm
-10     | xct         | 66 3    | rcl         | 72 0056 | cbs
-12     | *           | 66 5    | sal         | 72 c057 | scw
-14     | *           | 66 6    | sil         | 72 ug66 | mri
-16     | cal         | 66 7    | scl         | 72 ur67 | inr
-17     | jda         | 67 1    | rar         | 72 5067 | ccr
-20     | lac         | 67 2    | rir         | 72 u067 | mrf
-22     | lio         | 67 3    | rcr         | 72 0070 | mcb
-24     | dac         | 67 5    | sar         | 72 0071 | mwc
-26     | dap         | 67 6    | sir         | 72 0072 | mrc
-30     | dip         | 67 7    | scr         | 72 0073 | msm
-32     | dio         | 70      | law         | 72 0074 | lem
-34     | dzm         | 71      | law -       | 72 uc75 | mic
-36     | *           | 72      | iot         | 72 ue76 | muf
-40     | add         | 72 0001 | rpa         | 72 c157 | sci
-42     | sub         | 72 0002 | rpb         | 72 0407 | dpp
-44     | idx         | 72 0003 | tyo         | 72 1045 | flb
-46     | isp         | 72 0004 | tyi         | 72 2f45 | slp
-50     | sad         | 72 0005 | ppa         | 72 4074 | eem
-52     | sas         | 72 0006 | ppb         | 76      | opr
-54     | mul         | 72 0007 | dpy         | 76 0000 | nop
-56     | div         | 72 0030 | rrb         | 76 000f | clf
-60     | jmp         | 72 0033 | cks         | 76 001f | ztf
-62     | jsp         | 72 0034 | msc         | 76 0100 | lap
-64     | skp         | 72 u035 | mes         | 76 0200 | cla
-64 000f| szf         | 72 u036 | mel         | 76 0400 | hlt
-64 00s0| szs         | 72 0037 | rdk         | 76 1000 | cma
-64 0100| sza         | 72 0045 | prl         | 76 2200 | lat
-64 0200| spa         | 72 0047 | rsk         | 76 4000 | cli
-64 0400| sma         | 72 kn50 | dsc         |         |
-64 1000| szo         | 72 kn51 | asc         |         |
+CODE    | INSTRUCTION | CODE    | INSTRUCTION | CODE    | INSTRUCTION
+------- | ----------- | ------- | ----------- | ------- | -----------
+00      | *           | 64 2000 | spi         | 72 kn52 | isb
+02      | and         | 66      | sft         | 72 0053 | cac
+04      | ior         | 66 1    | ral         | 72 0054 | ism
+06      | xor         | 66 2    | ril         | 72 0055 | esm
+10      | xct         | 66 3    | rcl         | 72 0056 | cbs
+12      | *           | 66 5    | sal         | 72 c057 | scw
+14      | *           | 66 6    | sil         | 72 ug66 | mri
+16      | cal         | 66 7    | scl         | 72 ur67 | inr
+17      | jda         | 67 1    | rar         | 72 5067 | ccr
+20      | lac         | 67 2    | rir         | 72 u067 | mrf
+22      | lio         | 67 3    | rcr         | 72 0070 | mcb
+24      | dac         | 67 5    | sar         | 72 0071 | mwc
+26      | dap         | 67 6    | sir         | 72 0072 | mrc
+30      | dip         | 67 7    | scr         | 72 0073 | msm
+32      | dio         | 70      | law         | 72 0074 | lem
+34      | dzm         | 71      | law -       | 72 uc75 | mic
+36      | *           | 72      | iot         | 72 ue76 | muf
+40      | add         | 72 0001 | rpa         | 72 c157 | sci
+42      | sub         | 72 0002 | rpb         | 72 0407 | dpp
+44      | idx         | 72 0003 | tyo         | 72 1045 | flb
+46      | isp         | 72 0004 | tyi         | 72 2f45 | slp
+50      | sad         | 72 0005 | ppa         | 72 4074 | eem
+52      | sas         | 72 0006 | ppb         | 76      | opr
+54      | mul         | 72 0007 | dpy         | 76 0000 | nop
+56      | div         | 72 0030 | rrb         | 76 000f | clf
+60      | jmp         | 72 0033 | cks         | 76 001f | ztf
+62      | jsp         | 72 0034 | msc         | 76 0100 | lap
+64      | skp         | 72 u035 | mes         | 76 0200 | cla
+64 000f | szf         | 72 u036 | mel         | 76 0400 | hlt
+64 00s0 | szs         | 72 0037 | rdk         | 76 1000 | cma
+64 0100 | sza         | 72 0045 | prl         | 76 2200 | lat
+64 0200 | spa         | 72 0047 | rsk         | 76 4000 | cli
+64 0400 | sma         | 72 kn50 | dsc         |         |
+64 1000 | szo         | 72 kn51 | asc         |         |
 
 ### Alphnumeric Codes By Character
 
-<pre>
-<tt> CHARACTER   FIO-DEC  CONCISE
-LOWER UPPER   CODE     CODE
------------------------------
-  a     A      61       61
-  b     B      62       62
-  c     C     263       63
-  d     D      64       64
-  e     E     265       65
-  f     F     266       66
-  g     G      67       67
-  h     H      70       70
-  i     I     271       71
-  j     J     241       41
-  k     K     242       42
-  l     L      43       43
-  m     M     244       44
-  n     N      45       45
-  o     O      46       46
-  p     P     247       47
-  q     Q     250       50
-  r     R      51       51
-  s     S     222       22
-  t     T      23       23
-  u     U     224       24
-  v     V      25       25
-  w     W      26       26
-  x     X     227       27
-  y     Y     230       30
-  z     Z      31       31
-  0            20       20   (right arrow)
-  1     &quot;      01       01   (double quotes)
-  2     &#39;      02       02   (single quote)
-  3     ~     203       03   (not - tilde)
-  4            04       04   (implies - horseshoe open to the left)
-  5           205       05   (or - like a V))
-  6           206       06   (and - like an A with no crosspiece))
-  7     &lt;      07       07   (less than)
-  8     &gt;      10       10   (greater than)
-  9           211       11   (up arrow)
-  )     ]     255       55
-        |     256       56   (non-spacing overstrike and vertical)
-  -     +      54       54   (minus and plus)
-        _      40       40   (non-spacing middle dot and underline)
-  ,     =     233       33
-  .            73       73   (period and multiply - the little x)
-  /     ?     221       21
-</tt>
-</pre>
-    <pre>
-<tt>                FIO-DEC  CONCISE
+```
+  CHARACTER   | FIO-DEC | CONCISE | 
+LOWER | UPPER |  CODE   |  CODE   |     DESCRIPTION
+----- | ----- | ------- | ------- | ----------------------------------------
+  a   |   A   |   61    |   61    | 
+  b   |   B   |   62    |   62    | 
+  c   |   C   |  263    |   63    | 
+  d   |   D   |   64    |   64    | 
+  e   |   E   |  265    |   65    | 
+  f   |   F   |  266    |   66    | 
+  g   |   G   |   67    |   67    | 
+  h   |   H   |   70    |   70    | 
+  i   |   I   |  271    |   71    | 
+  j   |   J   |  241    |   41    | 
+  k   |   K   |  242    |   42    | 
+  l   |   L   |   43    |   43    | 
+  m   |   M   |  244    |   44    | 
+  n   |   N   |   45    |   45    | 
+  o   |   O   |   46    |   46    | 
+  p   |   P   |  247    |   47    | 
+  q   |   Q   |  250    |   50    | 
+  r   |   R   |   51    |   51    | 
+  s   |   S   |  222    |   22    | 
+  t   |   T   |   23    |   23    | 
+  u   |   U   |  224    |   24    | 
+  v   |   V   |   25    |   25    | 
+  w   |   W   |   26    |   26    | 
+  x   |   X   |  227    |   27    | 
+  y   |   Y   |  230    |   30    | 
+  z   |   Z   |   31    |   31    | 
+  0   |       |   20    |   20    | (right arrow)
+  1   |   "   |   01    |   01    | (double quotes)
+  2   |   '   |   02    |   02    | (single quote)
+  3   |   ~   |  203    |   03    | (not - tilde)
+  4   |       |   04    |   04    | (implies - horseshoe open to the left)
+  5   |       |  205    |   05    | (or - like a V))
+  6   |       |  206    |   06    | (and - like an A with no crosspiece))
+  7   |   <   |   07    |   07    | (less than)
+  8   |   >   |   10    |   10    | (greater than)
+  9   |       |  211    |   11    | (up arrow)
+  )   |   ]   |  255    |   55    | 
+      |   |   |  256    |   56    | (non-spacing overstrike and vertical)
+  -   |   +   |   54    |   54    | (minus and plus)
+      |   _   |   40    |   40    | (non-spacing middle dot and underline)
+  ,   |   =   |  233    |   33    | 
+  .   |       |   73    |   73    | (period and multiply - the little x)
+  /   |   ?   |  221    |   21    | 
+```
+ 
+```
+	            FIO-DEC  CONCISE
                   CODE    CODE
 ---------------------------------
 Lower Case        272     72
@@ -2349,12 +2349,12 @@ Stop Code         13      -
 Delete           100      -
 
                 * Used on Type-Out only, not on keyboard
-</tt>
-</pre>
+```
 
 ### Alphanumeric Codes By Concise Codes
-    <pre>
-<tt>FIO-DEC  CONCISE  CHARACTER
+
+```
+FIO-DEC  CONCISE  CHARACTER
  CODE     CODE   LOWER UPPER
 -----------------------------
   00       00     Tape Feed
@@ -2414,13 +2414,12 @@ Delete           100      -
   77      277  Carriage Return
 
          * Used on Type-Out only, not on keyboard
-</tt>
-</pre>
+```
 
 ### Character Set for DEC Type 64 Line Printer
 
-<pre>
-<tt>CHARACTER SEQUENCE            CHARACTER SEQUENCE
+```
+CHARACTER SEQUENCE            CHARACTER SEQUENCE
  AND CODE (OCTAL)  CHARACTER   AND CODE (OCTAL)   CHARACTER
 ------------------------------------------------------------------------
                                     40          (non-spacing middle dot)
@@ -2455,11 +2454,12 @@ Delete           100      -
      35           (up arrow)        75                ]
      36          (right arrow)      76                |
      37                ?            77                [
-</tt>
-</pre>
-    <h3>Octal To Decimal Integer Conversion Table</h3>
-    <pre>
-<tt>OCTAL    DECIMAL    OCTAL    DECIMAL
+```
+
+###Octal To Decimal Integer Conversion Table
+
+```
+OCTAL    DECIMAL    OCTAL    DECIMAL
 ------------------------------------
     1          1     1000        512
     2          2     2000       1024
@@ -2491,9 +2491,10 @@ Note: On the PDP-1 400000  to 700000  are negative integers with
 500000  -98303
 600000  -65535
 700000  -32767
-</tt>
-</pre>
-    <h3>Table Of Powers Of Two</h3>
+```
+
+###Table Of Powers Of Two
+
     (Omitted since it won&#39;t fit right.)
     <!-- DON'T TOUCH THIS LINE OR ANYTHING AFTER IT! -->
     <hr />This page maintained by 
