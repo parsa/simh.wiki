@@ -8,9 +8,9 @@ Photographs:
 
 *   [MITS Altair 8800](photos/altair.jpg) (courtesy of Data General Corporation)
 
-| **Option** | **Description** | **Capacity** |
-| --- | --- | --- |
-| CPU and memory           | Intel 8080  or Z80 8b microprocessor | 4KB - 64KB |
-| Console | MITS 88-2SIO serial interface card, port 1 |
-| Paper tape reader/punch | MITS 88-2SIO serial interface card, port 2 |
-| Floppy disk | MITS 88-DISK, 1-8 drives | 337.5KB |
+| Option                   | Description                                | Capacity   |
+|--------------------------|--------------------------------------------|------------|
+| CPU and memory           | Intel 8080  or Z80 8b microprocessor       | 4KB - 64KB |
+| Console                  | MITS 88-2SIO serial interface card, port 1 |            |
+| Paper tape reader/punch  | MITS 88-2SIO serial interface card, port 2 |            |
+| Floppy disk              | MITS 88-DISK, 1-8 drives                   | 337.5KB    |
