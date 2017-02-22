@@ -1,5 +1,3 @@
-# Index of /interim
-
 | ![ICO](../icons/blank.gif)      | Name                              | Last modified    | Size |
 | ---                             | ---                               | ---              | ---  |
 | ![PARENTDIR](../icons/back.gif) | [Parent Directory](../index.html) | -                |      |
