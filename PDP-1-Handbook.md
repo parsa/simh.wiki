@@ -207,7 +207,9 @@ When pushed up, turns Perforated Tape Reader motor on; when pushed down, turns i
 
 ##### TAPE FEED
 
-When switch is pressed, Tape Punch feeds blank tape. #### CONSOLE TOGGLE SWITCHES
+When switch is pressed, Tape Punch feeds blank tape.
+
+#### CONSOLE TOGGLE SWITCHES
 
 ##### EXTEND
 
@@ -227,7 +229,9 @@ Specifies the word to be put in memory when Deposit is pressed. Can be read into
 
 ##### SENSE SWITCHES
 
-Convenient switches whose conditions may be individually tested by the program. #### CONSOLE INDICATOR LIGHTS
+Convenient switches whose conditions may be individually tested by the program.
+
+#### CONSOLE INDICATOR LIGHTS
 
 ##### RUN
 
@@ -279,7 +283,13 @@ On while in-out transfer instructions can be executed.
 
 ##### IN-OUT SYNC
 
-On for the time between device completion and end of In-Out wait. #### PROGRAM FLAGS On after the computer has executred the Set Selected Program Flag instruction or an in-out device has been activated, indicating its readiness to be serviced. (Can only be turned off or cleared by executing the Clear Selected Program Flag instruction.) #### REGISTER INDICATOR LIGHTS
+On for the time between device completion and end of In-Out wait.
+
+#### PROGRAM FLAGS
+
+On after the computer has executred the Set Selected Program Flag instruction or an in-out device has been activated, indicating its readiness to be serviced. (Can only be turned off or cleared by executing the Clear Selected Program Flag instruction.)
+
+#### REGISTER INDICATOR LIGHTS
 
 ##### PROGRAM COUNTER
 
@@ -313,6 +323,7 @@ instruction, (i.e., the time with no indirect address,) the mnemonic code of the
 the following list, the contents of a register are indicated by C(). Thus C(Y) means the contents of memory at Address Y; C(AC)
 means the contents of the Accumulator; C(IO) means the contents of the In-Out Register. An alphabetical and numerical listing of
 the instructions is contained on pages 62 to 67 (of the FrameMaker copy).
+
 #### MEMORY REFERENCE INSTRUCTIONS
 
 ##### ARITHMETIC INSTRUCTIONS
