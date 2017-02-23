@@ -2188,24 +2188,22 @@ dur Address xx70
 
 Bits 6 through 11 of the MEmory Buffer Register busses are transferred to the Tape Control DUR Register. The xx bits are decoded as follows:
 
-```
-MB Bit   State   Description
-------------------------------
-   6         0     No effect
-   6         1     Rewind
- 7 & 8       00    No effect
-             01    200 cpi
-             10    556 cpi
-             11    800 cpi
-9, 10, 11    001   Tape Unit 1
-             010   Tape Unit 2
-             011   Tape Unit 3
-             100   Tape Unit 4
-             101   Tape Unit 5
-             110   Tape Unit 6
-             111   Tape Unit 7
-             000   Tape Unit 8
-```
+MB Bit    | State | Description
+--------- | ----- | -------------
+   6      | 0     | No effect
+   6      | 1     | Rewind
+ 7 & 8    | 00    | No effect
+          | 01    | 200 cpi
+          | 10    | 556 cpi
+          | 11    | 800 cpi
+9, 10, 11 | 001   | Tape Unit 1
+          | 010   | Tape Unit 2
+          | 011   | Tape Unit 3
+          | 100   | Tape Unit 4
+          | 101   | Tape Unit 5
+          | 110   | Tape Unit 6
+          | 111   | Tape Unit 7
+          | 000   | Tape Unit 8
 
 ```
 Clear Go
@@ -2527,17 +2525,17 @@ xor Y       | 06     | Exclusive OR C(Y) with C(AC)                    |   10
 
 #### OPERATE GROUP
 
-INSTRUCTION | CODE # | EXPLANATION                              | (μsec)
------------ | ------ | ---------------------------------------- | ---------
-cla         | 760200 | Clear AC                                 |   5
-clf         | 76000f | Clear selected Program Flag (f = flag #) |   5
-cli         | 764000 | Clear IO                                 |   5
-cma         | 761000 | Complement AC                            |   5
-hlt         | 760400 | Halt                                     |   5
-lap         | 760100 | Load AC with Program Counter             |   5
-lat         | 762200 | Load AC from Test Word switches          |   5
-nop         | 760000 | No operation                             |   5
-stf         | 76001f | Set selected Program Flag                |   5
+INSTRUCTION | CODE No | EXPLANATION                              | (μsec)
+----------- | ------  | ---------------------------------------- | ---------
+cla         | 760200  | Clear AC                                 |   5
+clf         | 76000f  | Clear selected Program Flag (f = flag #) |   5
+cli         | 764000  | Clear IO                                 |   5
+cma         | 761000  | Complement AC                            |   5
+hlt         | 760400  | Halt                                     |   5
+lap         | 760100  | Load AC with Program Counter             |   5
+lat         | 762200  | Load AC from Test Word switches          |   5
+nop         | 760000  | No operation                             |   5
+stf         | 76001f  | Set selected Program Flag                |   5
 
 #### IN-OUT TRANSFER GROUP
 
@@ -2858,64 +2856,320 @@ Delete          |  100         |  -
 ### Alphanumeric Codes By Concise Codes
 
 ```
-FIO-DEC | CONCISE  |  CHARACTER      | 
- CODE   |  CODE    | LOWER UPPER     | NOTES
-------- | -------- | ------------    | ----
-  00    |   00     |  Tape Feed      | 
-  -     |  100     |  Delete         | 
-  00    |  200     |  Space          | 
-  01    |   01     |   1     "       | 
-  02    |   02     |   2     &#39;   | 
-  03    |  203     |   3     ~       | 
-  04    |   04     |   4             | (implies)
-  05    |  205     |   5             | (or)
-  06    |  206     |   6             | (and)
-  07    |   07     |   7     &lt;    | 
-  10    |   10     |   8     &gt;    | 
-  11    |  211     |   9             | (up arrow)
-  -     |   13     |  Stop Code      | 
-  20    |   20     |   0             | (right arrow)
-  21    |  221     |   /     ?       | 
-  22    |  222     |   s     S       | 
-  23    |   23     |   t     T       | 
-  24    |  224     |   u     U       | 
-  25    |   25     |   v     V       | 
-  26    |   26     |   w     W       | 
-  27    |  227     |   x     X       | 
-  30    |  230     |   y     Y       | 
-  31    |   31     |   z     Z       | 
-  33    |  233     |   ,     =       | 
-  34    |   -      |   black *       | 
-  35    |   -      |    red *        | 
-  36    |  236     |    tab          | 
-  40    |   40     |         _       | (non-spacing middle dot)
-  41    |  241     |   j     J       | 
-  42    |  242     |   k     K       | 
-  43    |   43     |   l     L       | 
-  44    |  244     |   m     M       | 
-  45    |   45     |   n     N       | 
-  46    |   46     |   o     O       | 
-  47    |  247     |   p     P       | 
-  50    |  250     |   q     Q       | 
-  51    |   51     |   r     R       | 
-  54    |   54     |   -     +       | 
-  55    |  255     |   )     ]       | 
-  56    |  256     |         |       | (non-spacing overstrike)
-  57    |   57     |   (     [       | 
-  61    |   61     |   a     A       | 
-  62    |   62     |   b     B       | 
-  63    |  263     |   c     C       | 
-  64    |   64     |   d     D       | 
-  65    |  265     |   e     E       | 
-  66    |  266     |   f     F       | 
-  67    |   67     |   g     G       | 
-  70    |   70     |   h     H       | 
-  71    |  271     |   i     I       | 
-  72    |  272     |  Lower Case     | 
-  73    |  73      |   .             | (multiply)
-  74    |  274     |  Upper Case     | 
-  75    |   75     |  Backspace      | 
-  77    |  277     | Carriage Return |
+<table>
+ <tr>
+  <td colspan="2">CHARACTER</td>
+  <td rowspan="2">FIO-DEC CODE</td>
+  <td rowspan="2">CONCISE CODE</td>
+  <td rowspan="2">DESCRIPTION</td>
+ </tr>
+ <tr>
+  <td>LOWER</td>
+  <td>UPPER</td>
+ </tr>
+ <tr>
+  <td>a</td>
+  <td>A</td>
+  <td>61</td>
+  <td>61</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>b</td>
+  <td>B</td>
+  <td>62</td>
+  <td>62</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>c</td>
+  <td>C</td>
+  <td>263</td>
+  <td>63</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>d</td>
+  <td>D</td>
+  <td>64</td>
+  <td>64</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>e</td>
+  <td>E</td>
+  <td>265</td>
+  <td>65</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>f</td>
+  <td>F</td>
+  <td>266</td>
+  <td>66</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>g</td>
+  <td>G</td>
+  <td>67</td>
+  <td>67</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>h</td>
+  <td>H</td>
+  <td>70</td>
+  <td>70</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>i</td>
+  <td>I</td>
+  <td>271</td>
+  <td>71</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>j</td>
+  <td>J</td>
+  <td>241</td>
+  <td>41</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>k</td>
+  <td>K</td>
+  <td>242</td>
+  <td>42</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>l</td>
+  <td>L</td>
+  <td>43</td>
+  <td>43</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>m</td>
+  <td>M</td>
+  <td>244</td>
+  <td>44</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>n</td>
+  <td>N</td>
+  <td>45</td>
+  <td>45</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>o</td>
+  <td>O</td>
+  <td>46</td>
+  <td>46</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>p</td>
+  <td>P</td>
+  <td>247</td>
+  <td>47</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>q</td>
+  <td>Q</td>
+  <td>250</td>
+  <td>50</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>r</td>
+  <td>R</td>
+  <td>51</td>
+  <td>51</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>s</td>
+  <td>S</td>
+  <td>222</td>
+  <td>22</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>t</td>
+  <td>T</td>
+  <td>23</td>
+  <td>23</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>u</td>
+  <td>U</td>
+  <td>224</td>
+  <td>24</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>v</td>
+  <td>V</td>
+  <td>25</td>
+  <td>25</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>w</td>
+  <td>W</td>
+  <td>26</td>
+  <td>26</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>x</td>
+  <td>X</td>
+  <td>227</td>
+  <td>27</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>y</td>
+  <td>Y</td>
+  <td>230</td>
+  <td>30</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>z</td>
+  <td>Z</td>
+  <td>31</td>
+  <td>31</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>0</td>
+  <td></td>
+  <td>20</td>
+  <td>20</td>
+  <td>(right arrow)</td>
+ </tr>
+ <tr>
+  <td>1</td>
+  <td>"</td>
+  <td>1</td>
+  <td>1</td>
+  <td>(double quotes)</td>
+ </tr>
+ <tr>
+  <td>2</td>
+  <td></td>
+  <td>2</td>
+  <td>2</td>
+  <td>(single quote)</td>
+ </tr>
+ <tr>
+  <td>3</td>
+  <td>~</td>
+  <td>203</td>
+  <td>3</td>
+  <td>(not - tilde)</td>
+ </tr>
+ <tr>
+  <td>4</td>
+  <td></td>
+  <td>4</td>
+  <td>4</td>
+  <td>(implies - horseshoe open to the left)</td>
+ </tr>
+ <tr>
+  <td>5</td>
+  <td></td>
+  <td>205</td>
+  <td>5</td>
+  <td>(or - like a V))</td>
+ </tr>
+ <tr>
+  <td>6</td>
+  <td></td>
+  <td>206</td>
+  <td>6</td>
+  <td>(and - like an A with no crosspiece))</td>
+ </tr>
+ <tr>
+  <td>7</td>
+  <td>&lt;</td>
+  <td>7</td>
+  <td>7</td>
+  <td>(less than)</td>
+ </tr>
+ <tr>
+  <td>8</td>
+  <td>&gt;</td>
+  <td>10</td>
+  <td>10</td>
+  <td>(greater than)</td>
+ </tr>
+ <tr>
+  <td>9</td>
+  <td></td>
+  <td>211</td>
+  <td>11</td>
+  <td>(up arrow)</td>
+ </tr>
+ <tr>
+  <td>)</td>
+  <td>]</td>
+  <td>255</td>
+  <td>55</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td></td>
+  <td>|</td>
+  <td>256</td>
+  <td>56</td>
+  <td>(non-spacing overstrike and vertical)</td>
+ </tr>
+ <tr>
+  <td>-</td>
+  <td>+</td>
+  <td>54</td>
+  <td>54</td>
+  <td>(minus and plus)</td>
+ </tr>
+ <tr>
+  <td></td>
+  <td>_</td>
+  <td>40</td>
+  <td>40</td>
+  <td>(non-spacing middle dot and underline)</td>
+ </tr>
+ <tr>
+  <td>,</td>
+  <td>=</td>
+  <td>233</td>
+  <td>33</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>.</td>
+  <td></td>
+  <td>73</td>
+  <td>73</td>
+  <td>(period and multiply - the little x)</td>
+ </tr>
+ <tr>
+  <td>/</td>
+  <td>?</td>
+  <td>221</td>
+  <td>21</td>
+  <td></td>
+ </tr>
+</table>
+
 
          * Used on Type-Out only, not on keyboard
 ```
@@ -2992,6 +3246,7 @@ Note: On the PDP-1 400000  to 700000  are negative integers with
 500000  -98303
 600000  -65535
 700000  -32767
+```
 
 ### Table Of Powers Of Two
 
