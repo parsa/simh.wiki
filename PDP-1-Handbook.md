@@ -10,29 +10,29 @@ Copyright 1960, 1961, 1962, 1963 by Digital Equipment Corporation
 
 ### Figures
 
-* [Programmed Data Processor 1](/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/PDP1.02.jpg)
-* [PDP-1 Picture #1 from sunsite.unc.edu](/web/20060206071105/http://sunsite.unc.edu/pub/academic/computer-science/history/pictures/pdp1_1.jpg)
-* [PDP-1 Picture #2 from sunsite.unc.edu](/web/20060206071105/http://sunsite.unc.edu/pub/academic/computer-science/history/pictures/pdp1_2.jpg)
-* [PDP-1 Control Panel](/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/PDP1.10.jpg)
-* [High Speed Perforated Tape Reader](/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/PDP1.23.jpg)
-* [Perforated Tape Punch](/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/PDP1.25.jpg)
-* [Alphanumeric Typewriter Keyboard](/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/PDP1.26.jpg)
-* [Sequence Break Indicator Panel](/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/PDP1.30.jpg)
-* [Precision CRT Display with Light Pen](/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/PDP1.34.jpg)
-* [Precision CRT Display Type 30](/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/PDP1.36.gif)
-* [Ultra-Precision CRT](/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/PDP1.37.jpg)
-* [Magnetic Tape Control and Transports](/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/PDP1.43.jpg)
+* [[Programmed Data Processor 1|pdp1/PDP1.02.jpg]]
+* [[PDP-1 Picture #1 from sunsite.unc.edu|pdp1/pdp1_1.jpg]]
+* [[PDP-1 Picture #2 from sunsite.unc.edu|pdp1/pdp1_2.jpg]]
+* [[PDP-1 Control Panel|pdp1/PDP1.10.jpg]]
+* [[High Speed Perforated Tape Reader|pdp1/PDP1.23.jpg]]
+* [[Perforated Tape Punch|pdp1/PDP1.25.jpg]]
+* [[Alphanumeric Typewriter Keyboard|pdp1/PDP1.26.jpg]]
+* [[Sequence Break Indicator Panel|pdp1/PDP1.30.jpg]]
+* [[Precision CRT Display with Light Pen|pdp1/PDP1.34.jpg]]
+* [[Precision CRT Display Type 30|pdp1/PDP1.36.gif]]
+* [[Ultra-Precision CRT|pdp1/PDP1.37.jpg]]
+* [[Magnetic Tape Control and Transports|pdp1/PDP1.43.jpg]]
 
 ### TABLE OF CONTENTS
 
-* [INTRODUCTION](/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/pdp1.html#INTRODUCTION)
-* [PROGRAMMING PDP-1](/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/pdp1.html#PROGRAMMING_PDP-1)
-* [STANDARD AND OPTIONAL EQUIPMENT](/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/pdp1.html#STANDARD_AND_OPTIONAL_EQUIPMENT)
-  * [Standard Equipment](/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/pdp1.html#Standard_Equipment)
-  * [Central Processor Options](/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/pdp1.html#Central_Processor_Options)
-  * [Input-Output Equipment Options](/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/pdp1.html#Input-Output_Equipment_Options)
-* [PROGRAM LIBRARY](/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/pdp1.html#PROGRAM_LIBRARY)
-* [APPENDIX](/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/pdp1.html#APPENDIX)
+* [INTRODUCTION](#INTRODUCTION)
+* [PROGRAMMING PDP-1](#PROGRAMMING_PDP-1)
+* [STANDARD AND OPTIONAL EQUIPMENT](#STANDARD_AND_OPTIONAL_EQUIPMENT)
+  * [Standard Equipment](#Standard_Equipment)
+  * [Central Processor Options](#Central_Processor_Options)
+  * [Input-Output Equipment Options](#Input-Output_Equipment_Options)
+* [PROGRAM LIBRARY](#PROGRAM_LIBRARY)
+* [APPENDIX](#APPENDIX)
 
 ## <a name="INTRODUCTION">INTRODUCTION</a>
 
