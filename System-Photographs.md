@@ -31,69 +31,323 @@ All photographs courtesy of Digital Equipment Corporation, unless otherwise indi
 
 ## Digital Equipment Corporation
 
-*   [PDP-1](photos/pdp1.jpg)
-*   [PDP-4](photos/pdp4.jpg)
-*   [PDP-5](photos/pdp5.jpg)
-*   [PDP-6](photos/pdp6.jpg)
-*   [PDP-7](photos/pdp7.jpg)
-*   [PDP-7/A](photos/pdp7a.jpg)
-*   [PDP-8](photos/pdp8.jpg)
-*   [PDP-8/S](photos/pdp8s.jpg)
-*   [PDP-8/I](photos/pdp8i.jpg)
-*   [PDP-8/E](photos/pdp8e.jpg)
-*   [VT78](photos/vt78.jpg)
-*   [DECmate III](photos/decmate_iii.jpg)
-*   [PDP-9](photos/pdp9.jpg)
-*   [PDP-10](photos/pdp10.jpg) (KA10)
-*   [PDP-10](photos/ki10.jpg) (KI10)
-*   [DECSYSTEM-10](photos/decsystem_10.jpg) (KL10)
-*   [DECSYSTEM-20](photos/decsystem_20.jpg)
-*   [PDP-11/20](photos/pdp11_20.jpg)
-*   [PDP-11/45](photos/pdp11_45.jpg)
-*   [PDP-11/05](photos/pdp11_05.jpg)
-*   [PDP-11/40](photos/pdp11_40.jpg)
-*   [PDP-11/34](photos/pdp11_34.jpg)
-*   [PDP-11/70](photos/pdp11_70.jpg)
-*   [LSI-11](photos/lsi11.jpg)
-*   [PDP-11/60](photos/pdp11_60.jpg)
-*   [LSI-11/23](photos/lsi11_23.jpg)
-*   [PDP-11/23](photos/pdp11_23.jpg)
-*   [PDP-11/24](photos/pdp11_24.jpg)
-*   [PDP-11/44](photos/pdp11_44.jpg)
-*   [PDP-11/83](photos/pdp11_83.jpg)
-*   [PDP-11/94](photos/pdp11_94.jpg)
-*   [PDP-12](photos/pdp12.jpg)
-*   [PDP-14](photos/pdp14.jpg)
-*   [PDP-15](photos/pdp15.jpg)
-*   [PDP-16/M](photos/pdp16m.jpg)
+<table>
+<tr><td>
+  <img src="photos/pdp1.jpg" />
+</td></tr>
+<tr><td>
+  PDP-1
+</td></tr>
+<tr><td>
+  <img src="photos/pdp4.jpg" />
+</td></tr>
+<tr><td>
+  PDP-4
+</td></tr>
+<tr><td>
+  <img src="photos/pdp5.jpg" />
+</td></tr>
+<tr><td>
+  PDP-5
+</td></tr>
+<tr><td>
+  <img src="photos/pdp6.jpg" />
+</td></tr>
+<tr><td>
+  PDP-6
+</td></tr>
+<tr><td>
+  <img src="photos/pdp7.jpg" />
+</td></tr>
+<tr><td>
+  PDP-7
+</td></tr>
+<tr><td>
+  <img src="photos/pdp7a.jpg" />
+</td></tr>
+<tr><td>
+  PDP-7/A
+</td></tr>
+<tr><td>
+  <img src="photos/pdp8.jpg" />
+</td></tr>
+<tr><td>
+  PDP-8
+</td></tr>
+<tr><td>
+  <img src="photos/pdp8s.jpg" />
+</td></tr>
+<tr><td>
+  PDP-8/S
+</td></tr>
+<tr><td>
+  <img src="photos/pdp8i.jpg" />
+</td></tr>
+<tr><td>
+  PDP-8/I
+</td></tr>
+<tr><td>
+  <img src="photos/pdp8e.jpg" />
+</td></tr>
+<tr><td>
+  PDP-8/E
+</td></tr>
+<tr><td>
+  <img src="photos/vt78.jpg" />
+</td></tr>
+<tr><td>
+  VT78
+</td></tr>
+<tr><td>
+  <img src="photos/decmate_iii.jpg" />
+</td></tr>
+<tr><td>
+  DECmate III
+</td></tr>
+<tr><td>
+  <img src="photos/pdp9.jpg" />
+</td></tr>
+<tr><td>
+  PDP-9
+</td></tr>
+<tr><td>
+  <img src="photos/pdp10.jpg" />
+</td></tr>
+<tr><td>
+  PDP-10 (KA10)
+</td></tr>
+<tr><td>
+  <img src="photos/ki10.jpg" />
+</td></tr>
+<tr><td>
+  PDP-10 (KI10)
+</td></tr>
+<tr><td>
+  <img src="photos/decsystem_10.jpg" />
+</td></tr>
+<tr><td>
+  DECSYSTEM-10 (KL10)
+</td></tr>
+<tr><td>
+  <img src="photos/decsystem_20.jpg" />
+</td></tr>
+<tr><td>
+  DECSYSTEM-20
+</td></tr>
+<tr><td>
+  <img src="photos/pdp11_20.jpg" />
+</td></tr>
+<tr><td>
+  PDP-11/20
+</td></tr>
+<tr><td>
+  <img src="photos/pdp11_45.jpg" />
+</td></tr>
+<tr><td>
+  PDP-11/45
+</td></tr>
+<tr><td>
+  <img src="photos/pdp11_05.jpg" />
+</td></tr>
+<tr><td>
+  PDP-11/05
+</td></tr>
+<tr><td>
+  <img src="photos/pdp11_40.jpg" />
+</td></tr>
+<tr><td>
+  PDP-11/40
+</td></tr>
+<tr><td>
+  <img src="photos/pdp11_34.jpg" />
+</td></tr>
+<tr><td>
+  PDP-11/34
+</td></tr>
+<tr><td>
+  <img src="photos/pdp11_70.jpg" />
+</td></tr>
+<tr><td>
+  PDP-11/70
+</td></tr>
+<tr><td>
+  <img src="photos/lsi11.jpg" />
+</td></tr>
+<tr><td>
+  LSI-11
+</td></tr>
+<tr><td>
+  <img src="photos/pdp11_60.jpg" />
+</td></tr>
+<tr><td>
+  PDP-11/60
+</td></tr>
+<tr><td>
+  <img src="photos/lsi11_23.jpg" />
+</td></tr>
+<tr><td>
+  LSI-11/23
+</td></tr>
+<tr><td>
+  <img src="photos/pdp11_23.jpg" />
+</td></tr>
+<tr><td>
+  PDP-11/23
+</td></tr>
+<tr><td>
+  <img src="photos/pdp11_24.jpg" />
+</td></tr>
+<tr><td>
+  PDP-11/24
+</td></tr>
+<tr><td>
+  <img src="photos/pdp11_44.jpg" />
+</td></tr>
+<tr><td>
+  PDP-11/44
+</td></tr>
+<tr><td>
+  <img src="photos/pdp11_83.jpg" />
+</td></tr>
+<tr><td>
+  PDP-11/83
+</td></tr>
+<tr><td>
+  <img src="photos/pdp11_94.jpg" />
+</td></tr>
+<tr><td>
+  PDP-11/94
+</td></tr>
+<tr><td>
+  <img src="photos/pdp12.jpg" />
+</td></tr>
+<tr><td>
+  PDP-12
+</td></tr>
+<tr><td>
+  <img src="photos/pdp14.jpg" />
+</td></tr>
+<tr><td>
+  PDP-14
+</td></tr>
+<tr><td>
+  <img src="photos/pdp15.jpg" />
+</td></tr>
+<tr><td>
+  PDP-15
+</td></tr>
+<tr><td>
+  <img src="photos/pdp16m.jpg" />
+</td></tr>
+<tr><td>
+  PDP-16/M
+</td></tr>
+</table>
 
 ## Hewlett-Packard
 
-*   [HP2112B](photos/hp2112b.jpg) (courtesy of Jay Jaeger)
-*   [HP2114A](photos/hp2114.jpg) (courtesy of Jeff Moffatt)
+<table>
+<tr><td>
+  <img src="photos/hp2112b.jpg" />
+</td></tr>
+<tr><td>
+  HP2112B (courtesy of Jay Jaeger)
+</td></tr>
+<tr><td>
+  <img src="photos/hp2114.jpg" />
+</td></tr>
+<tr><td>
+  HP2114A (courtesy of Jeff Moffatt)
+</td></tr>
+</table>
 
 ## Honeywell
 
-*   [H316](photos/honeywel.jpg) (courtesy of Mike Umbricht)
+<table>
+<tr><td>
+  <img src="photos/honeywel.jpg" />
+</td></tr>
+<tr><td>
+  H316 (courtesy of Mike Umbricht)
+</td></tr>
+</table>
 
 ## IBM
 
-*   [IBM 1401](photos/ibm1401.jpg) (courtesy of Paul Pierce)
-*   [IBM 1620](photos/ibm1620.jpg) (courtesy of Technology Museum of Thessaloniki)
-*   [IBM System 3](photos/system3.jpg) (courtesy of Jim Watt)
-*   [IBM 1130](photos/ibm1130.jpg) (courtesy of Brian Knittel)
+<table>
+<tr><td>
+  <img src="photos/ibm1401.jpg" />
+</td></tr>
+<tr><td>
+  IBM 1401 (courtesy of Paul Pierce)
+</td></tr>
+<tr><td>
+  <img src="photos/ibm1620.jpg" />
+</td></tr>
+<tr><td>
+  IBM 1620 (courtesy of Technology Museum of Thessaloniki)
+</td></tr>
+<tr><td>
+  <img src="photos/system3.jpg" />
+</td></tr>
+<tr><td>
+  IBM System 3 (courtesy of Jim Watt)
+</td></tr>
+<tr><td>
+  <img src="photos/ibm1130.jpg" />
+</td></tr>
+<tr><td>
+  IBM 1130 (courtesy of Brian Knittel)
+</td></tr>
+</table>
 
 ## Interdata
 
-*   [Interdata 4](photos/id4.jpg) (courtesy of Carl Friend)
-*   [Interdata 70](photos/I70_sized.jpg) (courtesy of Tony Farrell)
-*   [Interdata 70 front panel detail](photos/I70-frontpanel_sized.jpg) (courtesy of Tony Farrell)
+<table>
+<tr><td>
+  <img src="photos/id4.jpg" />
+</td></tr>
+<tr><td>
+  Interdata 4 (courtesy of Carl Friend)
+</td></tr>
+<tr><td>
+  <img src="photos/I70_sized.jpg" />
+</td></tr>
+<tr><td>
+  Interdata 70 (courtesy of Tony Farrell)
+</td></tr>
+<tr><td>
+  <img src="photos/I70-frontpanel_sized.jpg" />
+</td></tr>
+<tr><td>
+  Interdata 70 front panel detail (courtesy of Tony Farrell)
+</td></tr>
+</table>
 
 ## MITS
 
-*   [Altair 8800](photos/altair.jpg) (courtesy of Data General Corporation)
+<table>
+<tr><td>
+  <img src="photos/altair.jpg" />
+</td></tr>
+<tr><td>
+  Altair 8800 (courtesy of Data General Corporation)
+</td></tr>
+</table>
 
 ## Royal McBee
 
-*   [LGP-30](photos/lgp30.jpg)
-*   [LGP-21](photos/lgp21.jpg) (courtesy of Tom Jennings)
+<table>
+<tr><td>
+  <img src="photos/lgp30.jpg" />
+</td></tr>
+<tr><td>
+  LGP-30
+</td></tr>
+<tr><td>
+  <img src="photos/lgp21.jpg" />
+</td></tr>
+<tr><td>
+  LGP-21 (courtesy of Tom Jennings)
+</td></tr>
+</table>
