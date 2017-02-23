@@ -6,4 +6,4 @@
 | ![TXT](icons/text.gif) | [[raven/|Index of raven]] | 2017-02-22 15:14 | 910K |
 | ![TXT](icons/text.gif) | [[rigel/|Index of rigel]] | 2017-02-22 15:14 | 1.4M |
 | ![TXT](icons/text.gif) | [[tools/|Microcode Tools]] | 2017-02-22 11:13 | 1.1M |
-| ![TXT](icons/text.gif) | [[uvax/|Index of uvax]] | 2017-02-22 15:15 | 768K |
+| ![TXT](icons/text.gif) | [[uvax/|MicroVAX Microcode Sources]] | 2017-02-22 15:15 | 768K |
