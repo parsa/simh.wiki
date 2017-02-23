@@ -2781,157 +2781,157 @@ LOWER | UPPER |  CODE   |  CODE   |     DESCRIPTION
   /   |   ?   |  221    |   21    | 
 ```
  
-```
-	            FIO-DEC  CONCISE
-                  CODE    CODE
----------------------------------
-Lower Case        272     72
-Upper Case        274     74
-Space             200     00
-Backspace          75     75
-Tab               236     36
-Carriage Return   277     77
-Tape Feed          00     00
-Red *              -      35
-Black *            -      34
-Stop Code         13      -
-Delete           100      -
+	            | FIO-DEC | CONCISE
+                |   CODE  |  CODE
+----------------| --------|---------
+Lower Case      |   272   |  72
+Upper Case      |   274   |  74
+Space           |   200   |  00
+Backspace       |    75   |  75
+Tab             |   236   |  36
+Carriage Return |   277   |  77
+Tape Feed       |    00   |  00
+Red *           |    -    |  35
+Black *         |    -    |  34
+Stop Code       |   13    |  -
+Delete          |  100    |  -
 
+```
                 * Used on Type-Out only, not on keyboard
 ```
 
 ### Alphanumeric Codes By Concise Codes
 
-```
-FIO-DEC  CONCISE  CHARACTER
- CODE     CODE   LOWER UPPER
------------------------------
-  00       00     Tape Feed
-  -       100     Delete
-  00      200     Space
-  01       01      1     "
-  02       02      2     &#39;
-  03      203      3     ~
-  04       04      4           (implies)
-  05      205      5           (or)
-  06      206      6           (and)
-  07       07      7     &lt;
-  10       10      8     &gt;
-  11      211      9           (up arrow)
-  -        13     Stop Code
-  20       20      0           (right arrow)
-  21      221      /     ?
-  22      222      s     S
-  23       23      t     T
-  24      224      u     U
-  25       25      v     V
-  26       26      w     W
-  27      227      x     X
-  30      230      y     Y
-  31       31      z     Z
-  33      233      ,     =
-  34       -       black *
-  35       -        red *
-  36      236       tab
-  40       40            _     (non-spacing middle dot)
-  41      241      j     J
-  42      242      k     K
-  43       43      l     L
-  44      244      m     M
-  45       45      n     N
-  46       46      o     O
-  47      247      p     P
-  50      250      q     Q
-  51       51      r     R
-  54       54      -     +
-  55      255      )     ]
-  56      256            |     (non-spacing overstrike)
-  57       57      (     [
-  61       61      a     A
-  62       62      b     B
-  63      263      c     C
-  64       64      d     D
-  65      265      e     E
-  66      266      f     F
-  67       67      g     G
-  70       70      h     H
-  71      271      i     I
-  72      272     Lower Case
-  73      73       .           (multiply)
-  74      274     Upper Case
-  75       75     Backspace
-  77      277  Carriage Return
+FIO-DEC | CONCISE  |  CHARACTER      | 
+ CODE   |  CODE    | LOWER UPPER     | NOTES
+------- |--------- | ------------    | ----
+  00    |   00     |  Tape Feed      | 
+  -     |  100     |  Delete         | 
+  00    |  200     |  Space          | 
+  01    |   01     |   1     "       | 
+  02    |   02     |   2     &#39;   | 
+  03    |  203     |   3     ~       | 
+  04    |   04     |   4             | (implies)
+  05    |  205     |   5             | (or)
+  06    |  206     |   6             | (and)
+  07    |   07     |   7     &lt;    | 
+  10    |   10     |   8     &gt;    | 
+  11    |  211     |   9             | (up arrow)
+  -     |   13     |  Stop Code      | 
+  20    |   20     |   0             | (right arrow)
+  21    |  221     |   /     ?       | 
+  22    |  222     |   s     S       | 
+  23    |   23     |   t     T       | 
+  24    |  224     |   u     U       | 
+  25    |   25     |   v     V       | 
+  26    |   26     |   w     W       | 
+  27    |  227     |   x     X       | 
+  30    |  230     |   y     Y       | 
+  31    |   31     |   z     Z       | 
+  33    |  233     |   ,     =       | 
+  34    |   -      |   black *       | 
+  35    |   -      |    red *        | 
+  36    |  236     |    tab          | 
+  40    |   40     |         _       | (non-spacing middle dot)
+  41    |  241     |   j     J       | 
+  42    |  242     |   k     K       | 
+  43    |   43     |   l     L       | 
+  44    |  244     |   m     M       | 
+  45    |   45     |   n     N       | 
+  46    |   46     |   o     O       | 
+  47    |  247     |   p     P       | 
+  50    |  250     |   q     Q       | 
+  51    |   51     |   r     R       | 
+  54    |   54     |   -     +       | 
+  55    |  255     |   )     ]       | 
+  56    |  256     |         |       | (non-spacing overstrike)
+  57    |   57     |   (     [       | 
+  61    |   61     |   a     A       | 
+  62    |   62     |   b     B       | 
+  63    |  263     |   c     C       | 
+  64    |   64     |   d     D       | 
+  65    |  265     |   e     E       | 
+  66    |  266     |   f     F       | 
+  67    |   67     |   g     G       | 
+  70    |   70     |   h     H       | 
+  71    |  271     |   i     I       | 
+  72    |  272     |  Lower Case     | 
+  73    |  73      |   .             | (multiply)
+  74    |  274     |  Upper Case     | 
+  75    |   75     |  Backspace      | 
+  77    |  277     | Carriage Return |
 
+```        
          * Used on Type-Out only, not on keyboard
 ```
 
 ### Character Set for DEC Type 64 Line Printer
 
 ```
-CHARACTER SEQUENCE            CHARACTER SEQUENCE
- AND CODE (OCTAL)  CHARACTER   AND CODE (OCTAL)   CHARACTER
-------------------------------------------------------------------------
-                                    40          (non-spacing middle dot)
-      1                1            41                J
-      2                2            42                K
-      3                3            43                L
-      4                4            44                M
-      5                5            45                N
-      6                6            46                O
-      7                7            47                P
-     10                8            50                Q
-     11                9            51                R
-     12                '            52              space
-     13                ~            53                =
-     14            (implies)        54                -
-     15              (or)           55                )
-     16              (and)          56          (non-spacing overstrike)
-     17                <            57                (
-     20                0            60                _
-     21                /            61                A
-     22                S            62                B
-     23                T            63                C
-     24                U            64                D
-     25                V            65                E
-     26                W            66                F
-     27                X            67                G
-     30                Y            70                H
-     31                Z            71                I
-     32                "            72             (times)
-     33                ,            73                .
-     34                >            74                +
-     35           (up arrow)        75                ]
-     36          (right arrow)      76                |
-     37                ?            77                [
+CHARACTER SEQUENCE |               | CHARACTER SEQUENCE | 
+ AND CODE (OCTAL)  |   CHARACTER   |  AND CODE (OCTAL)  |   CHARACTER
+------------------ | ------------- | ------------------ | ------------------------
+                   |               |       40           | (non-spacing middle dot)
+      1            |       1       |       41           |       J
+      2            |       2       |       42           |       K
+      3            |       3       |       43           |       L
+      4            |       4       |       44           |       M
+      5            |       5       |       45           |       N
+      6            |       6       |       46           |       O
+      7            |       7       |       47           |       P
+     10            |       8       |       50           |       Q
+     11            |       9       |       51           |       R
+     12            |       '       |       52           |     space
+     13            |       ~       |       53           |       =
+     14            |   (implies)   |       54           |       -
+     15            |     (or)      |       55           |       )
+     16            |     (and)     |       56           | (non-spacing overstrike)
+     17            |       <       |       57           |       (
+     20            |       0       |       60           |       _
+     21            |       /       |       61           |       A
+     22            |       S       |       62           |       B
+     23            |       T       |       63           |       C
+     24            |       U       |       64           |       D
+     25            |       V       |       65           |       E
+     26            |       W       |       66           |       F
+     27            |       X       |       67           |       G
+     30            |       Y       |       70           |       H
+     31            |       Z       |       71           |       I
+     32            |       "       |       72           |    (times)
+     33            |       ,       |       73           |       .
+     34            |       >       |       74           |       +
+     35            |  (up arrow)   |       75           |       ]
+     36            | (right arrow) |       76           |       |
+     37            |       ?       |       77           |       [
 ```
 
 ### Octal To Decimal Integer Conversion Table
 
-```
-OCTAL    DECIMAL    OCTAL    DECIMAL
-------------------------------------
-    1          1     1000        512
-    2          2     2000       1024
-    3          3     3000       1536
-    4          4     4000       2048
-    5          5     5000       2560
-    6          6     6000       3072
-    7          7     7000       3584
-   10          8    10000       4096
-   20         16    20000       8192
-   30         24    30000      12288
-   40         32    40000      16384
-   50         40    50000      20480
-   60         48    60000      24576
-   70         56    70000      28672
-  100         64   100000      32768
-  200        128   200000      65536
-  300        192   300000      98304
-  400        256   400000     131072
-  500        320   500000     163840
-  600        384   600000     196608
-  700        448   700000     229376
+OCTAL | DECIMAL |  OCTAL | DECIMAL
+----- | ------- | ------ | -------
+    1 |       1 |   1000 |     512
+    2 |       2 |   2000 |    1024
+    3 |       3 |   3000 |    1536
+    4 |       4 |   4000 |    2048
+    5 |       5 |   5000 |    2560
+    6 |       6 |   6000 |    3072
+    7 |       7 |   7000 |    3584
+   10 |       8 |  10000 |    4096
+   20 |      16 |  20000 |    8192
+   30 |      24 |  30000 |   12288
+   40 |      32 |  40000 |   16384
+   50 |      40 |  50000 |   20480
+   60 |      48 |  60000 |   24576
+   70 |      56 |  70000 |   28672
+  100 |      64 | 100000 |   32768
+  200 |     128 | 200000 |   65536
+  300 |     192 | 300000 |   98304
+  400 |     256 | 400000 |  131072
+  500 |     320 | 500000 |  163840
+  600 |     384 | 600000 |  196608
+  700 |     448 | 700000 |  229376
 
+```
 Note: On the PDP-1 400000  to 700000  are negative integers with
                          8          8
       conversions listed below:
@@ -2940,7 +2940,6 @@ Note: On the PDP-1 400000  to 700000  are negative integers with
 500000  -98303
 600000  -65535
 700000  -32767
-```
 
 ### Table Of Powers Of Two
 
@@ -2952,5 +2951,3 @@ Note: On the PDP-1 400000  to 700000  are negative integers with
 This page maintained by **greeng3@rpi.edu**
 
 *Last Updated On: Sun Oct 16 16:20:16 1994*
-
-* * *
