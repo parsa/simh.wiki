@@ -19,7 +19,7 @@ Copyright 1960, 1961, 1962, 1963 by Digital Equipment Corporation
 * [[Alphanumeric Typewriter Keyboard|pdp1/PDP1.26.jpg]]
 * [[Sequence Break Indicator Panel|pdp1/PDP1.30.jpg]]
 * [[Precision CRT Display with Light Pen|pdp1/PDP1.34.jpg]]
-* [[Precision CRT Display Type 30|pdp1/PDP1.36.gif]]
+* [Precision CRT Display Type 30](https://web.archive.org/web/20060206071105/http://www.dbit.com/~greeng3/pdp1/PDP1.36.gif)
 * [[Ultra-Precision CRT|pdp1/PDP1.37.jpg]]
 * [[Magnetic Tape Control and Transports|pdp1/PDP1.43.jpg]]
 
