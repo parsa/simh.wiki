@@ -11,9 +11,6 @@ Photographs :
   <figcaption>LGP-21 (courtesy of Tom Jennings)</figcaption>
 </figure>
 
-*   [LGP-30](photos/lgp30.jpg)
-*   [LGP-21](photos/lgp21.jpg) (courtesy of Tom Jennings)
-
 | Option                   | Description            | Capacity |
 |--------------------------|------------------------|----------|
 | CPU and memory           | LGP-30                 | 4KW      |
