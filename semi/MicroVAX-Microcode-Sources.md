@@ -1,28 +1,31 @@
-*   [align.mic](ucode/uvax/align.mic)
-*   [all.com](ucode/uvax/all.com)
-*   [b0.com](ucode/uvax/b0.com)
-*   [b1.com](ucode/uvax/b1.com)
-*   [calret.mic](ucode/uvax/calret.mic)
-*   [cstring.mic](ucode/uvax/cstring.mic)
-*   [ctrl.mic](ucode/uvax/ctrl.mic)
-*   [defin.mic](ucode/uvax/defin.mic)
-*   [emulat.mic](ucode/uvax/emulat.mic)
-*   [fmemmgt.mic](ucode/uvax/fmemmgt.mic)
-*   [hack4ipla.mic](ucode/uvax/hack4ipla.mic)
-*   [igen.com](ucode/uvax/igen.com)
-*   [intexc.mic](ucode/uvax/intexc.mic)
-*   [intlogadr.mic](ucode/uvax/intlogadr.mic)
-*   [ipla.mic](ucode/uvax/ipla.mic)
-*   [list.mic](ucode/uvax/list.mic)
-*   [macro.mic](ucode/uvax/macro.mic)
-*   [misc.mic](ucode/uvax/misc.mic)
-*   [muldiv.mic](ucode/uvax/muldiv.mic)
-*   [nolist.mic](ucode/uvax/nolist.mic)
-*   [notimpb0.mic](ucode/uvax/notimpb0.mic)
-*   [opsys.mic](ucode/uvax/opsys.mic)
-*   [powerup.mic](ucode/uvax/powerup.mic)
-*   [queue.mic](ucode/uvax/queue.mic)
-*   [smemmgt.mic](ucode/uvax/smemmgt.mic)
-*   [spec.mic](ucode/uvax/spec.mic)
-*   [test.mic](ucode/uvax/test.mic)
-*   [vfield.mic](ucode/uvax/vfield.mic)
+| ![ICO](icons/blank.gif) | Name                                | Last modified    | Size |
+| ----------------------- | ----------------------------------- | ---------------- | ---- |
+| ![TXT](icons/back.gif)  | [[..|Index of ucode]]               |                  |      |
+| ![TXT](icons/text.gif)  | [align.mic](semi/ucode/uvax/align.mic) | 2005-10-30 09:04 | 12K |
+| ![TXT](icons/text.gif)  | [all.com](semi/ucode/uvax/all.com) | 2005-10-30 09:04 | 1.0K |
+| ![TXT](icons/text.gif)  | [b0.com](semi/ucode/uvax/b0.com) | 2005-10-30 09:04 | 1.0K |
+| ![TXT](icons/text.gif)  | [b1.com](semi/ucode/uvax/b1.com) | 2005-10-30 09:04 | 1.0K |
+| ![TXT](icons/text.gif)  | [calret.mic](semi/ucode/uvax/calret.mic) | 2005-10-30 09:04 | 32K |
+| ![TXT](icons/text.gif)  | [cstring.mic](semi/ucode/uvax/cstring.mic) | 2005-10-30 09:04 | 32K |
+| ![TXT](icons/text.gif)  | [ctrl.mic](semi/ucode/uvax/ctrl.mic) | 2005-10-30 09:05 | 44K |
+| ![TXT](icons/text.gif)  | [defin.mic](semi/ucode/uvax/defin.mic) | 2005-10-30 09:05 | 76K |
+| ![TXT](icons/text.gif)  | [emulat.mic](semi/ucode/uvax/emulat.mic) | 2005-10-30 09:05 | 28K |
+| ![TXT](icons/text.gif)  | [fmemmgt.mic](semi/ucode/uvax/fmemmgt.mic) | 2005-10-30 09:05 | 28K |
+| ![TXT](icons/text.gif)  | [hack4ipla.mic](semi/ucode/uvax/hack4ipla.mic) | 2005-10-30 09:05 | 4.0K |
+| ![TXT](icons/text.gif)  | [igen.com](semi/ucode/uvax/igen.com) | 2005-10-30 09:05 | 1.0K |
+| ![TXT](icons/text.gif)  | [intexc.mic](semi/ucode/uvax/intexc.mic) | 2005-10-30 09:05 | 48K |
+| ![TXT](icons/text.gif)  | [intlogadr.mic](semi/ucode/uvax/intlogadr.mic) | 2005-10-30 09:05 | 56K |
+| ![TXT](icons/text.gif)  | [ipla.mic](semi/ucode/uvax/ipla.mic) | 2005-10-30 09:05 | 28K |
+| ![TXT](icons/text.gif)  | [list.mic](semi/ucode/uvax/list.mic) | 2005-10-30 09:05 | 4.0K |
+| ![TXT](icons/text.gif)  | [macro.mic](semi/ucode/uvax/macro.mic) | 2005-10-30 09:05 | 48K |
+| ![TXT](icons/text.gif)  | [misc.mic](semi/ucode/uvax/misc.mic) | 2005-10-30 09:05 | 24K |
+| ![TXT](icons/text.gif)  | [muldiv.mic](semi/ucode/uvax/muldiv.mic) | 2005-10-30 09:05 | 48K |
+| ![TXT](icons/text.gif)  | [nolist.mic](semi/ucode/uvax/nolist.mic) | 2005-10-30 09:06 | 4.0K |
+| ![TXT](icons/text.gif)  | [notimpb0.mic](semi/ucode/uvax/notimpb0.mic) | 2005-10-30 09:06 | 16K |
+| ![TXT](icons/text.gif)  | [opsys.mic](semi/ucode/uvax/opsys.mic) | 2005-10-30 09:06 | 68K |
+| ![TXT](icons/text.gif)  | [powerup.mic](semi/ucode/uvax/powerup.mic) | 2005-10-30 09:06 | 12K |
+| ![TXT](icons/text.gif)  | [queue.mic](semi/ucode/uvax/queue.mic) | 2005-10-30 09:06 | 40K |
+| ![TXT](icons/text.gif)  | [smemmgt.mic](semi/ucode/uvax/smemmgt.mic) | 2005-10-30 09:06 | 20K |
+| ![TXT](icons/text.gif)  | [spec.mic](semi/ucode/uvax/spec.mic) | 2005-10-30 09:06 | 48K |
+| ![TXT](icons/text.gif)  | [test.mic](semi/ucode/uvax/test.mic) | 2005-10-30 09:06 | 8.0K |
+| ![TXT](icons/text.gif)  | [vfield.mic](semi/ucode/uvax/vfield.mic) | 2005-10-30 09:06 | 28K |
