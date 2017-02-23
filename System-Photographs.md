@@ -4,28 +4,28 @@ All photographs courtesy of Digital Equipment Corporation, unless otherwise indi
 
 <table>
 <tr><td>
-<figure>
   <img src="photos/dgsn.jpg">
-  <figcaption>SuperNova (courtesy of Paul Pierce)</figcaption>
-</figure>
 </td></tr>
 <tr><td>
-<figure>
+  SuperNova (courtesy of Paul Pierce)
+</td></tr>
+<tr><td>
   <img src="photos/nova840.jpg">
-  <figcaption>Nova 840) (courtesy of Carl Friend)</figcaption>
-</figure>
 </td></tr>
 <tr><td>
-<figure>
+  Nova 840 (courtesy of Carl Friend)
+</td></tr>
+<tr><td>
   <img src="photos/nova4.jpg">
-  <figcaption>Nova 4 (courtesy of Toby Thain)</figcaption>
-</figure>
 </td></tr>
 <tr><td>
-<figure>
+  Nova 4 (courtesy of Toby Thain)
+</td></tr>
+<tr><td>
   <img src="photos/eclipse-s130.jpg">
-  <figcaption>Eclipse S130 (courtesy of Emil Sarlija)</figcaption>
-</figure>
+</td></tr>
+<tr><td>
+  Eclipse S130 (courtesy of Emil Sarlija)
 </td></tr>
 </table>
 
