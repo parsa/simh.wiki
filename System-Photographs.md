@@ -2,10 +2,32 @@ All photographs courtesy of Digital Equipment Corporation, unless otherwise indi
 
 ## Data General Corporation
 
-*   [SuperNova](photos/dgsn.jpg) (courtesy of Paul Pierce)
-*   [Nova 840](photos/nova840.jpg) (courtesy of Carl Friend)
-*   [Nova 4](photos/nova4.jpg) (courtesy of Toby Thain)
-*   [Eclipse S130](photos/eclipse-s130.jpg) (courtesy of Emil Sarlija)
+<table>
+<tr><td>
+<figure>
+  <img src="photos/dgsn.jpg">
+  <figcaption>SuperNova (courtesy of Paul Pierce)</figcaption>
+</figure>
+</td></tr>
+<tr><td>
+<figure>
+  <img src="photos/nova840.jpg">
+  <figcaption>Nova 840) (courtesy of Carl Friend)</figcaption>
+</figure>
+</td></tr>
+<tr><td>
+<figure>
+  <img src="photos/nova4.jpg">
+  <figcaption>Nova 4 (courtesy of Toby Thain)</figcaption>
+</figure>
+</td></tr>
+<tr><td>
+<figure>
+  <img src="photos/eclipse-s130.jpg">
+  <figcaption>Eclipse S130 (courtesy of Emil Sarlija)</figcaption>
+</figure>
+</td></tr>
+</table>
 
 ## Digital Equipment Corporation
 
