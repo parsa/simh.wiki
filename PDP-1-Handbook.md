@@ -2855,7 +2855,6 @@ Delete          |  100         |  -
 
 ### Alphanumeric Codes By Concise Codes
 
-```
 <table>
  <tr>
   <td colspan="2">CHARACTER</td>
@@ -3170,7 +3169,7 @@ Delete          |  100         |  -
  </tr>
 </table>
 
-
+```
          * Used on Type-Out only, not on keyboard
 ```
 
