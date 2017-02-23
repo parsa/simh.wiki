@@ -1,15 +1,24 @@
 The LGP-30 was a small scientific and business computer.  Introduced in 1956, it used vacuum tube and diode logic and featured 4096 words of drum based memory, and a Friden Flexowriter for input and output.  (There was also an optional high-speed paper-tape reader and punch.)  The later LGP-21 used transistor logic and a disk memory but was about three times slower.
 
-Photographs :
+## Photographs
 
+<table>
+<tr>
+<td>
 <figure>
   <img src="photos/lgp30.jpg">
   <figcaption>LGP-30</figcaption>
 </figure>
+</td>
+</tr>
+<tr>
+<td>
 <figure>
   <img src="photos/lgp21.jpg">
   <figcaption>LGP-21 (courtesy of Tom Jennings)</figcaption>
 </figure>
+</tr>
+</td>
 
 | Option                   | Description            | Capacity |
 |--------------------------|------------------------|----------|
