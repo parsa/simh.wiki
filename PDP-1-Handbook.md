@@ -30,7 +30,7 @@ Copyright 1960, 1961, 1962, 1963 by Digital Equipment Corporation
 * [STANDARD AND OPTIONAL EQUIPMENT](#STANDARD_AND_OPTIONAL_EQUIPMENT)
   * [Standard Equipment](#Standard_Equipment)
   * [Central Processor Options](#Central_Processor_Options)
-  * [Input-Output Equipment Options](#Input-Output_Equipment_Options)
+  * [Input-Output Equipment Options](#Input-Output-Equipment_Options)
 * [PROGRAM LIBRARY](#PROGRAM_LIBRARY)
 * [APPENDIX](#APPENDIX)
 
