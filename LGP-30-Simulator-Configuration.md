@@ -3,22 +3,19 @@ The LGP-30 was a small scientific and business computer.  Introduced in 1956, i
 ## Photographs
 
 <table>
-<tr>
-<td>
+<tr><td>
 <figure>
   <img src="photos/lgp30.jpg">
   <figcaption>LGP-30</figcaption>
 </figure>
-</td>
-</tr>
-<tr>
-<td>
+</td></tr>
+<tr><td>
 <figure>
   <img src="photos/lgp21.jpg">
   <figcaption>LGP-21 (courtesy of Tom Jennings)</figcaption>
 </figure>
-</tr>
-</td>
+</td></tr>
+</table>
 
 | Option                   | Description            | Capacity |
 |--------------------------|------------------------|----------|
