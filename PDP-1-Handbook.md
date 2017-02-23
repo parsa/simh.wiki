@@ -2866,43 +2866,40 @@ FIO-DEC | CONCISE  |  CHARACTER      |
 
 ### Character Set for DEC Type 64 Line Printer
 
-```
-CHARACTER SEQUENCE |               | CHARACTER SEQUENCE | 
- AND CODE (OCTAL)  |   CHARACTER   |  AND CODE (OCTAL)  |   CHARACTER
------------------- | ------------- | ------------------ | ------------------------
-                   |               |       40           | (non-spacing middle dot)
-      1            |       1       |       41           |       J
-      2            |       2       |       42           |       K
-      3            |       3       |       43           |       L
-      4            |       4       |       44           |       M
-      5            |       5       |       45           |       N
-      6            |       6       |       46           |       O
-      7            |       7       |       47           |       P
-     10            |       8       |       50           |       Q
-     11            |       9       |       51           |       R
-     12            |       '       |       52           |     space
-     13            |       ~       |       53           |       =
-     14            |   (implies)   |       54           |       -
-     15            |     (or)      |       55           |       )
-     16            |     (and)     |       56           | (non-spacing overstrike)
-     17            |       <       |       57           |       (
-     20            |       0       |       60           |       _
-     21            |       /       |       61           |       A
-     22            |       S       |       62           |       B
-     23            |       T       |       63           |       C
-     24            |       U       |       64           |       D
-     25            |       V       |       65           |       E
-     26            |       W       |       66           |       F
-     27            |       X       |       67           |       G
-     30            |       Y       |       70           |       H
-     31            |       Z       |       71           |       I
-     32            |       "       |       72           |    (times)
-     33            |       ,       |       73           |       .
-     34            |       >       |       74           |       +
-     35            |  (up arrow)   |       75           |       ]
-     36            | (right arrow) |       76           |       |
-     37            |       ?       |       77           |       [
-```
+CHARACTER SEQUENCE AND CODE (OCTAL) | CHARACTER     | CHARACTER SEQUENCE AND CODE (OCTAL) | CHARACTER
+----------------------------------- | ------------- | ----------------------------------- | ------------------------
+                                    |               |       40                            | (non-spacing middle dot)
+      1                             |       1       |       41                            |       J
+      2                             |       2       |       42                            |       K
+      3                             |       3       |       43                            |       L
+      4                             |       4       |       44                            |       M
+      5                             |       5       |       45                            |       N
+      6                             |       6       |       46                            |       O
+      7                             |       7       |       47                            |       P
+     10                             |       8       |       50                            |       Q
+     11                             |       9       |       51                            |       R
+     12                             |       '       |       52                            |     space
+     13                             |       ~       |       53                            |       =
+     14                             |   (implies)   |       54                            |       -
+     15                             |     (or)      |       55                            |       )
+     16                             |     (and)     |       56                            | (non-spacing overstrike)
+     17                             |       <       |       57                            |       (
+     20                             |       0       |       60                            |       _
+     21                             |       /       |       61                            |       A
+     22                             |       S       |       62                            |       B
+     23                             |       T       |       63                            |       C
+     24                             |       U       |       64                            |       D
+     25                             |       V       |       65                            |       E
+     26                             |       W       |       66                            |       F
+     27                             |       X       |       67                            |       G
+     30                             |       Y       |       70                            |       H
+     31                             |       Z       |       71                            |       I
+     32                             |       "       |       72                            |    (times)
+     33                             |       ,       |       73                            |       .
+     34                             |       >       |       74                            |       +
+     35                             |  (up arrow)   |       75                            |       ]
+     36                             | (right arrow) |       76                            |       |
+     37                             |       ?       |       77                            |       [
 
 ### Octal To Decimal Integer Conversion Table
 
