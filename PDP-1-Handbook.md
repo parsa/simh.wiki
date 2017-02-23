@@ -2781,20 +2781,19 @@ LOWER | UPPER |  CODE   |  CODE   |     DESCRIPTION
   /   |   ?   |  221    |   21    | 
 ```
  
-	            | FIO-DEC | CONCISE
-                |   CODE  |  CODE
-----------------| --------|---------
-Lower Case      |   272   |  72
-Upper Case      |   274   |  74
-Space           |   200   |  00
-Backspace       |    75   |  75
-Tab             |   236   |  36
-Carriage Return |   277   |  77
-Tape Feed       |    00   |  00
-Red *           |    -    |  35
-Black *         |    -    |  34
-Stop Code       |   13    |  -
-Delete          |  100    |  -
+	            | FIO-DEC CODE | CONCISE CODE
+--------------- | ------------ | ---------
+Lower Case      |   272        |  72
+Upper Case      |   274        |  74
+Space           |   200        |  00
+Backspace       |    75        |  75
+Tab             |   236        |  36
+Carriage Return |   277        |  77
+Tape Feed       |    00        |  00
+Red *           |    -         |  35
+Black *         |    -         |  34
+Stop Code       |   13         |  -
+Delete          |  100         |  -
 
 ```
                 * Used on Type-Out only, not on keyboard
@@ -2802,6 +2801,7 @@ Delete          |  100    |  -
 
 ### Alphanumeric Codes By Concise Codes
 
+```
 FIO-DEC | CONCISE  |  CHARACTER      | 
  CODE   |  CODE    | LOWER UPPER     | NOTES
 ------- |--------- | ------------    | ----
@@ -2861,7 +2861,6 @@ FIO-DEC | CONCISE  |  CHARACTER      |
   75    |   75     |  Backspace      | 
   77    |  277     | Carriage Return |
 
-```        
          * Used on Type-Out only, not on keyboard
 ```
 
